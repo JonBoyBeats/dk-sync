@@ -32,6 +32,22 @@
    "rw": 14.58,
    "rw_min": 15,
    "jon_min": 20
+  },
+  "45424031": {
+   "at": "2026-12-21T23:30:03.083Z",
+   "kind": "edit",
+   "player": "Julian Bowie",
+   "dk_id": "45424031",
+   "team": "BSU",
+   "proj_before": 16.79,
+   "proj_after": 18,
+   "ours": 16.2,
+   "ours_min": 20.1,
+   "gj": 17.37,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
   }
  },
  "history": [
@@ -226,6 +242,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 12
+  },
+  {
+   "at": "2026-12-21T23:30:03.083Z",
+   "kind": "edit",
+   "player": "Julian Bowie",
+   "dk_id": "45424031",
+   "team": "BSU",
+   "proj_before": 16.79,
+   "proj_after": 18,
+   "ours": 16.2,
+   "ours_min": 20.1,
+   "gj": 17.37,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
   }
  ]
 }
