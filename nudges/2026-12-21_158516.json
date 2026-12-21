@@ -33,6 +33,22 @@
    "rw_min": 15,
    "jon_min": 20
   },
+  "45424029": {
+   "at": "2026-12-21T23:30:23.233Z",
+   "kind": "edit",
+   "player": "Nino Carter-Smith",
+   "dk_id": "45424029",
+   "team": "NIU",
+   "proj_before": 11.36,
+   "proj_after": 10,
+   "ours": 7.6,
+   "ours_min": 11.5,
+   "gj": 15.12,
+   "gj_min": 23,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 16
+  },
   "45424031": {
    "at": "2026-12-21T23:30:03.083Z",
    "kind": "edit",
@@ -258,6 +274,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 26
+  },
+  {
+   "at": "2026-12-21T23:30:23.233Z",
+   "kind": "edit",
+   "player": "Nino Carter-Smith",
+   "dk_id": "45424029",
+   "team": "NIU",
+   "proj_before": 11.36,
+   "proj_after": 10,
+   "ours": 7.6,
+   "ours_min": 11.5,
+   "gj": 15.12,
+   "gj_min": 23,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 16
   }
  ]
 }
