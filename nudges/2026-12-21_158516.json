@@ -49,6 +49,22 @@
    "rw_min": 15,
    "jon_min": 20
   },
+  "45424005": {
+   "at": "2026-12-21T23:30:55.728Z",
+   "kind": "edit",
+   "player": "Caleb Foster",
+   "dk_id": "45424005",
+   "team": "DUKE",
+   "proj_before": 13.72,
+   "proj_after": 15,
+   "ours": 12.98,
+   "ours_min": 16.5,
+   "gj": 11.83,
+   "gj_min": 16,
+   "rw": 17.48,
+   "rw_min": 24,
+   "jon_min": 22
+  },
   "45424029": {
    "at": "2026-12-21T23:30:23.233Z",
    "kind": "edit",
@@ -386,6 +402,22 @@
    "rw": 21.13,
    "rw_min": 28,
    "jon_min": 36
+  },
+  {
+   "at": "2026-12-21T23:30:55.728Z",
+   "kind": "edit",
+   "player": "Caleb Foster",
+   "dk_id": "45424005",
+   "team": "DUKE",
+   "proj_before": 13.72,
+   "proj_after": 15,
+   "ours": 12.98,
+   "ours_min": 16.5,
+   "gj": 11.83,
+   "gj_min": 16,
+   "rw": 17.48,
+   "rw_min": 24,
+   "jon_min": 22
   }
  ]
 }
