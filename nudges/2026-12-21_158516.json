@@ -1,6 +1,22 @@
 {
  "slate": "2026-12-21_158516",
  "latest": {
+  "45423915": {
+   "at": "2026-12-21T23:30:49.795Z",
+   "kind": "edit",
+   "player": "Isaia Howard",
+   "dk_id": "45423915",
+   "team": "IOWA",
+   "proj_before": 23.1,
+   "proj_after": 24,
+   "ours": 23.1,
+   "ours_min": 32.5,
+   "gj": 25,
+   "gj_min": 30,
+   "rw": 21.13,
+   "rw_min": 28,
+   "jon_min": 36
+  },
   "45423989": {
    "at": "2026-12-21T23:29:51.409Z",
    "kind": "edit",
@@ -354,6 +370,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 18
+  },
+  {
+   "at": "2026-12-21T23:30:49.795Z",
+   "kind": "edit",
+   "player": "Isaia Howard",
+   "dk_id": "45423915",
+   "team": "IOWA",
+   "proj_before": 23.1,
+   "proj_after": 24,
+   "ours": 23.1,
+   "ours_min": 32.5,
+   "gj": 25,
+   "gj_min": 30,
+   "rw": 21.13,
+   "rw_min": 28,
+   "jon_min": 36
   }
  ]
 }
