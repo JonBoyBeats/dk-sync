@@ -16,6 +16,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 12
+  },
+  "45423993": {
+   "at": "2026-12-21T23:29:43.678Z",
+   "kind": "edit",
+   "player": "Cameron Williams",
+   "dk_id": "45423993",
+   "team": "DUKE",
+   "proj_before": 13.37,
+   "proj_after": 15,
+   "ours": 10.69,
+   "ours_min": 9.6,
+   "gj": 11.89,
+   "gj_min": 12,
+   "rw": 14.58,
+   "rw_min": 15,
+   "jon_min": 20
   }
  },
  "history": [
@@ -178,6 +194,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 12
+  },
+  {
+   "at": "2026-12-21T23:29:43.678Z",
+   "kind": "edit",
+   "player": "Cameron Williams",
+   "dk_id": "45423993",
+   "team": "DUKE",
+   "proj_before": 13.37,
+   "proj_after": 15,
+   "ours": 10.69,
+   "ours_min": 9.6,
+   "gj": 11.89,
+   "gj_min": 12,
+   "rw": 14.58,
+   "rw_min": 15,
+   "jon_min": 20
   }
  ]
 }
