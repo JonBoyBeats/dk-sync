@@ -17,6 +17,22 @@
    "rw_min": 28,
    "jon_min": 36
   },
+  "45423919": {
+   "at": "2026-12-21T23:31:40.720Z",
+   "kind": "edit",
+   "player": "Trevin Jirak",
+   "dk_id": "45423919",
+   "team": "IOWA",
+   "proj_before": 30.59,
+   "proj_after": 30,
+   "ours": 26,
+   "ours_min": 28.4,
+   "gj": 35.18,
+   "gj_min": 30,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
+  },
   "45423989": {
    "at": "2026-12-21T23:29:51.409Z",
    "kind": "edit",
@@ -482,6 +498,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 20
+  },
+  {
+   "at": "2026-12-21T23:31:40.720Z",
+   "kind": "edit",
+   "player": "Trevin Jirak",
+   "dk_id": "45423919",
+   "team": "IOWA",
+   "proj_before": 30.59,
+   "proj_after": 30,
+   "ours": 26,
+   "ours_min": 28.4,
+   "gj": 35.18,
+   "gj_min": 30,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
   }
  ]
 }
