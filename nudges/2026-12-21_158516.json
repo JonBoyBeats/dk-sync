@@ -2,13 +2,13 @@
  "slate": "2026-12-21_158516",
  "latest": {
   "45423989": {
-   "at": "2026-12-21T23:29:34.569Z",
+   "at": "2026-12-21T23:29:51.409Z",
    "kind": "edit",
    "player": "Rytis Petraitis",
    "dk_id": "45423989",
    "team": "UNM",
-   "proj_before": 18.1,
-   "proj_after": 18,
+   "proj_before": 18,
+   "proj_after": 17.5,
    "ours": 15.8,
    "ours_min": 17.5,
    "gj": 21.7,
@@ -210,6 +210,22 @@
    "rw": 14.58,
    "rw_min": 15,
    "jon_min": 20
+  },
+  {
+   "at": "2026-12-21T23:29:51.409Z",
+   "kind": "edit",
+   "player": "Rytis Petraitis",
+   "dk_id": "45423989",
+   "team": "UNM",
+   "proj_before": 18,
+   "proj_after": 17.5,
+   "ours": 15.8,
+   "ours_min": 17.5,
+   "gj": 21.7,
+   "gj_min": 20,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 12
   }
  ]
 }
