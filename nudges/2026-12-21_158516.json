@@ -65,6 +65,22 @@
    "rw_min": 24,
    "jon_min": 22
   },
+  "45424021": {
+   "at": "2026-12-21T23:31:10.597Z",
+   "kind": "edit",
+   "player": "Ty'Reek Coleman",
+   "dk_id": "45424021",
+   "team": "IOWA",
+   "proj_before": 14.62,
+   "proj_after": 14,
+   "ours": 12.8,
+   "ours_min": 15.4,
+   "gj": 16.55,
+   "gj_min": 18,
+   "rw": 14.62,
+   "rw_min": 19,
+   "jon_min": 12
+  },
   "45424029": {
    "at": "2026-12-21T23:30:23.233Z",
    "kind": "edit",
@@ -418,6 +434,22 @@
    "rw": 17.48,
    "rw_min": 24,
    "jon_min": 22
+  },
+  {
+   "at": "2026-12-21T23:31:10.597Z",
+   "kind": "edit",
+   "player": "Ty'Reek Coleman",
+   "dk_id": "45424021",
+   "team": "IOWA",
+   "proj_before": 14.62,
+   "proj_after": 14,
+   "ours": 12.8,
+   "ours_min": 15.4,
+   "gj": 16.55,
+   "gj_min": 18,
+   "rw": 14.62,
+   "rw_min": 19,
+   "jon_min": 12
   }
  ]
 }
