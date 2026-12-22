@@ -14,6 +14,30 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45432980": {
+   "team": "USC",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 1.23,
+   "floor": 16,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45432982": {
+   "team": "USC",
+   "min": 32,
+   "min_blind": 24,
+   "ppm": 1.16,
+   "floor": 17,
+   "mark": "core",
+   "bump": null,
+   "gj_min": 35,
+   "gj_fp": 40.02,
+   "ppm_auto": true
+  },
   "45432984": {
    "team": "IU",
    "min": 26,
@@ -374,6 +398,18 @@
    "gj_fp": 17.95,
    "ppm_auto": true
   },
+  "45433046": {
+   "team": "USC",
+   "min": 26,
+   "min_blind": 20,
+   "ppm": 0.84,
+   "floor": 7,
+   "mark": null,
+   "bump": -2,
+   "gj_min": 30,
+   "gj_fp": 29.34,
+   "ppm_auto": true
+  },
   "45433048": {
    "team": "OU",
    "min": 26,
@@ -410,6 +446,18 @@
    "gj_fp": 18.95,
    "ppm_auto": true
   },
+  "45433054": {
+   "team": "USC",
+   "min": 26,
+   "min_blind": 26,
+   "ppm": 0.9,
+   "floor": 18,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30,
+   "gj_fp": 28.4,
+   "ppm_auto": true
+  },
   "45433056": {
    "team": "VU",
    "min": 25,
@@ -433,6 +481,18 @@
    "gj_min": 25,
    "gj_fp": 23,
    "ppm_auto": false
+  },
+  "45433060": {
+   "team": "USC",
+   "min": 26,
+   "min_blind": 26,
+   "ppm": 0.92,
+   "floor": 9,
+   "mark": null,
+   "bump": null,
+   "gj_min": 26,
+   "gj_fp": 26.24,
+   "ppm_auto": true
   },
   "45433062": {
    "team": "XAV",
@@ -481,6 +541,18 @@
    "gj_min": 24,
    "gj_fp": 22.36,
    "ppm_auto": false
+  },
+  "45433070": {
+   "team": "USC",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "floor": null,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
   },
   "45433072": {
    "team": "SMU",
@@ -614,6 +686,18 @@
    "gj_fp": 14.34,
    "ppm_auto": true
   },
+  "45433094": {
+   "team": "USC",
+   "min": 22,
+   "min_blind": 24,
+   "ppm": 1.14,
+   "floor": 16,
+   "mark": null,
+   "bump": 1,
+   "gj_min": 20,
+   "gj_fp": 21.95,
+   "ppm_auto": true
+  },
   "45433096": {
    "team": "OU",
    "min": 10,
@@ -637,6 +721,18 @@
    "gj_min": 28,
    "gj_fp": 17.35,
    "ppm_auto": false
+  },
+  "45433100": {
+   "team": "USC",
+   "min": 18,
+   "min_blind": 16,
+   "ppm": 0.98,
+   "floor": 2,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 23.22,
+   "ppm_auto": true
   },
   "45433102": {
    "team": "FDU",
@@ -685,6 +781,18 @@
    "gj_min": 0,
    "gj_fp": 0,
    "ppm_auto": true
+  },
+  "45433110": {
+   "team": "USC",
+   "min": 16,
+   "min_blind": 14,
+   "ppm": 1.4,
+   "floor": 12,
+   "mark": "fade",
+   "bump": null,
+   "gj_min": 17,
+   "gj_fp": 20.86,
+   "ppm_auto": false
   },
   "45433112": {
    "team": "WMU",
@@ -938,6 +1046,18 @@
    "gj_fp": 10.46,
    "ppm_auto": true
   },
+  "45433154": {
+   "team": "USC",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.65,
+   "floor": 7,
+   "mark": null,
+   "bump": null,
+   "gj_min": 14,
+   "gj_fp": 10.28,
+   "ppm_auto": false
+  },
   "45433156": {
    "team": "XAV",
    "min": 8,
@@ -1028,6 +1148,18 @@
    "min_blind": 0,
    "ppm": 0,
    "floor": 1,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45433175": {
+   "team": "USC",
+   "min": 4,
+   "min_blind": 8,
+   "ppm": 1.2,
+   "floor": 2,
    "mark": null,
    "bump": null,
    "gj_min": 0,
@@ -1370,6 +1502,42 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45433255": {
+   "team": "USC",
+   "min": 4,
+   "min_blind": 8,
+   "ppm": 0.5,
+   "floor": 5,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45433257": {
+   "team": "USC",
+   "min": 0,
+   "min_blind": 8,
+   "ppm": 0.71,
+   "floor": 2,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45433259": {
+   "team": "USC",
+   "min": 8,
+   "min_blind": 8,
+   "ppm": 0.51,
+   "floor": 3,
+   "mark": null,
+   "bump": null,
+   "gj_min": 4,
+   "gj_fp": 2.65,
+   "ppm_auto": true
+  },
   "45433263": {
    "team": "VU",
    "min": 0,
@@ -1440,8 +1608,9 @@
   "XAV": "2026-12-22T20:12:45.747Z",
   "OU": "2026-12-22T20:28:13.091Z",
   "SMU": "2026-12-22T20:55:58.965Z",
-  "WMU": "2026-12-22T21:10:59.508Z"
+  "WMU": "2026-12-22T21:10:59.508Z",
+  "USC": "2026-12-22T21:22:54.441Z"
  },
- "saved_at": "2026-12-22T21:10:59.508Z",
+ "saved_at": "2026-12-22T21:22:54.441Z",
  "gj_scale": 0.9
 }
