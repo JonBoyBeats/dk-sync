@@ -1,0 +1,179 @@
+{
+ "kind": "sheet",
+ "slate": "2026-12-22_158518",
+ "players": {
+  "45432992": {
+   "team": "PROV",
+   "min": 31,
+   "min_blind": 31,
+   "ppm": 0.9,
+   "floor": 27,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 27.79,
+   "ppm_auto": true
+  },
+  "45433004": {
+   "team": "PROV",
+   "min": 32,
+   "min_blind": 32,
+   "ppm": 0.86,
+   "floor": 29,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 28.12,
+   "ppm_auto": true
+  },
+  "45433020": {
+   "team": "PROV",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.8,
+   "floor": 7,
+   "mark": null,
+   "bump": null,
+   "gj_min": 19,
+   "gj_fp": 16.66,
+   "ppm_auto": true
+  },
+  "45433036": {
+   "team": "PROV",
+   "min": 20,
+   "min_blind": 22,
+   "ppm": 1.15,
+   "floor": 20,
+   "mark": null,
+   "bump": null,
+   "gj_min": 20,
+   "gj_fp": 22.79,
+   "ppm_auto": true
+  },
+  "45433038": {
+   "team": "PROV",
+   "min": 29,
+   "min_blind": 27,
+   "ppm": 0.95,
+   "floor": 22,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 27.72,
+   "ppm_auto": false
+  },
+  "45433126": {
+   "team": "PROV",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.84,
+   "floor": 10,
+   "mark": null,
+   "bump": null,
+   "gj_min": 18,
+   "gj_fp": 15.93,
+   "ppm_auto": true
+  },
+  "45433152": {
+   "team": "PROV",
+   "min": 12,
+   "min_blind": 14,
+   "ppm": 0.76,
+   "floor": 11,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 10.46,
+   "ppm_auto": true
+  },
+  "45433165": {
+   "team": "PROV",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.78,
+   "floor": 11,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45433169": {
+   "team": "PROV",
+   "min": 8,
+   "min_blind": 8,
+   "ppm": 0.46,
+   "floor": 4,
+   "mark": null,
+   "bump": null,
+   "gj_min": 10,
+   "gj_fp": 6.18,
+   "ppm_auto": true
+  },
+  "45433187": {
+   "team": "PROV",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.41,
+   "floor": 4,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45433195": {
+   "team": "PROV",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.62,
+   "floor": 2,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45433197": {
+   "team": "PROV",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.34,
+   "floor": 1,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45433207": {
+   "team": "PROV",
+   "min": 16,
+   "min_blind": 16,
+   "ppm": 0.49,
+   "floor": 11,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 9.33,
+   "ppm_auto": true
+  },
+  "45433247": {
+   "team": "PROV",
+   "min": 16,
+   "min_blind": 14,
+   "ppm": 0.73,
+   "floor": 11,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 12.92,
+   "ppm_auto": true
+  }
+ },
+ "teams": {
+  "PROV": "2026-12-22T19:41:52.988Z"
+ },
+ "saved_at": "2026-12-22T19:41:52.988Z",
+ "gj_scale": 0.9
+}
