@@ -80,6 +80,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 20
+  },
+  "45433162": {
+   "at": "2026-12-22T23:04:21.682Z",
+   "kind": "edit",
+   "player": "Diing Maiwen",
+   "dk_id": "45433162",
+   "team": "FDU",
+   "proj_before": 13.41,
+   "proj_after": 14,
+   "ours": 10.72,
+   "ours_min": 18.1,
+   "gj": 12.41,
+   "gj_min": 23,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
   }
  },
  "history": [
@@ -306,6 +322,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 20
+  },
+  {
+   "at": "2026-12-22T23:04:21.682Z",
+   "kind": "edit",
+   "player": "Diing Maiwen",
+   "dk_id": "45433162",
+   "team": "FDU",
+   "proj_before": 13.41,
+   "proj_after": 14,
+   "ours": 10.72,
+   "ours_min": 18.1,
+   "gj": 12.41,
+   "gj_min": 23,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
   }
  ]
 }
