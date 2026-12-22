@@ -1,0 +1,55 @@
+{
+ "slate": "2026-12-22_158518",
+ "latest": {
+  "45433136": {
+   "at": "2026-12-22T21:56:23.368Z",
+   "kind": "edit",
+   "player": "Pavle Stosic",
+   "dk_id": "45433136",
+   "team": "FDU",
+   "proj_before": 15.9,
+   "proj_after": 16,
+   "ours": 11.81,
+   "ours_min": 15.3,
+   "gj": 15.06,
+   "gj_min": 17,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 20
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-22T21:56:21.996Z",
+   "kind": "edit",
+   "player": "Pavle Stosic",
+   "dk_id": "45433136",
+   "team": "FDU",
+   "proj_before": 16.06,
+   "proj_after": 15.9,
+   "ours": 11.81,
+   "ours_min": 15.3,
+   "gj": 15.06,
+   "gj_min": 17,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 20
+  },
+  {
+   "at": "2026-12-22T21:56:23.368Z",
+   "kind": "edit",
+   "player": "Pavle Stosic",
+   "dk_id": "45433136",
+   "team": "FDU",
+   "proj_before": 15.9,
+   "proj_after": 16,
+   "ours": 11.81,
+   "ours_min": 15.3,
+   "gj": 15.06,
+   "gj_min": 17,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 20
+  }
+ ]
+}
