@@ -2,6 +2,30 @@
  "kind": "sheet",
  "slate": "2026-12-22_158518",
  "players": {
+  "45432986": {
+   "team": "VU",
+   "min": 33,
+   "min_blind": 33,
+   "ppm": 1.02,
+   "floor": 25,
+   "mark": null,
+   "bump": null,
+   "gj_min": 33,
+   "gj_fp": 39.03,
+   "ppm_auto": false
+  },
+  "45432990": {
+   "team": "VU",
+   "min": 36,
+   "min_blind": 36,
+   "ppm": 0.97,
+   "floor": 34,
+   "mark": "core",
+   "bump": null,
+   "gj_min": 35,
+   "gj_fp": 32.42,
+   "ppm_auto": false
+  },
   "45432992": {
    "team": "PROV",
    "min": 31,
@@ -38,6 +62,18 @@
    "gj_fp": 16.66,
    "ppm_auto": true
   },
+  "45433022": {
+   "team": "VU",
+   "min": 31,
+   "min_blind": 30,
+   "ppm": 0.73,
+   "floor": 27,
+   "mark": null,
+   "bump": null,
+   "gj_min": 33,
+   "gj_fp": 26.65,
+   "ppm_auto": false
+  },
   "45433036": {
    "team": "PROV",
    "min": 20,
@@ -62,6 +98,42 @@
    "gj_fp": 27.72,
    "ppm_auto": false
   },
+  "45433042": {
+   "team": "VU",
+   "min": 34,
+   "min_blind": 34,
+   "ppm": 0.7,
+   "floor": 30,
+   "mark": null,
+   "bump": null,
+   "gj_min": 33,
+   "gj_fp": 24.17,
+   "ppm_auto": true
+  },
+  "45433056": {
+   "team": "VU",
+   "min": 25,
+   "min_blind": 26,
+   "ppm": 0.88,
+   "floor": 22,
+   "mark": null,
+   "bump": null,
+   "gj_min": 25,
+   "gj_fp": 23.18,
+   "ppm_auto": false
+  },
+  "45433078": {
+   "team": "VU",
+   "min": 32,
+   "min_blind": 32,
+   "ppm": 0.58,
+   "floor": 28,
+   "mark": null,
+   "bump": null,
+   "gj_min": 32,
+   "gj_fp": 20.92,
+   "ppm_auto": false
+  },
   "45433126": {
    "team": "PROV",
    "min": 18,
@@ -72,6 +144,18 @@
    "bump": null,
    "gj_min": 18,
    "gj_fp": 15.93,
+   "ppm_auto": true
+  },
+  "45433140": {
+   "team": "VU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.94,
+   "floor": 1,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
    "ppm_auto": true
   },
   "45433152": {
@@ -146,6 +230,18 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45433201": {
+   "team": "VU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.48,
+   "floor": 2,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45433207": {
    "team": "PROV",
    "min": 16,
@@ -169,11 +265,48 @@
    "gj_min": 16,
    "gj_fp": 12.92,
    "ppm_auto": true
+  },
+  "45433263": {
+   "team": "VU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "floor": null,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45433265": {
+   "team": "VU",
+   "min": 7,
+   "min_blind": 7,
+   "ppm": 0.37,
+   "floor": 6,
+   "mark": null,
+   "bump": null,
+   "gj_min": 7,
+   "gj_fp": 4.1,
+   "ppm_auto": true
+  },
+  "45433267": {
+   "team": "VU",
+   "min": 2,
+   "min_blind": 2,
+   "ppm": 0.13,
+   "floor": 2,
+   "mark": null,
+   "bump": null,
+   "gj_min": 2,
+   "gj_fp": 1.43,
+   "ppm_auto": true
   }
  },
  "teams": {
-  "PROV": "2026-12-22T19:41:52.988Z"
+  "PROV": "2026-12-22T19:41:52.988Z",
+  "VU": "2026-12-22T19:42:03.683Z"
  },
- "saved_at": "2026-12-22T19:41:52.988Z",
+ "saved_at": "2026-12-22T19:42:03.683Z",
  "gj_scale": 0.9
 }
