@@ -17,6 +17,22 @@
    "rw_min": null,
    "jon_min": 32
   },
+  "45432988": {
+   "at": "2026-12-22T23:03:52.900Z",
+   "kind": "edit",
+   "player": "Xzayvier Brown",
+   "dk_id": "45432988",
+   "team": "OU",
+   "proj_before": 29.42,
+   "proj_after": 30,
+   "ours": 23.36,
+   "ours_min": 31.4,
+   "gj": 27.42,
+   "gj_min": 30,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 32
+  },
   "45433054": {
    "at": "2026-12-22T23:03:25.470Z",
    "kind": "edit",
@@ -207,6 +223,22 @@
    "ours_min": 29,
    "gj": 40.02,
    "gj_min": 35,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 32
+  },
+  {
+   "at": "2026-12-22T23:03:52.900Z",
+   "kind": "edit",
+   "player": "Xzayvier Brown",
+   "dk_id": "45432988",
+   "team": "OU",
+   "proj_before": 29.42,
+   "proj_after": 30,
+   "ours": 23.36,
+   "ours_min": 31.4,
+   "gj": 27.42,
+   "gj_min": 30,
    "rw": null,
    "rw_min": null,
    "jon_min": 32
