@@ -65,6 +65,22 @@
    "rw_min": null,
    "jon_min": 27
   },
+  "45463730": {
+   "at": "2026-12-23T21:51:03.396Z",
+   "kind": "edit",
+   "player": "Damarius Owens",
+   "dk_id": "45463730",
+   "team": "MARQ",
+   "proj_before": 17.85,
+   "proj_after": 20.5,
+   "ours": 14.72,
+   "ours_min": 21.8,
+   "gj": 17.85,
+   "gj_min": 21,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 24
+  },
   "45463732": {
    "at": "2026-12-23T20:18:36.836Z",
    "kind": "edit",
@@ -258,6 +274,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 18
+  },
+  {
+   "at": "2026-12-23T21:51:03.396Z",
+   "kind": "edit",
+   "player": "Damarius Owens",
+   "dk_id": "45463730",
+   "team": "MARQ",
+   "proj_before": 17.85,
+   "proj_after": 20.5,
+   "ours": 14.72,
+   "ours_min": 21.8,
+   "gj": 17.85,
+   "gj_min": 21,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 24
   }
  ]
 }
