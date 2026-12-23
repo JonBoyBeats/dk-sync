@@ -49,6 +49,22 @@
    "rw_min": null,
    "jon_min": 0
   },
+  "45463654": {
+   "at": "2026-12-23T21:51:31.384Z",
+   "kind": "edit",
+   "player": "Sananda Fru",
+   "dk_id": "45463654",
+   "team": "MARQ",
+   "proj_before": 27.09,
+   "proj_after": 28,
+   "ours": 24.01,
+   "ours_min": 28.4,
+   "gj": 27.09,
+   "gj_min": 26,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 27
+  },
   "45463676": {
    "at": "2026-12-23T21:51:10.671Z",
    "kind": "edit",
@@ -354,6 +370,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 32
+  },
+  {
+   "at": "2026-12-23T21:51:31.384Z",
+   "kind": "edit",
+   "player": "Sananda Fru",
+   "dk_id": "45463654",
+   "team": "MARQ",
+   "proj_before": 27.09,
+   "proj_after": 28,
+   "ours": 24.01,
+   "ours_min": 28.4,
+   "gj": 27.09,
+   "gj_min": 26,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 27
   }
  ]
 }
