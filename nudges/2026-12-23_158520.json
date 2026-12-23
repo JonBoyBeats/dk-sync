@@ -1,0 +1,39 @@
+{
+ "slate": "2026-12-23_158520",
+ "latest": {
+  "45463630": {
+   "at": "2026-12-23T20:17:39.167Z",
+   "kind": "edit",
+   "player": "Hudson Mayes",
+   "dk_id": "45463630",
+   "team": "UNM",
+   "proj_before": 28.87,
+   "proj_after": 32.5,
+   "ours": 26.27,
+   "ours_min": 27.4,
+   "gj": 28.87,
+   "gj_min": 25,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 28
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-23T20:17:39.167Z",
+   "kind": "edit",
+   "player": "Hudson Mayes",
+   "dk_id": "45463630",
+   "team": "UNM",
+   "proj_before": 28.87,
+   "proj_after": 32.5,
+   "ours": 26.27,
+   "ours_min": 27.4,
+   "gj": 28.87,
+   "gj_min": 25,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 28
+  }
+ ]
+}
