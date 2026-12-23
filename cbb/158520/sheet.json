@@ -24,7 +24,11 @@
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": 32,
+   "high": 39.1,
+   "low_auto": true,
+   "high_auto": true
   },
   "45463612": {
    "team": "UCONN",
@@ -60,7 +64,11 @@
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": 29,
+   "high": 37.1,
+   "low_auto": true,
+   "high_auto": true
   },
   "45463634": {
    "team": "UCONN",
@@ -79,24 +87,32 @@
    "min": 35,
    "min_blind": 35,
    "ppm": 0.78,
-   "floor": 29,
+   "floor": 31,
    "mark": null,
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": 31,
+   "high": 37.2,
+   "low_auto": false,
+   "high_auto": true
   },
   "45463650": {
    "team": "GU",
    "min": 26,
    "min_blind": 26,
    "ppm": 1.06,
-   "floor": 20,
+   "floor": 21,
    "mark": null,
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": 21,
+   "high": 29.1,
+   "low_auto": true,
+   "high_auto": true
   },
   "45463658": {
    "team": "UCONN",
@@ -132,7 +148,11 @@
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": 18,
+   "high": 26.1,
+   "low_auto": false,
+   "high_auto": true
   },
   "45463700": {
    "team": "GU",
@@ -144,7 +164,11 @@
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": null,
+   "high": null,
+   "low_auto": true,
+   "high_auto": true
   },
   "45463722": {
    "team": "UCONN",
@@ -168,7 +192,11 @@
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": 4,
+   "high": 15.3,
+   "low_auto": false,
+   "high_auto": true
   },
   "45463768": {
    "team": "UCONN",
@@ -187,12 +215,16 @@
    "min": 18,
    "min_blind": 18,
    "ppm": 0.52,
-   "floor": 12,
+   "floor": 13,
    "mark": null,
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": 13,
+   "high": 27,
+   "low_auto": false,
+   "high_auto": true
   },
   "45463780": {
    "team": "UCONN",
@@ -211,12 +243,16 @@
    "min": 0,
    "min_blind": 0,
    "ppm": 0.71,
-   "floor": 2,
+   "floor": 0,
    "mark": null,
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": 0,
+   "high": 7,
+   "low_auto": true,
+   "high_auto": true
   },
   "45463812": {
    "team": "UCONN",
@@ -235,24 +271,32 @@
    "min": 4,
    "min_blind": 4,
    "ppm": 0.62,
-   "floor": 3,
+   "floor": 0,
    "mark": null,
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": 0,
+   "high": 9.2,
+   "low_auto": false,
+   "high_auto": true
   },
   "45463858": {
    "team": "GU",
    "min": 4,
    "min_blind": 4,
    "ppm": 1.1,
-   "floor": 1,
+   "floor": 0,
    "mark": null,
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": 0,
+   "high": 7,
+   "low_auto": false,
+   "high_auto": true
   },
   "45463890": {
    "team": "UCONN",
@@ -271,18 +315,22 @@
    "min": 8,
    "min_blind": 8,
    "ppm": 0.41,
-   "floor": 6,
+   "floor": 4,
    "mark": null,
    "bump": null,
    "gj_min": null,
    "gj_fp": null,
-   "ppm_auto": true
+   "ppm_auto": true,
+   "low": 4,
+   "high": 16,
+   "low_auto": false,
+   "high_auto": true
   }
  },
  "teams": {
-  "GU": "2026-12-23T12:17:15.965Z",
+  "GU": "2026-12-23T15:00:16.235Z",
   "UCONN": "2026-12-23T12:24:50.734Z"
  },
- "saved_at": "2026-12-23T12:24:50.734Z",
+ "saved_at": "2026-12-23T15:00:16.235Z",
  "gj_scale": 0.9
 }
