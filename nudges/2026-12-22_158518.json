@@ -65,6 +65,22 @@
    "rw_min": null,
    "jon_min": 26
   },
+  "45433058": {
+   "at": "2026-12-23T00:14:39.895Z",
+   "kind": "edit",
+   "player": "Katrelle Harmon",
+   "dk_id": "45433058",
+   "team": "CRE",
+   "proj_before": 23,
+   "proj_after": 17,
+   "ours": 18.55,
+   "ours_min": 25.3,
+   "gj": 23,
+   "gj_min": 25,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
+  },
   "45433084": {
    "at": "2026-12-23T00:13:04.908Z",
    "kind": "edit",
@@ -450,6 +466,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 37
+  },
+  {
+   "at": "2026-12-23T00:14:39.895Z",
+   "kind": "edit",
+   "player": "Katrelle Harmon",
+   "dk_id": "45433058",
+   "team": "CRE",
+   "proj_before": 23,
+   "proj_after": 17,
+   "ours": 18.55,
+   "ours_min": 25.3,
+   "gj": 23,
+   "gj_min": 25,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
   }
  ]
 }
