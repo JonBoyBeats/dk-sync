@@ -114,13 +114,13 @@
    "jon_min": 30
   },
   "45433086": {
-   "at": "2026-12-23T00:15:46.756Z",
+   "at": "2026-12-23T00:19:07.714Z",
    "kind": "edit",
    "player": "Austin Swartz",
    "dk_id": "45433086",
    "team": "CRE",
-   "proj_before": 26.4,
-   "proj_after": 24,
+   "proj_before": 24,
+   "proj_after": 21,
    "ours": 18.8,
    "ours_min": 28.8,
    "gj": 26.4,
@@ -706,6 +706,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 26
+  },
+  {
+   "at": "2026-12-23T00:19:07.714Z",
+   "kind": "edit",
+   "player": "Austin Swartz",
+   "dk_id": "45433086",
+   "team": "CRE",
+   "proj_before": 24,
+   "proj_after": 21,
+   "ours": 18.8,
+   "ours_min": 28.8,
+   "gj": 26.4,
+   "gj_min": 32,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 32
   }
  ]
 }
