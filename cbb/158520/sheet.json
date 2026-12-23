@@ -18,6 +18,22 @@
    "low_auto": false,
    "high_auto": false
   },
+  "45463606": {
+   "team": "STJN",
+   "min": 36,
+   "min_blind": 34,
+   "ppm": 1.09,
+   "floor": 29,
+   "mark": null,
+   "bump": null,
+   "gj_min": 37,
+   "gj_fp": 40.16,
+   "ppm_auto": true,
+   "low": 29,
+   "high": 38,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463608": {
    "team": "UNM",
    "min": 36,
@@ -111,6 +127,22 @@
    "ppm_auto": true,
    "low": 28,
    "high": 35,
+   "low_auto": false,
+   "high_auto": true
+  },
+  "45463620": {
+   "team": "STJN",
+   "min": 38,
+   "min_blind": 37,
+   "ppm": 0.89,
+   "floor": 34,
+   "mark": null,
+   "bump": null,
+   "gj_min": 37,
+   "gj_fp": 33.01,
+   "ppm_auto": true,
+   "low": 34,
+   "high": 39,
    "low_auto": false,
    "high_auto": true
   },
@@ -239,6 +271,22 @@
    "ppm_auto": true,
    "low": 26,
    "high": 35,
+   "low_auto": false,
+   "high_auto": true
+  },
+  "45463638": {
+   "team": "STJN",
+   "min": 33,
+   "min_blind": 30,
+   "ppm": 1.09,
+   "floor": 22,
+   "mark": null,
+   "bump": null,
+   "gj_min": 32,
+   "gj_fp": 34.73,
+   "ppm_auto": true,
+   "low": 22,
+   "high": 38,
    "low_auto": false,
    "high_auto": true
   },
@@ -498,6 +546,22 @@
    "low_auto": true,
    "high_auto": false
   },
+  "45463674": {
+   "team": "STJN",
+   "min": 31,
+   "min_blind": 30,
+   "ppm": 0.81,
+   "floor": 19,
+   "mark": null,
+   "bump": null,
+   "gj_min": 32,
+   "gj_fp": 25.94,
+   "ppm_auto": true,
+   "low": 19,
+   "high": 38,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463676": {
    "team": "MARQ",
    "min": 30,
@@ -528,6 +592,22 @@
    "low": 20,
    "high": 34,
    "low_auto": false,
+   "high_auto": true
+  },
+  "45463680": {
+   "team": "STJN",
+   "min": 0,
+   "min_blind": 30,
+   "ppm": 0.85,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
    "high_auto": true
   },
   "45463682": {
@@ -962,6 +1042,38 @@
    "low_auto": false,
    "high_auto": false
   },
+  "45463750": {
+   "team": "STJN",
+   "min": 15,
+   "min_blind": 8,
+   "ppm": 0.87,
+   "floor": 4,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 13.85,
+   "ppm_auto": true,
+   "low": 4,
+   "high": 16,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45463752": {
+   "team": "STJN",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463754": {
    "team": "UNM",
    "min": 16,
@@ -1106,6 +1218,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45463778": {
+   "team": "STJN",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.71,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463780": {
    "team": "UCONN",
    "min": 32,
@@ -1154,6 +1282,38 @@
    "low_auto": true,
    "high_auto": false
   },
+  "45463786": {
+   "team": "STJN",
+   "min": 23,
+   "min_blind": 12,
+   "ppm": 0.73,
+   "floor": 9,
+   "mark": null,
+   "bump": null,
+   "gj_min": 20,
+   "gj_fp": 14.66,
+   "ppm_auto": true,
+   "low": 9,
+   "high": 24,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45463788": {
+   "team": "STJN",
+   "min": 12,
+   "min_blind": 10,
+   "ppm": 0.57,
+   "floor": 6,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 6.82,
+   "ppm_auto": true,
+   "low": 6,
+   "high": 16,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463790": {
    "team": "ORST",
    "min": 10,
@@ -1169,6 +1329,22 @@
    "high": 16,
    "low_auto": false,
    "high_auto": false
+  },
+  "45463794": {
+   "team": "STJN",
+   "min": 4,
+   "min_blind": 0,
+   "ppm": 0.72,
+   "floor": 2,
+   "mark": null,
+   "bump": null,
+   "gj_min": 3,
+   "gj_fp": 2.16,
+   "ppm_auto": true,
+   "low": 2,
+   "high": 7,
+   "low_auto": true,
+   "high_auto": true
   },
   "45463796": {
    "team": "MARQ",
@@ -1474,6 +1650,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45463850": {
+   "team": "STJN",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.67,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 3,
+   "gj_fp": 2.01,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463852": {
    "team": "GU",
    "min": 4,
@@ -1586,6 +1778,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45463874": {
+   "team": "STJN",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463878": {
    "team": "BSU",
    "min": 0,
@@ -1604,6 +1812,22 @@
   },
   "45463886": {
    "team": "STC",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45463888": {
+   "team": "STJN",
    "min": 0,
    "min_blind": 0,
    "ppm": null,
@@ -1650,6 +1874,22 @@
    "low_auto": false,
    "high_auto": true
   },
+  "45463894": {
+   "team": "STJN",
+   "min": 8,
+   "min_blind": 4,
+   "ppm": 0.58,
+   "floor": 2,
+   "mark": null,
+   "bump": null,
+   "gj_min": 8,
+   "gj_fp": 4.63,
+   "ppm_auto": true,
+   "low": 2,
+   "high": 10,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463896": {
    "team": "GU",
    "min": 8,
@@ -1675,8 +1915,9 @@
   "ORST": "2026-12-23T18:29:43.617Z",
   "STC": "2026-12-23T18:39:28.005Z",
   "MARQ": "2026-12-23T18:44:14.292Z",
-  "BUTLE": "2026-12-23T18:51:42.470Z"
+  "BUTLE": "2026-12-23T18:51:42.470Z",
+  "STJN": "2026-12-23T18:57:25.641Z"
  },
- "saved_at": "2026-12-23T18:51:42.470Z",
+ "saved_at": "2026-12-23T18:57:25.641Z",
  "gj_scale": 0.9
 }
