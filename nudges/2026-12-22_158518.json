@@ -49,6 +49,22 @@
    "rw_min": null,
    "jon_min": 26
   },
+  "45433084": {
+   "at": "2026-12-23T00:10:48.813Z",
+   "kind": "edit",
+   "player": "Jackson McAndrew",
+   "dk_id": "45433084",
+   "team": "CRE",
+   "proj_before": 26.06,
+   "proj_after": 16,
+   "ours": 17.24,
+   "ours_min": 25.1,
+   "gj": 26.06,
+   "gj_min": 28,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
+  },
   "45433090": {
    "at": "2026-12-22T23:04:09.160Z",
    "kind": "edit",
@@ -354,6 +370,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 32
+  },
+  {
+   "at": "2026-12-23T00:10:48.813Z",
+   "kind": "edit",
+   "player": "Jackson McAndrew",
+   "dk_id": "45433084",
+   "team": "CRE",
+   "proj_before": 26.06,
+   "proj_after": 16,
+   "ours": 17.24,
+   "ours_min": 25.1,
+   "gj": 26.06,
+   "gj_min": 28,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
   }
  ]
 }
