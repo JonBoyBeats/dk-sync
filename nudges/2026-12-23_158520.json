@@ -129,6 +129,22 @@
    "rw_min": null,
    "jon_min": 27
   },
+  "45463718": {
+   "at": "2026-12-23T22:31:50.685Z",
+   "kind": "edit",
+   "player": "Terry Copeland Jr.",
+   "dk_id": "45463718",
+   "team": "SHU",
+   "proj_before": 17.02,
+   "proj_after": 27,
+   "ours": 16.88,
+   "ours_min": 17.2,
+   "gj": 17.02,
+   "gj_min": 18.5,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
+  },
   "45463730": {
    "at": "2026-12-23T21:51:03.396Z",
    "kind": "edit",
@@ -418,6 +434,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 16
+  },
+  {
+   "at": "2026-12-23T22:31:50.685Z",
+   "kind": "edit",
+   "player": "Terry Copeland Jr.",
+   "dk_id": "45463718",
+   "team": "SHU",
+   "proj_before": 17.02,
+   "proj_after": 27,
+   "ours": 16.88,
+   "ours_min": 17.2,
+   "gj": 17.02,
+   "gj_min": 18.5,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
   }
  ]
 }
