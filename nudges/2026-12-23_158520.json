@@ -129,6 +129,22 @@
    "rw_min": null,
    "jon_min": 27
   },
+  "45463710": {
+   "at": "2026-12-23T22:31:59.381Z",
+   "kind": "edit",
+   "player": "Trey Parker",
+   "dk_id": "45463710",
+   "team": "SHU",
+   "proj_before": 18.74,
+   "proj_after": 20,
+   "ours": 18.78,
+   "ours_min": 22.8,
+   "gj": 18.74,
+   "gj_min": 22.5,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 24
+  },
   "45463718": {
    "at": "2026-12-23T22:31:50.685Z",
    "kind": "edit",
@@ -482,6 +498,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 20
+  },
+  {
+   "at": "2026-12-23T22:31:59.381Z",
+   "kind": "edit",
+   "player": "Trey Parker",
+   "dk_id": "45463710",
+   "team": "SHU",
+   "proj_before": 18.74,
+   "proj_after": 20,
+   "ours": 18.78,
+   "ours_min": 22.8,
+   "gj": 18.74,
+   "gj_min": 22.5,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 24
   }
  ]
 }
