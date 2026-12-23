@@ -193,6 +193,22 @@
    "rw_min": null,
    "jon_min": 20
   },
+  "45433148": {
+   "at": "2026-12-23T00:17:20.848Z",
+   "kind": "edit",
+   "player": "Trevon Carter-Givens",
+   "dk_id": "45433148",
+   "team": "CRE",
+   "proj_before": 14.69,
+   "proj_after": 12,
+   "ours": 5.29,
+   "ours_min": 7.2,
+   "gj": 14.69,
+   "gj_min": 16,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 15
+  },
   "45433162": {
    "at": "2026-12-22T23:04:21.682Z",
    "kind": "edit",
@@ -626,6 +642,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 16
+  },
+  {
+   "at": "2026-12-23T00:17:20.848Z",
+   "kind": "edit",
+   "player": "Trevon Carter-Givens",
+   "dk_id": "45433148",
+   "team": "CRE",
+   "proj_before": 14.69,
+   "proj_after": 12,
+   "ours": 5.29,
+   "ours_min": 7.2,
+   "gj": 14.69,
+   "gj_min": 16,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 15
   }
  ]
 }
