@@ -516,7 +516,7 @@
   },
   "45463668": {
    "team": "SHU",
-   "min": 30,
+   "min": 31,
    "min_blind": 30,
    "ppm": 0.82,
    "floor": 18,
@@ -660,16 +660,16 @@
   },
   "45463686": {
    "team": "SHU",
-   "min": 20,
+   "min": 0,
    "min_blind": 20,
    "ppm": 0.87,
-   "floor": 18,
+   "floor": 0,
    "mark": null,
    "bump": null,
    "gj_min": 19,
    "gj_fp": 16.53,
    "ppm_auto": true,
-   "low": 18,
+   "low": 0,
    "high": 26,
    "low_auto": true,
    "high_auto": false
@@ -852,7 +852,7 @@
   },
   "45463710": {
    "team": "SHU",
-   "min": 23,
+   "min": 24,
    "min_blind": 23,
    "ppm": 0.83,
    "floor": 22,
@@ -916,7 +916,7 @@
   },
   "45463718": {
    "team": "SHU",
-   "min": 20,
+   "min": 30,
    "min_blind": 20,
    "ppm": 0.92,
    "floor": 12,
@@ -926,7 +926,7 @@
    "gj_fp": 17.02,
    "ppm_auto": true,
    "low": 12,
-   "high": 22,
+   "high": 30,
    "low_auto": true,
    "high_auto": true
   },
@@ -1268,7 +1268,7 @@
   },
   "45463762": {
    "team": "SHU",
-   "min": 16,
+   "min": 20,
    "min_blind": 16,
    "ppm": 0.73,
    "floor": 8,
@@ -1278,7 +1278,7 @@
    "gj_fp": 11.25,
    "ppm_auto": true,
    "low": 8,
-   "high": 17,
+   "high": 20,
    "low_auto": false,
    "high_auto": true
   },
@@ -1300,7 +1300,7 @@
   },
   "45463766": {
    "team": "SHU",
-   "min": 8,
+   "min": 10,
    "min_blind": 8,
    "ppm": 0.56,
    "floor": 5,
@@ -1508,7 +1508,7 @@
   },
   "45463792": {
    "team": "SHU",
-   "min": 10,
+   "min": 12,
    "min_blind": 10,
    "ppm": 0.61,
    "floor": 6,
@@ -2157,8 +2157,8 @@
   "MARQ": "2026-12-23T21:37:12.600Z",
   "BUTLE": "2026-12-23T20:16:53.724Z",
   "STJN": "2026-12-23T20:16:53.724Z",
-  "SHU": "2026-12-23T20:16:53.724Z"
+  "SHU": "2026-12-23T22:30:13.728Z"
  },
- "saved_at": "2026-12-23T21:37:12.600Z",
+ "saved_at": "2026-12-23T22:30:13.728Z",
  "gj_scale": 0.9
 }
