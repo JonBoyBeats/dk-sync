@@ -66,6 +66,22 @@
    "low_auto": false,
    "high_auto": true
   },
+  "45463614": {
+   "team": "ORST",
+   "min": 32,
+   "min_blind": 33,
+   "ppm": 1.13,
+   "floor": 26,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30.5,
+   "gj_fp": 34.59,
+   "ppm_auto": true,
+   "low": 26,
+   "high": 35,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463618": {
    "team": "UCONN",
    "min": 32,
@@ -80,6 +96,38 @@
    "low": 24,
    "high": 35,
    "low_auto": false,
+   "high_auto": true
+  },
+  "45463622": {
+   "team": "ORST",
+   "min": 33,
+   "min_blind": 34,
+   "ppm": 0.95,
+   "floor": 22,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30.5,
+   "gj_fp": 28.96,
+   "ppm_auto": true,
+   "low": 22,
+   "high": 34,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45463624": {
+   "team": "ORST",
+   "min": 35,
+   "min_blind": 36,
+   "ppm": 1.04,
+   "floor": 29,
+   "mark": null,
+   "bump": null,
+   "gj_min": 33,
+   "gj_fp": 34.21,
+   "ppm_auto": true,
+   "low": 29,
+   "high": 38,
+   "low_auto": true,
    "high_auto": true
   },
   "45463626": {
@@ -176,6 +224,22 @@
    "low": 31,
    "high": 39,
    "low_auto": false,
+   "high_auto": true
+  },
+  "45463648": {
+   "team": "ORST",
+   "min": 28,
+   "min_blind": 27,
+   "ppm": 0.91,
+   "floor": 22,
+   "mark": null,
+   "bump": null,
+   "gj_min": 29.5,
+   "gj_fp": 26.73,
+   "ppm_auto": true,
+   "low": 22,
+   "high": 34,
+   "low_auto": true,
    "high_auto": true
   },
   "45463650": {
@@ -290,6 +354,22 @@
    "low_auto": false,
    "high_auto": true
   },
+  "45463688": {
+   "team": "ORST",
+   "min": 25,
+   "min_blind": 24,
+   "ppm": 0.91,
+   "floor": 20,
+   "mark": null,
+   "bump": null,
+   "gj_min": 21.5,
+   "gj_fp": 19.56,
+   "ppm_auto": true,
+   "low": 20,
+   "high": 27,
+   "low_auto": false,
+   "high_auto": true
+  },
   "45463692": {
    "team": "GU",
    "min": 24,
@@ -305,6 +385,22 @@
    "high": 27,
    "low_auto": false,
    "high_auto": true
+  },
+  "45463696": {
+   "team": "ORST",
+   "min": 21,
+   "min_blind": 20,
+   "ppm": 0.83,
+   "floor": 18,
+   "mark": null,
+   "bump": null,
+   "gj_min": 21.5,
+   "gj_fp": 17.91,
+   "ppm_auto": true,
+   "low": 18,
+   "high": 22,
+   "low_auto": false,
+   "high_auto": false
   },
   "45463700": {
    "team": "GU",
@@ -402,6 +498,22 @@
    "low_auto": false,
    "high_auto": false
   },
+  "45463736": {
+   "team": "ORST",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.79,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 1,
+   "gj_fp": 0.79,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 8,
+   "low_auto": true,
+   "high_auto": false
+  },
   "45463738": {
    "team": "UNM",
    "min": 18,
@@ -416,6 +528,22 @@
    "low": 10,
    "high": 22,
    "low_auto": false,
+   "high_auto": false
+  },
+  "45463740": {
+   "team": "ORST",
+   "min": 12,
+   "min_blind": 12,
+   "ppm": 0.99,
+   "floor": 8,
+   "mark": null,
+   "bump": null,
+   "gj_min": 13.5,
+   "gj_fp": 13.38,
+   "ppm_auto": true,
+   "low": 8,
+   "high": 16,
+   "low_auto": true,
    "high_auto": false
   },
   "45463746": {
@@ -562,6 +690,38 @@
    "low_auto": true,
    "high_auto": false
   },
+  "45463790": {
+   "team": "ORST",
+   "min": 10,
+   "min_blind": 10,
+   "ppm": 0.8,
+   "floor": 9,
+   "mark": null,
+   "bump": null,
+   "gj_min": 11.5,
+   "gj_fp": 9.23,
+   "ppm_auto": true,
+   "low": 9,
+   "high": 16,
+   "low_auto": false,
+   "high_auto": false
+  },
+  "45463800": {
+   "team": "ORST",
+   "min": 4,
+   "min_blind": 4,
+   "ppm": 0.62,
+   "floor": 1,
+   "mark": null,
+   "bump": null,
+   "gj_min": 7.5,
+   "gj_fp": 4.65,
+   "ppm_auto": true,
+   "low": 1,
+   "high": 8,
+   "low_auto": true,
+   "high_auto": false
+  },
   "45463802": {
    "team": "UNM",
    "min": 4,
@@ -647,6 +807,38 @@
    "min": 0,
    "min_blind": 0,
    "ppm": 0.75,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45463844": {
+   "team": "ORST",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 8,
+   "low_auto": true,
+   "high_auto": false
+  },
+  "45463846": {
+   "team": "ORST",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
    "floor": 0,
    "mark": null,
    "bump": null,
@@ -791,8 +983,9 @@
   "GU": "2026-12-23T16:28:28.051Z",
   "UCONN": "2026-12-23T16:27:26.800Z",
   "UNM": "2026-12-23T15:51:57.832Z",
-  "BSU": "2026-12-23T16:35:30.663Z"
+  "BSU": "2026-12-23T16:35:30.663Z",
+  "ORST": "2026-12-23T16:43:57.646Z"
  },
- "saved_at": "2026-12-23T16:35:30.663Z",
+ "saved_at": "2026-12-23T16:43:57.646Z",
  "gj_scale": 0.9
 }
