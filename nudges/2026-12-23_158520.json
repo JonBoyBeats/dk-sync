@@ -97,6 +97,22 @@
    "rw_min": null,
    "jon_min": 15
   },
+  "45463704": {
+   "at": "2026-12-23T21:51:34.853Z",
+   "kind": "edit",
+   "player": "Joshua Clark",
+   "dk_id": "45463704",
+   "team": "MARQ",
+   "proj_before": 17.59,
+   "proj_after": 17,
+   "ours": 13.24,
+   "ours_min": 14.8,
+   "gj": 17.59,
+   "gj_min": 17,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 16
+  },
   "45463706": {
    "at": "2026-12-23T21:50:53.715Z",
    "kind": "edit",
@@ -386,6 +402,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 27
+  },
+  {
+   "at": "2026-12-23T21:51:34.853Z",
+   "kind": "edit",
+   "player": "Joshua Clark",
+   "dk_id": "45463704",
+   "team": "MARQ",
+   "proj_before": 17.59,
+   "proj_after": 17,
+   "ours": 13.24,
+   "ours_min": 14.8,
+   "gj": 17.59,
+   "gj_min": 17,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 16
   }
  ]
 }
