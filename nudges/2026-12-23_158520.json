@@ -16,6 +16,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 28
+  },
+  "45463702": {
+   "at": "2026-12-23T20:17:47.066Z",
+   "kind": "edit",
+   "player": "Rytis Petraitis",
+   "dk_id": "45463702",
+   "team": "UNM",
+   "proj_before": 18.99,
+   "proj_after": 16,
+   "ours": 13.6,
+   "ours_min": 14.8,
+   "gj": 18.99,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 15
   }
  },
  "history": [
@@ -34,6 +50,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 28
+  },
+  {
+   "at": "2026-12-23T20:17:47.066Z",
+   "kind": "edit",
+   "player": "Rytis Petraitis",
+   "dk_id": "45463702",
+   "team": "UNM",
+   "proj_before": 18.99,
+   "proj_after": 16,
+   "ours": 13.6,
+   "ours_min": 14.8,
+   "gj": 18.99,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 15
   }
  ]
 }
