@@ -97,6 +97,22 @@
    "rw_min": null,
    "jon_min": 32
   },
+  "45463698": {
+   "at": "2026-12-23T22:32:07.727Z",
+   "kind": "edit",
+   "player": "Elijah Fisher",
+   "dk_id": "45463698",
+   "team": "SHU",
+   "proj_before": 18.29,
+   "proj_after": 19,
+   "ours": 17.09,
+   "ours_min": 22.4,
+   "gj": 18.29,
+   "gj_min": 24,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 25
+  },
   "45463702": {
    "at": "2026-12-23T20:17:47.066Z",
    "kind": "edit",
@@ -546,6 +562,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 32
+  },
+  {
+   "at": "2026-12-23T22:32:07.727Z",
+   "kind": "edit",
+   "player": "Elijah Fisher",
+   "dk_id": "45463698",
+   "team": "SHU",
+   "proj_before": 18.29,
+   "proj_after": 19,
+   "ours": 17.09,
+   "ours_min": 22.4,
+   "gj": 18.29,
+   "gj_min": 24,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 25
   }
  ]
 }
