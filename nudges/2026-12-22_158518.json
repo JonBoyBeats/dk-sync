@@ -162,13 +162,13 @@
    "jon_min": 16
   },
   "45433134": {
-   "at": "2026-12-23T00:15:07.263Z",
+   "at": "2026-12-23T00:17:24.422Z",
    "kind": "edit",
    "player": "Brody Robinson",
    "dk_id": "45433134",
    "team": "CRE",
-   "proj_before": 16.56,
-   "proj_after": 7,
+   "proj_before": 7,
+   "proj_after": 10,
    "ours": 1.21,
    "ours_min": 1.4,
    "gj": 15.56,
@@ -658,6 +658,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 15
+  },
+  {
+   "at": "2026-12-23T00:17:24.422Z",
+   "kind": "edit",
+   "player": "Brody Robinson",
+   "dk_id": "45433134",
+   "team": "CRE",
+   "proj_before": 7,
+   "proj_after": 10,
+   "ours": 1.21,
+   "ours_min": 1.4,
+   "gj": 15.56,
+   "gj_min": 16,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 16
   }
  ]
 }
