@@ -193,6 +193,22 @@
    "rw_min": null,
    "jon_min": 12
   },
+  "45463762": {
+   "at": "2026-12-23T22:31:55.161Z",
+   "kind": "edit",
+   "player": "Mayar Wol",
+   "dk_id": "45463762",
+   "team": "SHU",
+   "proj_before": 11.25,
+   "proj_after": 14,
+   "ours": 8.75,
+   "ours_min": 11.6,
+   "gj": 11.25,
+   "gj_min": 15.5,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 20
+  },
   "45463776": {
    "at": "2026-12-23T21:50:59.118Z",
    "kind": "edit",
@@ -450,6 +466,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 30
+  },
+  {
+   "at": "2026-12-23T22:31:55.161Z",
+   "kind": "edit",
+   "player": "Mayar Wol",
+   "dk_id": "45463762",
+   "team": "SHU",
+   "proj_before": 11.25,
+   "proj_after": 14,
+   "ours": 8.75,
+   "ours_min": 11.6,
+   "gj": 11.25,
+   "gj_min": 15.5,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 20
   }
  ]
 }
