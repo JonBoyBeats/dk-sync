@@ -50,13 +50,13 @@
    "jon_min": 32
   },
   "45432996": {
-   "at": "2026-12-23T00:13:34.485Z",
+   "at": "2026-12-23T00:18:13.881Z",
    "kind": "edit",
    "player": "Wes Enis",
    "dk_id": "45432996",
    "team": "CRE",
-   "proj_before": 35.01,
-   "proj_after": 29,
+   "proj_before": 29,
+   "proj_after": 30,
    "ours": 28.96,
    "ours_min": 37,
    "gj": 35.01,
@@ -674,6 +674,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 16
+  },
+  {
+   "at": "2026-12-23T00:18:13.881Z",
+   "kind": "edit",
+   "player": "Wes Enis",
+   "dk_id": "45432996",
+   "team": "CRE",
+   "proj_before": 29,
+   "proj_after": 30,
+   "ours": 28.96,
+   "ours_min": 37,
+   "gj": 35.01,
+   "gj_min": 36,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 37
   }
  ]
 }
