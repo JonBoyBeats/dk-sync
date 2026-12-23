@@ -96,6 +96,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 12
+  },
+  "45463776": {
+   "at": "2026-12-23T21:50:59.118Z",
+   "kind": "edit",
+   "player": "Colin Porter",
+   "dk_id": "45463776",
+   "team": "MARQ",
+   "proj_before": 9.67,
+   "proj_after": 18,
+   "ours": 11.14,
+   "ours_min": 13.3,
+   "gj": 9.67,
+   "gj_min": 10,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 18
   }
  },
  "history": [
@@ -226,6 +242,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 27
+  },
+  {
+   "at": "2026-12-23T21:50:59.118Z",
+   "kind": "edit",
+   "player": "Colin Porter",
+   "dk_id": "45463776",
+   "team": "MARQ",
+   "proj_before": 9.67,
+   "proj_after": 18,
+   "ours": 11.14,
+   "ours_min": 13.3,
+   "gj": 9.67,
+   "gj_min": 10,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 18
   }
  ]
 }
