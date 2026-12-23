@@ -18,6 +18,22 @@
    "low_auto": false,
    "high_auto": true
   },
+  "45463608": {
+   "team": "UNM",
+   "min": 36,
+   "min_blind": 36,
+   "ppm": 1.16,
+   "floor": 32,
+   "mark": null,
+   "bump": null,
+   "gj_min": 35,
+   "gj_fp": 40.6,
+   "ppm_auto": true,
+   "low": 32,
+   "high": 38,
+   "low_auto": false,
+   "high_auto": false
+  },
   "45463610": {
    "team": "GU",
    "min": 37,
@@ -82,6 +98,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45463630": {
+   "team": "UNM",
+   "min": 26,
+   "min_blind": 26,
+   "ppm": 1.14,
+   "floor": 24,
+   "mark": null,
+   "bump": null,
+   "gj_min": 25,
+   "gj_fp": 28.62,
+   "ppm_auto": true,
+   "low": 24,
+   "high": 30,
+   "low_auto": false,
+   "high_auto": false
+  },
   "45463634": {
    "team": "UCONN",
    "min": 0,
@@ -97,6 +129,22 @@
    "high": 25.4,
    "low_auto": true,
    "high_auto": true
+  },
+  "45463640": {
+   "team": "UNM",
+   "min": 28,
+   "min_blind": 28,
+   "ppm": 0.87,
+   "floor": 25,
+   "mark": null,
+   "bump": null,
+   "gj_min": 29,
+   "gj_fp": 25.36,
+   "ppm_auto": true,
+   "low": 25,
+   "high": 33,
+   "low_auto": false,
+   "high_auto": false
   },
   "45463644": {
    "team": "GU",
@@ -146,6 +194,22 @@
    "low_auto": false,
    "high_auto": true
   },
+  "45463664": {
+   "team": "UNM",
+   "min": 28,
+   "min_blind": 28,
+   "ppm": 0.84,
+   "floor": 27,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30,
+   "gj_fp": 25.2,
+   "ppm_auto": true,
+   "low": 27,
+   "high": 32,
+   "low_auto": false,
+   "high_auto": false
+  },
   "45463684": {
    "team": "UCONN",
    "min": 34,
@@ -194,6 +258,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45463702": {
+   "team": "UNM",
+   "min": 17,
+   "min_blind": 16,
+   "ppm": 1.05,
+   "floor": 10,
+   "mark": null,
+   "bump": null,
+   "gj_min": 18,
+   "gj_fp": 18.85,
+   "ppm_auto": true,
+   "low": 10,
+   "high": 19,
+   "low_auto": false,
+   "high_auto": false
+  },
   "45463722": {
    "team": "UCONN",
    "min": 12,
@@ -209,6 +289,54 @@
    "high": 16.2,
    "low_auto": false,
    "high_auto": true
+  },
+  "45463738": {
+   "team": "UNM",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.83,
+   "floor": 10,
+   "mark": null,
+   "bump": null,
+   "gj_min": 17,
+   "gj_fp": 14.12,
+   "ppm_auto": true,
+   "low": 10,
+   "high": 22,
+   "low_auto": false,
+   "high_auto": false
+  },
+  "45463746": {
+   "team": "UNM",
+   "min": 16,
+   "min_blind": 20,
+   "ppm": 0.77,
+   "floor": 15,
+   "mark": null,
+   "bump": null,
+   "gj_min": 14,
+   "gj_fp": 10.8,
+   "ppm_auto": true,
+   "low": 15,
+   "high": 22,
+   "low_auto": false,
+   "high_auto": false
+  },
+  "45463754": {
+   "team": "UNM",
+   "min": 16,
+   "min_blind": 14,
+   "ppm": 0.73,
+   "floor": 8,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 11.74,
+   "ppm_auto": true,
+   "low": 8,
+   "high": 18,
+   "low_auto": false,
+   "high_auto": false
   },
   "45463756": {
    "team": "GU",
@@ -274,6 +402,38 @@
    "low_auto": false,
    "high_auto": true
   },
+  "45463782": {
+   "team": "UNM",
+   "min": 11,
+   "min_blind": 10,
+   "ppm": 1.07,
+   "floor": 7,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 12.87,
+   "ppm_auto": true,
+   "low": 7,
+   "high": 16,
+   "low_auto": false,
+   "high_auto": false
+  },
+  "45463802": {
+   "team": "UNM",
+   "min": 4,
+   "min_blind": 4,
+   "ppm": 0.89,
+   "floor": 4,
+   "mark": null,
+   "bump": null,
+   "gj_min": 4,
+   "gj_fp": 3.56,
+   "ppm_auto": true,
+   "low": 4,
+   "high": 12,
+   "low_auto": false,
+   "high_auto": false
+  },
   "45463808": {
    "team": "GU",
    "min": 0,
@@ -304,6 +464,22 @@
    "low": 0,
    "high": 13.2,
    "low_auto": false,
+   "high_auto": true
+  },
+  "45463824": {
+   "team": "UNM",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.75,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
    "high_auto": true
   },
   "45463852": {
@@ -373,8 +549,9 @@
  },
  "teams": {
   "GU": "2026-12-23T15:02:00.279Z",
-  "UCONN": "2026-12-23T15:01:52.936Z"
+  "UCONN": "2026-12-23T15:01:52.936Z",
+  "UNM": "2026-12-23T15:51:57.832Z"
  },
- "saved_at": "2026-12-23T15:02:00.279Z",
+ "saved_at": "2026-12-23T15:51:57.832Z",
  "gj_scale": 0.9
 }
