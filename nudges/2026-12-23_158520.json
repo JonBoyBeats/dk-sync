@@ -32,6 +32,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 15
+  },
+  "45463732": {
+   "at": "2026-12-23T20:18:01.441Z",
+   "kind": "edit",
+   "player": "Lamar Washington",
+   "dk_id": "45463732",
+   "team": "BSU",
+   "proj_before": 16.28,
+   "proj_after": 20.5,
+   "ours": 15.12,
+   "ours_min": 19.9,
+   "gj": 16.28,
+   "gj_min": 22,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 28
   }
  },
  "history": [
@@ -66,6 +82,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 15
+  },
+  {
+   "at": "2026-12-23T20:18:01.441Z",
+   "kind": "edit",
+   "player": "Lamar Washington",
+   "dk_id": "45463732",
+   "team": "BSU",
+   "proj_before": 16.28,
+   "proj_after": 20.5,
+   "ours": 15.12,
+   "ours_min": 19.9,
+   "gj": 16.28,
+   "gj_min": 22,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 28
   }
  ]
 }
