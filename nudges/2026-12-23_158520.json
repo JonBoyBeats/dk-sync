@@ -33,6 +33,22 @@
    "rw_min": null,
    "jon_min": 0
   },
+  "45463676": {
+   "at": "2026-12-23T21:51:10.671Z",
+   "kind": "edit",
+   "player": "Adrien Stevens",
+   "dk_id": "45463676",
+   "team": "MARQ",
+   "proj_before": 24.75,
+   "proj_after": 26.5,
+   "ours": 21.31,
+   "ours_min": 29.5,
+   "gj": 24.75,
+   "gj_min": 28.5,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 31
+  },
   "45463702": {
    "at": "2026-12-23T20:17:47.066Z",
    "kind": "edit",
@@ -290,6 +306,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 24
+  },
+  {
+   "at": "2026-12-23T21:51:10.671Z",
+   "kind": "edit",
+   "player": "Adrien Stevens",
+   "dk_id": "45463676",
+   "team": "MARQ",
+   "proj_before": 24.75,
+   "proj_after": 26.5,
+   "ours": 21.31,
+   "ours_min": 29.5,
+   "gj": 24.75,
+   "gj_min": 28.5,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 31
   }
  ]
 }
