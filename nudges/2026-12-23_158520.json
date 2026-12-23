@@ -49,6 +49,22 @@
    "rw_min": null,
    "jon_min": 15
   },
+  "45463706": {
+   "at": "2026-12-23T21:50:53.715Z",
+   "kind": "edit",
+   "player": "Nolan Minessale",
+   "dk_id": "45463706",
+   "team": "MARQ",
+   "proj_before": 16.38,
+   "proj_after": 24,
+   "ours": 15.1,
+   "ours_min": 18.2,
+   "gj": 16.38,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 27
+  },
   "45463732": {
    "at": "2026-12-23T20:18:36.836Z",
    "kind": "edit",
@@ -194,6 +210,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 0
+  },
+  {
+   "at": "2026-12-23T21:50:53.715Z",
+   "kind": "edit",
+   "player": "Nolan Minessale",
+   "dk_id": "45463706",
+   "team": "MARQ",
+   "proj_before": 16.38,
+   "proj_after": 24,
+   "ours": 15.1,
+   "ours_min": 18.2,
+   "gj": 16.38,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 27
   }
  ]
 }
