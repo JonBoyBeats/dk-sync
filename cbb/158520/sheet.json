@@ -514,6 +514,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45463668": {
+   "team": "SHU",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 0.82,
+   "floor": 18,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 25.42,
+   "ppm_auto": true,
+   "low": 18,
+   "high": 35,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463670": {
    "team": "BSU",
    "min": 30,
@@ -642,6 +658,22 @@
    "low_auto": false,
    "high_auto": true
   },
+  "45463686": {
+   "team": "SHU",
+   "min": 20,
+   "min_blind": 20,
+   "ppm": 0.87,
+   "floor": 18,
+   "mark": null,
+   "bump": null,
+   "gj_min": 19,
+   "gj_fp": 16.53,
+   "ppm_auto": true,
+   "low": 18,
+   "high": 26,
+   "low_auto": true,
+   "high_auto": false
+  },
   "45463688": {
    "team": "ORST",
    "min": 25,
@@ -690,6 +722,22 @@
    "low_auto": false,
    "high_auto": true
   },
+  "45463694": {
+   "team": "SHU",
+   "min": 32,
+   "min_blind": 32,
+   "ppm": 0.76,
+   "floor": 28,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 23.47,
+   "ppm_auto": true,
+   "low": 28,
+   "high": 35,
+   "low_auto": false,
+   "high_auto": true
+  },
   "45463696": {
    "team": "ORST",
    "min": 21,
@@ -705,6 +753,22 @@
    "high": 22,
    "low_auto": false,
    "high_auto": false
+  },
+  "45463698": {
+   "team": "SHU",
+   "min": 25,
+   "min_blind": 25,
+   "ppm": 0.76,
+   "floor": 20,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 18.29,
+   "ppm_auto": true,
+   "low": 20,
+   "high": 33,
+   "low_auto": false,
+   "high_auto": true
   },
   "45463700": {
    "team": "GU",
@@ -786,6 +850,22 @@
    "low_auto": false,
    "high_auto": false
   },
+  "45463710": {
+   "team": "SHU",
+   "min": 23,
+   "min_blind": 23,
+   "ppm": 0.83,
+   "floor": 22,
+   "mark": null,
+   "bump": null,
+   "gj_min": 22.5,
+   "gj_fp": 18.74,
+   "ppm_auto": true,
+   "low": 22,
+   "high": 28,
+   "low_auto": false,
+   "high_auto": true
+  },
   "45463712": {
    "team": "STC",
    "min": 18,
@@ -834,6 +914,38 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45463718": {
+   "team": "SHU",
+   "min": 20,
+   "min_blind": 20,
+   "ppm": 0.92,
+   "floor": 12,
+   "mark": null,
+   "bump": null,
+   "gj_min": 18.5,
+   "gj_fp": 17.02,
+   "ppm_auto": true,
+   "low": 12,
+   "high": 22,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45463720": {
+   "team": "SHU",
+   "min": 16,
+   "min_blind": 16,
+   "ppm": 0.79,
+   "floor": 10,
+   "mark": null,
+   "bump": null,
+   "gj_min": 15.5,
+   "gj_fp": 12.32,
+   "ppm_auto": true,
+   "low": 10,
+   "high": 22,
+   "low_auto": false,
+   "high_auto": false
+  },
   "45463722": {
    "team": "UCONN",
    "min": 12,
@@ -864,6 +976,22 @@
    "low": 22,
    "high": 30,
    "low_auto": false,
+   "high_auto": true
+  },
+  "45463726": {
+   "team": "SHU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.63,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
    "high_auto": true
   },
   "45463728": {
@@ -1138,6 +1266,22 @@
    "low_auto": true,
    "high_auto": false
   },
+  "45463762": {
+   "team": "SHU",
+   "min": 16,
+   "min_blind": 16,
+   "ppm": 0.73,
+   "floor": 8,
+   "mark": null,
+   "bump": null,
+   "gj_min": 15.5,
+   "gj_fp": 11.25,
+   "ppm_auto": true,
+   "low": 8,
+   "high": 17,
+   "low_auto": false,
+   "high_auto": true
+  },
   "45463764": {
    "team": "MARQ",
    "min": 10,
@@ -1153,6 +1297,22 @@
    "high": 12,
    "low_auto": false,
    "high_auto": false
+  },
+  "45463766": {
+   "team": "SHU",
+   "min": 8,
+   "min_blind": 8,
+   "ppm": 0.56,
+   "floor": 5,
+   "mark": null,
+   "bump": null,
+   "gj_min": 11,
+   "gj_fp": 6.11,
+   "ppm_auto": true,
+   "low": 5,
+   "high": 21,
+   "low_auto": true,
+   "high_auto": true
   },
   "45463768": {
    "team": "UCONN",
@@ -1184,6 +1344,22 @@
    "low": 13,
    "high": 27,
    "low_auto": false,
+   "high_auto": true
+  },
+  "45463772": {
+   "team": "SHU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 1.09,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 1,
+   "gj_fp": 1.09,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
    "high_auto": true
   },
   "45463774": {
@@ -1330,6 +1506,22 @@
    "low_auto": false,
    "high_auto": false
   },
+  "45463792": {
+   "team": "SHU",
+   "min": 10,
+   "min_blind": 10,
+   "ppm": 0.61,
+   "floor": 6,
+   "mark": null,
+   "bump": null,
+   "gj_min": 11,
+   "gj_fp": 6.68,
+   "ppm_auto": true,
+   "low": 6,
+   "high": 22,
+   "low_auto": false,
+   "high_auto": false
+  },
   "45463794": {
    "team": "STJN",
    "min": 4,
@@ -1458,6 +1650,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45463810": {
+   "team": "SHU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463812": {
    "team": "UCONN",
    "min": 9,
@@ -1522,11 +1730,43 @@
    "low_auto": true,
    "high_auto": false
   },
+  "45463820": {
+   "team": "SHU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.75,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463824": {
    "team": "UNM",
    "min": 0,
    "min_blind": 0,
    "ppm": 0.75,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45463826": {
+   "team": "SHU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.55,
    "floor": 0,
    "mark": null,
    "bump": null,
@@ -1916,8 +2156,9 @@
   "STC": "2026-12-23T18:39:28.005Z",
   "MARQ": "2026-12-23T18:44:14.292Z",
   "BUTLE": "2026-12-23T18:51:42.470Z",
-  "STJN": "2026-12-23T18:57:25.641Z"
+  "STJN": "2026-12-23T18:57:25.641Z",
+  "SHU": "2026-12-23T19:02:41.899Z"
  },
- "saved_at": "2026-12-23T18:57:25.641Z",
+ "saved_at": "2026-12-23T19:02:41.899Z",
  "gj_scale": 0.9
 }
