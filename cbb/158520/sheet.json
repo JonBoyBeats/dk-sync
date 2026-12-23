@@ -82,6 +82,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45463616": {
+   "team": "BUTLE",
+   "min": 25,
+   "min_blind": 0,
+   "ppm": 0.91,
+   "floor": 20,
+   "mark": null,
+   "bump": null,
+   "gj_min": 26,
+   "gj_fp": 23.63,
+   "ppm_auto": true,
+   "low": 20,
+   "high": 32,
+   "low_auto": false,
+   "high_auto": false
+  },
   "45463618": {
    "team": "UCONN",
    "min": 33,
@@ -178,6 +194,22 @@
    "low_auto": false,
    "high_auto": false
   },
+  "45463632": {
+   "team": "BUTLE",
+   "min": 31,
+   "min_blind": 32,
+   "ppm": 0.94,
+   "floor": 27,
+   "mark": null,
+   "bump": null,
+   "gj_min": 32,
+   "gj_fp": 30.12,
+   "ppm_auto": true,
+   "low": 27,
+   "high": 37,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463634": {
    "team": "UCONN",
    "min": 0,
@@ -192,6 +224,22 @@
    "low": 0,
    "high": 0,
    "low_auto": true,
+   "high_auto": true
+  },
+  "45463636": {
+   "team": "BUTLE",
+   "min": 29,
+   "min_blind": 32,
+   "ppm": 0.9,
+   "floor": 26,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 25.22,
+   "ppm_auto": true,
+   "low": 26,
+   "high": 35,
+   "low_auto": false,
    "high_auto": true
   },
   "45463640": {
@@ -354,6 +402,22 @@
    "low_auto": false,
    "high_auto": true
   },
+  "45463660": {
+   "team": "BUTLE",
+   "min": 15,
+   "min_blind": 16,
+   "ppm": 0.9,
+   "floor": 12,
+   "mark": null,
+   "bump": null,
+   "gj_min": 14,
+   "gj_fp": 12.59,
+   "ppm_auto": true,
+   "low": 12,
+   "high": 21,
+   "low_auto": false,
+   "high_auto": false
+  },
   "45463662": {
    "team": "STC",
    "min": 26,
@@ -385,6 +449,22 @@
    "high": 32,
    "low_auto": false,
    "high_auto": false
+  },
+  "45463666": {
+   "team": "BUTLE",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.39,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
   },
   "45463670": {
    "team": "BSU",
@@ -433,6 +513,22 @@
    "high": 34,
    "low_auto": false,
    "high_auto": false
+  },
+  "45463678": {
+   "team": "BUTLE",
+   "min": 25,
+   "min_blind": 28,
+   "ppm": 0.78,
+   "floor": 20,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 18.77,
+   "ppm_auto": true,
+   "low": 20,
+   "high": 34,
+   "low_auto": false,
+   "high_auto": true
   },
   "45463682": {
    "team": "STC",
@@ -690,6 +786,22 @@
    "low_auto": false,
    "high_auto": true
   },
+  "45463728": {
+   "team": "BUTLE",
+   "min": 27,
+   "min_blind": 30,
+   "ppm": 0.62,
+   "floor": 23,
+   "mark": null,
+   "bump": null,
+   "gj_min": 25,
+   "gj_fp": 15.48,
+   "ppm_auto": true,
+   "low": 23,
+   "high": 34,
+   "low_auto": false,
+   "high_auto": true
+  },
   "45463730": {
    "team": "MARQ",
    "min": 22,
@@ -784,6 +896,38 @@
    "low": 8,
    "high": 16,
    "low_auto": true,
+   "high_auto": false
+  },
+  "45463742": {
+   "team": "BUTLE",
+   "min": 16,
+   "min_blind": 16,
+   "ppm": 0.82,
+   "floor": 10,
+   "mark": null,
+   "bump": null,
+   "gj_min": 18.5,
+   "gj_fp": 15.2,
+   "ppm_auto": true,
+   "low": 10,
+   "high": 22,
+   "low_auto": false,
+   "high_auto": false
+  },
+  "45463744": {
+   "team": "BUTLE",
+   "min": 20,
+   "min_blind": 20,
+   "ppm": 0.75,
+   "floor": 14,
+   "mark": null,
+   "bump": null,
+   "gj_min": 19.5,
+   "gj_fp": 14.62,
+   "ppm_auto": true,
+   "low": 14,
+   "high": 24,
+   "low_auto": false,
    "high_auto": false
   },
   "45463746": {
@@ -930,6 +1074,22 @@
    "low_auto": false,
    "high_auto": true
   },
+  "45463774": {
+   "team": "BUTLE",
+   "min": 12,
+   "min_blind": 16,
+   "ppm": 0.58,
+   "floor": 10,
+   "mark": null,
+   "bump": null,
+   "gj_min": 13,
+   "gj_fp": 7.49,
+   "ppm_auto": true,
+   "low": 10,
+   "high": 22,
+   "low_auto": false,
+   "high_auto": false
+  },
   "45463776": {
    "team": "MARQ",
    "min": 0,
@@ -1074,6 +1234,22 @@
    "low_auto": false,
    "high_auto": false
   },
+  "45463804": {
+   "team": "BUTLE",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.7,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45463806": {
    "team": "BSU",
    "min": 10,
@@ -1191,6 +1367,22 @@
    "min": 0,
    "min_blind": 0,
    "ppm": null,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45463834": {
+   "team": "BUTLE",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.67,
    "floor": 0,
    "mark": null,
    "bump": null,
@@ -1482,8 +1674,9 @@
   "BSU": "2026-12-23T16:35:30.663Z",
   "ORST": "2026-12-23T18:29:43.617Z",
   "STC": "2026-12-23T18:39:28.005Z",
-  "MARQ": "2026-12-23T18:44:14.292Z"
+  "MARQ": "2026-12-23T18:44:14.292Z",
+  "BUTLE": "2026-12-23T18:51:42.470Z"
  },
- "saved_at": "2026-12-23T18:44:14.292Z",
+ "saved_at": "2026-12-23T18:51:42.470Z",
  "gj_scale": 0.9
 }
