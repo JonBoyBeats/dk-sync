@@ -145,6 +145,22 @@
    "rw_min": null,
    "jon_min": 20
   },
+  "45433132": {
+   "at": "2026-12-23T00:15:50.968Z",
+   "kind": "edit",
+   "player": "Oswin Erhunmwunse",
+   "dk_id": "45433132",
+   "team": "CRE",
+   "proj_before": 18.14,
+   "proj_after": 16,
+   "ours": 10.63,
+   "ours_min": 12.8,
+   "gj": 18.14,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 16
+  },
   "45433134": {
    "at": "2026-12-23T00:15:07.263Z",
    "kind": "edit",
@@ -594,6 +610,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 32
+  },
+  {
+   "at": "2026-12-23T00:15:50.968Z",
+   "kind": "edit",
+   "player": "Oswin Erhunmwunse",
+   "dk_id": "45433132",
+   "team": "CRE",
+   "proj_before": 18.14,
+   "proj_after": 16,
+   "ours": 10.63,
+   "ours_min": 12.8,
+   "gj": 18.14,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 16
   }
  ]
 }
