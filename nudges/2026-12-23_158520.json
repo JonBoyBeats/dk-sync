@@ -81,6 +81,22 @@
    "rw_min": null,
    "jon_min": 31
   },
+  "45463686": {
+   "at": "2026-12-23T22:32:56.313Z",
+   "kind": "edit",
+   "player": "Devin Williams",
+   "dk_id": "45463686",
+   "team": "SHU",
+   "proj_before": 16.53,
+   "proj_after": 0,
+   "ours": 14.8,
+   "ours_min": 18.5,
+   "gj": 16.53,
+   "gj_min": 19,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 0
+  },
   "45463694": {
    "at": "2026-12-23T22:32:03.084Z",
    "kind": "edit",
@@ -578,6 +594,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 25
+  },
+  {
+   "at": "2026-12-23T22:32:56.313Z",
+   "kind": "edit",
+   "player": "Devin Williams",
+   "dk_id": "45463686",
+   "team": "SHU",
+   "proj_before": 16.53,
+   "proj_after": 0,
+   "ours": 14.8,
+   "ours_min": 18.5,
+   "gj": 16.53,
+   "gj_min": 19,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 0
   }
  ]
 }
