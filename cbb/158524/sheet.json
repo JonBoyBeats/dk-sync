@@ -306,6 +306,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481510": {
+   "team": "INCWO",
+   "min": 29,
+   "min_blind": 28,
+   "ppm": 0.86,
+   "floor": 22,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30,
+   "gj_fp": 25.92,
+   "ppm_auto": true,
+   "low": 22,
+   "high": 34,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481512": {
    "team": "JKST",
    "min": 29,
@@ -498,6 +514,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481542": {
+   "team": "INCWO",
+   "min": 34,
+   "min_blind": 34,
+   "ppm": 0.66,
+   "floor": 20,
+   "mark": null,
+   "bump": null,
+   "gj_min": 32,
+   "gj_fp": 21.16,
+   "ppm_auto": true,
+   "low": 20,
+   "high": 36,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481544": {
    "team": "MISS",
    "min": 16,
@@ -623,6 +655,22 @@
    "ppm_auto": true,
    "low": 13,
    "high": 36,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481560": {
+   "team": "INCWO",
+   "min": 27,
+   "min_blind": 24,
+   "ppm": 0.58,
+   "floor": 10,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 16.16,
+   "ppm_auto": true,
+   "low": 10,
+   "high": 34,
    "low_auto": true,
    "high_auto": true
   },
@@ -754,6 +802,22 @@
    "low_auto": true,
    "high_auto": false
   },
+  "45481578": {
+   "team": "INCWO",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 0.5,
+   "floor": 16,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 13.88,
+   "ppm_auto": true,
+   "low": 16,
+   "high": 38,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481582": {
    "team": "GWB",
    "min": 26,
@@ -768,6 +832,22 @@
    "low": 25,
    "high": 28,
    "low_auto": false,
+   "high_auto": true
+  },
+  "45481584": {
+   "team": "INCWO",
+   "min": 18,
+   "min_blind": 30,
+   "ppm": 0.71,
+   "floor": 18,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 11.34,
+   "ppm_auto": true,
+   "low": 18,
+   "high": 40,
+   "low_auto": true,
    "high_auto": true
   },
   "45481586": {
@@ -946,6 +1026,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481608": {
+   "team": "INCWO",
+   "min": 11,
+   "min_blind": 8,
+   "ppm": 0.65,
+   "floor": 5,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 7.82,
+   "ppm_auto": true,
+   "low": 5,
+   "high": 23,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481612": {
    "team": "GWB",
    "min": 20,
@@ -1074,6 +1170,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481628": {
+   "team": "INCWO",
+   "min": 9,
+   "min_blind": 8,
+   "ppm": 0.62,
+   "floor": 7,
+   "mark": null,
+   "bump": null,
+   "gj_min": 10,
+   "gj_fp": 6.16,
+   "ppm_auto": true,
+   "low": 7,
+   "high": 18,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481630": {
    "team": "MSVL",
    "min": 20,
@@ -1086,6 +1198,22 @@
    "gj_fp": 10.1,
    "ppm_auto": true,
    "low": 17,
+   "high": 30,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481632": {
+   "team": "INCWO",
+   "min": 12,
+   "min_blind": 12,
+   "ppm": 0.66,
+   "floor": 4,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 7.92,
+   "ppm_auto": true,
+   "low": 4,
    "high": 30,
    "low_auto": true,
    "high_auto": true
@@ -1282,6 +1410,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481664": {
+   "team": "INCWO",
+   "min": 5,
+   "min_blind": 2,
+   "ppm": 0.5,
+   "floor": 1,
+   "mark": null,
+   "bump": null,
+   "gj_min": 6,
+   "gj_fp": 3.01,
+   "ppm_auto": true,
+   "low": 1,
+   "high": 14,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481666": {
    "team": "WSU",
    "min": 12,
@@ -1410,6 +1554,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481701": {
+   "team": "INCWO",
+   "min": 1,
+   "min_blind": 0,
+   "ppm": 0.68,
+   "floor": 1,
+   "mark": null,
+   "bump": null,
+   "gj_min": 2,
+   "gj_fp": 1.36,
+   "ppm_auto": true,
+   "low": 1,
+   "high": 5,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481707": {
    "team": "WSU",
    "min": 0,
@@ -1487,6 +1647,22 @@
    "ppm_auto": true,
    "low": 1,
    "high": 22,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481739": {
+   "team": "INCWO",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.43,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
    "low_auto": true,
    "high_auto": true
   },
@@ -1570,6 +1746,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481755": {
+   "team": "INCWO",
+   "min": 24,
+   "min_blind": 24,
+   "ppm": 0.67,
+   "floor": 16,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 16.17,
+   "ppm_auto": true,
+   "low": 16,
+   "high": 30,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481761": {
    "team": "MSVL",
    "min": 6,
@@ -1595,8 +1787,9 @@
   "MSVL": "2026-12-28T15:45:34.376Z",
   "TTU": "2026-12-28T15:49:19.973Z",
   "WSU": "2026-12-28T15:53:01.263Z",
-  "LSU": "2026-12-28T15:54:46.810Z"
+  "LSU": "2026-12-28T15:54:46.810Z",
+  "INCWO": "2026-12-28T15:57:58.236Z"
  },
- "saved_at": "2026-12-28T15:54:46.810Z",
+ "saved_at": "2026-12-28T15:57:58.236Z",
  "gj_scale": 0.9
 }
