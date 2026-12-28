@@ -50,6 +50,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481479": {
+   "team": "WSU",
+   "min": 28,
+   "min_blind": 28,
+   "ppm": 0.81,
+   "floor": 22,
+   "mark": null,
+   "bump": null,
+   "gj_min": 26,
+   "gj_fp": 21.05,
+   "ppm_auto": true,
+   "low": 22,
+   "high": 36,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481481": {
    "team": "TTU",
    "min": 30,
@@ -80,6 +96,22 @@
    "low": 20,
    "high": 30,
    "low_auto": false,
+   "high_auto": true
+  },
+  "45481487": {
+   "team": "WSU",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 0.72,
+   "floor": 25,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30,
+   "gj_fp": 21.5,
+   "ppm_auto": true,
+   "low": 25,
+   "high": 36,
+   "low_auto": true,
    "high_auto": true
   },
   "45481489": {
@@ -127,6 +159,22 @@
    "ppm_auto": true,
    "low": 24,
    "high": 33,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481495": {
+   "team": "WSU",
+   "min": 26,
+   "min_blind": 26,
+   "ppm": 0.77,
+   "floor": 23,
+   "mark": null,
+   "bump": null,
+   "gj_min": 26,
+   "gj_fp": 20.09,
+   "ppm_auto": true,
+   "low": 23,
+   "high": 30,
    "low_auto": true,
    "high_auto": true
   },
@@ -226,6 +274,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481514": {
+   "team": "WSU",
+   "min": 24,
+   "min_blind": 24,
+   "ppm": 0.8,
+   "floor": 18,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 19.26,
+   "ppm_auto": true,
+   "low": 18,
+   "high": 27,
+   "low_auto": false,
+   "high_auto": true
+  },
   "45481522": {
    "team": "MISS",
    "min": 16,
@@ -258,6 +322,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481526": {
+   "team": "WSU",
+   "min": 22,
+   "min_blind": 0,
+   "ppm": 0.85,
+   "floor": 7,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 20.47,
+   "ppm_auto": true,
+   "low": 7,
+   "high": 27,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481532": {
    "team": "UK",
    "min": 25,
@@ -271,6 +351,22 @@
    "ppm_auto": true,
    "low": 21,
    "high": 35,
+   "low_auto": false,
+   "high_auto": true
+  },
+  "45481534": {
+   "team": "WSU",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.71,
+   "floor": 10,
+   "mark": null,
+   "bump": null,
+   "gj_min": 18,
+   "gj_fp": 12.71,
+   "ppm_auto": true,
+   "low": 10,
+   "high": 25,
    "low_auto": false,
    "high_auto": true
   },
@@ -383,6 +479,22 @@
    "ppm_auto": true,
    "low": 15,
    "high": 39,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481554": {
+   "team": "WSU",
+   "min": 12,
+   "min_blind": 12,
+   "ppm": 0.7,
+   "floor": 10,
+   "mark": null,
+   "bump": null,
+   "gj_min": 13,
+   "gj_fp": 9.11,
+   "ppm_auto": true,
+   "low": 10,
+   "high": 21,
    "low_auto": true,
    "high_auto": true
   },
@@ -626,6 +738,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481596": {
+   "team": "WSU",
+   "min": 12,
+   "min_blind": 12,
+   "ppm": 0.79,
+   "floor": 7,
+   "mark": null,
+   "bump": null,
+   "gj_min": 11,
+   "gj_fp": 8.65,
+   "ppm_auto": true,
+   "low": 7,
+   "high": 15,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481598": {
    "team": "JKST",
    "min": 10,
@@ -655,6 +783,22 @@
    "ppm_auto": true,
    "low": 3,
    "high": 26,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481602": {
+   "team": "WSU",
+   "min": 12,
+   "min_blind": 12,
+   "ppm": 0.85,
+   "floor": 9,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 10.14,
+   "ppm_auto": true,
+   "low": 9,
+   "high": 21,
    "low_auto": true,
    "high_auto": true
   },
@@ -1010,6 +1154,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481666": {
+   "team": "WSU",
+   "min": 12,
+   "min_blind": 12,
+   "ppm": 0.62,
+   "floor": 5,
+   "mark": null,
+   "bump": null,
+   "gj_min": 13,
+   "gj_fp": 8.02,
+   "ppm_auto": true,
+   "low": 5,
+   "high": 21,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481668": {
    "team": "JKST",
    "min": 4,
@@ -1031,6 +1191,22 @@
    "min": 0,
    "min_blind": 0,
    "ppm": 0.48,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481689": {
+   "team": "WSU",
+   "min": 0,
+   "min_blind": 4,
+   "ppm": 1.38,
    "floor": 0,
    "mark": null,
    "bump": null,
@@ -1087,6 +1263,22 @@
    "ppm_auto": true,
    "low": 1,
    "high": 7,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481707": {
+   "team": "WSU",
+   "min": 0,
+   "min_blind": 4,
+   "ppm": 0.36,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
    "low_auto": true,
    "high_auto": true
   },
@@ -1218,6 +1410,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481753": {
+   "team": "WSU",
+   "min": 4,
+   "min_blind": 8,
+   "ppm": 0.52,
+   "floor": 4,
+   "mark": null,
+   "bump": null,
+   "gj_min": 3,
+   "gj_fp": 1.55,
+   "ppm_auto": true,
+   "low": 4,
+   "high": 21,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481761": {
    "team": "MSVL",
    "min": 6,
@@ -1241,8 +1449,9 @@
   "JKST": "2026-12-28T15:39:05.105Z",
   "MISS": "2026-12-28T15:42:41.171Z",
   "MSVL": "2026-12-28T15:45:34.376Z",
-  "TTU": "2026-12-28T15:49:19.973Z"
+  "TTU": "2026-12-28T15:49:19.973Z",
+  "WSU": "2026-12-28T15:53:01.263Z"
  },
- "saved_at": "2026-12-28T15:49:19.973Z",
+ "saved_at": "2026-12-28T15:53:01.263Z",
  "gj_scale": 0.9
 }
