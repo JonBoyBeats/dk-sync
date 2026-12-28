@@ -50,6 +50,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481481": {
+   "team": "TTU",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 1.08,
+   "floor": 27,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 33.36,
+   "ppm_auto": true,
+   "low": 27,
+   "high": 35,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481485": {
    "team": "MISS",
    "min": 26,
@@ -76,6 +92,38 @@
    "bump": null,
    "gj_min": 28,
    "gj_fp": 30.09,
+   "ppm_auto": true,
+   "low": 24,
+   "high": 33,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481491": {
+   "team": "TTU",
+   "min": 24,
+   "min_blind": 24,
+   "ppm": 1.06,
+   "floor": 21,
+   "mark": null,
+   "bump": null,
+   "gj_min": 26,
+   "gj_fp": 27.53,
+   "ppm_auto": true,
+   "low": 21,
+   "high": 25,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481493": {
+   "team": "TTU",
+   "min": 28,
+   "min_blind": 28,
+   "ppm": 1.05,
+   "floor": 24,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 29.4,
    "ppm_auto": true,
    "low": 24,
    "high": 33,
@@ -194,6 +242,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481524": {
+   "team": "TTU",
+   "min": 24,
+   "min_blind": 24,
+   "ppm": 1,
+   "floor": 23,
+   "mark": null,
+   "bump": null,
+   "gj_min": 26,
+   "gj_fp": 26.13,
+   "ppm_auto": true,
+   "low": 23,
+   "high": 37,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481532": {
    "team": "UK",
    "min": 25,
@@ -290,6 +354,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481550": {
+   "team": "TTU",
+   "min": 22,
+   "min_blind": 22,
+   "ppm": 1.05,
+   "floor": 22,
+   "mark": null,
+   "bump": null,
+   "gj_min": 22,
+   "gj_fp": 22.99,
+   "ppm_auto": true,
+   "low": 22,
+   "high": 34,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481552": {
    "team": "MSVL",
    "min": 26,
@@ -350,6 +430,22 @@
    "gj_fp": 10.51,
    "ppm_auto": true,
    "low": 22,
+   "high": 37,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481564": {
+   "team": "TTU",
+   "min": 22,
+   "min_blind": 22,
+   "ppm": 0.77,
+   "floor": 14,
+   "mark": null,
+   "bump": null,
+   "gj_min": 22,
+   "gj_fp": 16.99,
+   "ppm_auto": true,
+   "low": 14,
    "high": 37,
    "low_auto": true,
    "high_auto": true
@@ -642,6 +738,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481620": {
+   "team": "TTU",
+   "min": 16,
+   "min_blind": 16,
+   "ppm": 1.03,
+   "floor": 11,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 16.43,
+   "ppm_auto": true,
+   "low": 11,
+   "high": 24,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481622": {
    "team": "GWB",
    "min": 14,
@@ -738,6 +850,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481640": {
+   "team": "TTU",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.84,
+   "floor": 18,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 13.43,
+   "ppm_auto": true,
+   "low": 18,
+   "high": 26,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481642": {
    "team": "GWB",
    "min": 0,
@@ -802,6 +930,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481650": {
+   "team": "TTU",
+   "min": 8,
+   "min_blind": 8,
+   "ppm": 0.89,
+   "floor": 6,
+   "mark": null,
+   "bump": null,
+   "gj_min": 7,
+   "gj_fp": 6.22,
+   "ppm_auto": true,
+   "low": 6,
+   "high": 15,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481652": {
    "team": "JKST",
    "min": 4,
@@ -815,6 +959,22 @@
    "ppm_auto": true,
    "low": 1,
    "high": 13,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481654": {
+   "team": "TTU",
+   "min": 8,
+   "min_blind": 8,
+   "ppm": 1.05,
+   "floor": 3,
+   "mark": null,
+   "bump": null,
+   "gj_min": 6,
+   "gj_fp": 6.3,
+   "ppm_auto": true,
+   "low": 3,
+   "high": 27,
    "low_auto": true,
    "high_auto": true
   },
@@ -882,6 +1042,38 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45481693": {
+   "team": "TTU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.56,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481697": {
+   "team": "TTU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.87,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45481699": {
    "team": "UK",
    "min": 2,
@@ -916,6 +1108,22 @@
   },
   "45481711": {
    "team": "UK",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45481713": {
+   "team": "TTU",
    "min": 0,
    "min_blind": 0,
    "ppm": null,
@@ -1032,8 +1240,9 @@
   "UK": "2026-12-28T15:35:17.959Z",
   "JKST": "2026-12-28T15:39:05.105Z",
   "MISS": "2026-12-28T15:42:41.171Z",
-  "MSVL": "2026-12-28T15:45:34.376Z"
+  "MSVL": "2026-12-28T15:45:34.376Z",
+  "TTU": "2026-12-28T15:49:19.973Z"
  },
- "saved_at": "2026-12-28T15:45:34.376Z",
+ "saved_at": "2026-12-28T15:49:19.973Z",
  "gj_scale": 0.9
 }
