@@ -14,9 +14,9 @@
    "gj_fp": 56.32,
    "ppm_auto": true,
    "low": 24,
-   "high": 30,
+   "high": 32,
    "low_auto": false,
-   "high_auto": true
+   "high_auto": false
   },
   "45481467": {
    "team": "UK",
@@ -62,9 +62,9 @@
    "gj_fp": 43.92,
    "ppm_auto": true,
    "low": 23,
-   "high": 30,
+   "high": 32,
    "low_auto": true,
-   "high_auto": true
+   "high_auto": false
   },
   "45481473": {
    "team": "ARIZ",
@@ -446,9 +446,9 @@
    "gj_fp": 23.61,
    "ppm_auto": true,
    "low": 22,
-   "high": 31,
+   "high": 32,
    "low_auto": true,
-   "high_auto": true
+   "high_auto": false
   },
   "45481522": {
    "team": "MISS",
@@ -510,9 +510,9 @@
    "gj_fp": 23.43,
    "ppm_auto": true,
    "low": 20,
-   "high": 31,
+   "high": 32,
    "low_auto": true,
-   "high_auto": true
+   "high_auto": false
   },
   "45481530": {
    "team": "LSU",
@@ -679,16 +679,16 @@
    "min": 22,
    "min_blind": 22,
    "ppm": 1.05,
-   "floor": 22,
+   "floor": 19,
    "mark": null,
    "bump": null,
    "gj_min": 22,
    "gj_fp": 22.99,
    "ppm_auto": true,
-   "low": 22,
-   "high": 34,
-   "low_auto": true,
-   "high_auto": true
+   "low": 19,
+   "high": 28,
+   "low_auto": false,
+   "high_auto": false
   },
   "45481552": {
    "team": "MSVL",
@@ -2036,17 +2036,17 @@
   }
  },
  "teams": {
-  "GWB": "2026-12-28T16:24:39.852Z",
-  "UK": "2026-12-28T16:24:39.852Z",
-  "JKST": "2026-12-28T16:24:39.852Z",
-  "MISS": "2026-12-28T16:24:39.852Z",
-  "MSVL": "2026-12-28T16:24:39.852Z",
-  "TTU": "2026-12-28T16:24:39.852Z",
-  "WSU": "2026-12-28T16:24:39.852Z",
-  "LSU": "2026-12-28T16:24:39.852Z",
-  "INCWO": "2026-12-28T16:24:39.852Z",
-  "ARIZ": "2026-12-28T16:24:39.852Z"
+  "GWB": "2026-12-28T22:01:31.403Z",
+  "UK": "2026-12-28T22:01:31.403Z",
+  "JKST": "2026-12-28T22:01:31.403Z",
+  "MISS": "2026-12-28T22:01:31.403Z",
+  "MSVL": "2026-12-28T22:01:31.403Z",
+  "TTU": "2026-12-28T22:01:31.403Z",
+  "WSU": "2026-12-28T22:01:31.403Z",
+  "LSU": "2026-12-28T22:01:31.403Z",
+  "INCWO": "2026-12-28T22:01:31.403Z",
+  "ARIZ": "2026-12-28T22:01:31.403Z"
  },
- "saved_at": "2026-12-28T16:24:39.852Z",
+ "saved_at": "2026-12-28T22:01:31.403Z",
  "gj_scale": 0.9
 }
