@@ -210,6 +210,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45539946": {
+   "team": "SDSU",
+   "min": 34,
+   "min_blind": 34,
+   "ppm": 0.77,
+   "floor": 29,
+   "mark": null,
+   "bump": null,
+   "gj_min": 32,
+   "gj_fp": 24.72,
+   "ppm_auto": true,
+   "low": 29,
+   "high": 36,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45539948": {
    "team": "IL",
    "min": 24,
@@ -322,6 +338,38 @@
    "low_auto": false,
    "high_auto": false
   },
+  "45539965": {
+   "team": "SDSU",
+   "min": 28,
+   "min_blind": 28,
+   "ppm": 0.98,
+   "floor": 24,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 27.36,
+   "ppm_auto": true,
+   "low": 24,
+   "high": 31,
+   "low_auto": false,
+   "high_auto": true
+  },
+  "45539967": {
+   "team": "SDSU",
+   "min": 32,
+   "min_blind": 32,
+   "ppm": 0.86,
+   "floor": 26,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 26.54,
+   "ppm_auto": true,
+   "low": 26,
+   "high": 36,
+   "low_auto": false,
+   "high_auto": true
+  },
   "45539969": {
    "team": "SEA",
    "min": 26,
@@ -368,6 +416,22 @@
    "low": 19,
    "high": 28,
    "low_auto": true,
+   "high_auto": false
+  },
+  "45539975": {
+   "team": "SDSU",
+   "min": 24,
+   "min_blind": 24,
+   "ppm": 1.06,
+   "floor": 17,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 25.39,
+   "ppm_auto": true,
+   "low": 17,
+   "high": 28,
+   "low_auto": false,
    "high_auto": false
   },
   "45539977": {
@@ -497,6 +561,22 @@
    "high": 30,
    "low_auto": false,
    "high_auto": false
+  },
+  "45539993": {
+   "team": "SDSU",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 0.66,
+   "floor": 25,
+   "mark": null,
+   "bump": null,
+   "gj_min": 29,
+   "gj_fp": 19.28,
+   "ppm_auto": true,
+   "low": 25,
+   "high": 33,
+   "low_auto": true,
+   "high_auto": true
   },
   "45539995": {
    "team": "SYR",
@@ -673,6 +753,22 @@
    "high": 20,
    "low_auto": true,
    "high_auto": false
+  },
+  "45540020": {
+   "team": "SDSU",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.77,
+   "floor": 15,
+   "mark": null,
+   "bump": null,
+   "gj_min": 20,
+   "gj_fp": 15.47,
+   "ppm_auto": true,
+   "low": 15,
+   "high": 24,
+   "low_auto": true,
+   "high_auto": true
   },
   "45540024": {
    "team": "MIA",
@@ -882,6 +978,38 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45540055": {
+   "team": "SDSU",
+   "min": 10,
+   "min_blind": 10,
+   "ppm": 0.76,
+   "floor": 7,
+   "mark": null,
+   "bump": null,
+   "gj_min": 11,
+   "gj_fp": 8.37,
+   "ppm_auto": true,
+   "low": 7,
+   "high": 16,
+   "low_auto": true,
+   "high_auto": false
+  },
+  "45540057": {
+   "team": "SDSU",
+   "min": 6,
+   "min_blind": 6,
+   "ppm": 0.68,
+   "floor": 4,
+   "mark": null,
+   "bump": null,
+   "gj_min": 8,
+   "gj_fp": 5.4,
+   "ppm_auto": true,
+   "low": 4,
+   "high": 18,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45540059": {
    "team": "FSU",
    "min": 8,
@@ -927,6 +1055,22 @@
    "ppm_auto": true,
    "low": 2,
    "high": 12,
+   "low_auto": true,
+   "high_auto": false
+  },
+  "45540065": {
+   "team": "SDSU",
+   "min": 14,
+   "min_blind": 14,
+   "ppm": 0.6,
+   "floor": 9,
+   "mark": null,
+   "bump": null,
+   "gj_min": 15,
+   "gj_fp": 8.98,
+   "ppm_auto": true,
+   "low": 9,
+   "high": 20,
    "low_auto": true,
    "high_auto": false
   },
@@ -1122,6 +1266,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45540104": {
+   "team": "SDSU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45540110": {
    "team": "NCST",
    "min": 0,
@@ -1186,6 +1346,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45540144": {
+   "team": "SDSU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45540148": {
    "team": "SEA",
    "min": 0,
@@ -1199,6 +1375,22 @@
    "ppm_auto": true,
    "low": 0,
    "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45540150": {
+   "team": "SDSU",
+   "min": 4,
+   "min_blind": 4,
+   "ppm": 0.41,
+   "floor": 3,
+   "mark": null,
+   "bump": null,
+   "gj_min": 2,
+   "gj_fp": 0.81,
+   "ppm_auto": true,
+   "low": 3,
+   "high": 14,
    "low_auto": true,
    "high_auto": true
   },
@@ -1273,8 +1465,9 @@
   "SEA": "2026-12-29T21:27:56.056Z",
   "IL": "2026-12-29T21:30:08.584Z",
   "NCST": "2026-12-29T21:33:20.467Z",
-  "MIA": "2026-12-29T21:37:13.379Z"
+  "MIA": "2026-12-29T21:37:13.379Z",
+  "SDSU": "2026-12-29T21:40:16.521Z"
  },
- "saved_at": "2026-12-29T21:37:13.379Z",
+ "saved_at": "2026-12-29T21:40:16.521Z",
  "gj_scale": 0.9
 }
