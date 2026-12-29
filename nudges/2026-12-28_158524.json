@@ -48,6 +48,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 26
+  },
+  "45481564": {
+   "at": "2026-12-29T00:15:22.376Z",
+   "kind": "edit",
+   "player": "Donovan Atwell",
+   "dk_id": "45481564",
+   "team": "TTU",
+   "proj_before": 16.99,
+   "proj_after": 21.6,
+   "ours": 16.32,
+   "ours_min": 24.7,
+   "gj": 16.99,
+   "gj_min": 22,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 28
   }
  },
  "history": [
@@ -98,6 +114,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 30
+  },
+  {
+   "at": "2026-12-29T00:15:22.376Z",
+   "kind": "edit",
+   "player": "Donovan Atwell",
+   "dk_id": "45481564",
+   "team": "TTU",
+   "proj_before": 16.99,
+   "proj_after": 21.6,
+   "ours": 16.32,
+   "ours_min": 24.7,
+   "gj": 16.99,
+   "gj_min": 22,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 28
   }
  ]
 }
