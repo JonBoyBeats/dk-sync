@@ -17,6 +17,22 @@
    "rw_min": null,
    "jon_min": 0
   },
+  "45481491": {
+   "at": "2026-12-29T00:15:13.768Z",
+   "kind": "edit",
+   "player": "Dra Gibbs-Lawhorn",
+   "dk_id": "45481491",
+   "team": "TTU",
+   "proj_before": 27.53,
+   "proj_after": 31.8,
+   "ours": 25.91,
+   "ours_min": 29.6,
+   "gj": 27.53,
+   "gj_min": 26,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
+  },
   "45481524": {
    "at": "2026-12-29T00:15:03.897Z",
    "kind": "edit",
@@ -66,6 +82,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 26
+  },
+  {
+   "at": "2026-12-29T00:15:13.768Z",
+   "kind": "edit",
+   "player": "Dra Gibbs-Lawhorn",
+   "dk_id": "45481491",
+   "team": "TTU",
+   "proj_before": 27.53,
+   "proj_after": 31.8,
+   "ours": 25.91,
+   "ours_min": 29.6,
+   "gj": 27.53,
+   "gj_min": 26,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
   }
  ]
 }
