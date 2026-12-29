@@ -146,6 +146,38 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45539929": {
+   "team": "UCLA",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 1.19,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45539931": {
+   "team": "UCLA",
+   "min": 29,
+   "min_blind": 28,
+   "ppm": 1.02,
+   "floor": 23,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 28.68,
+   "ppm_auto": true,
+   "low": 23,
+   "high": 30,
+   "low_auto": true,
+   "high_auto": false
+  },
   "45539934": {
    "team": "NCST",
    "min": 34,
@@ -210,6 +242,38 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45539942": {
+   "team": "UCLA",
+   "min": 21,
+   "min_blind": 20,
+   "ppm": 1.1,
+   "floor": 11,
+   "mark": null,
+   "bump": null,
+   "gj_min": 20,
+   "gj_fp": 22.03,
+   "ppm_auto": true,
+   "low": 11,
+   "high": 30,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45539944": {
+   "team": "UCLA",
+   "min": 33,
+   "min_blind": 34,
+   "ppm": 0.91,
+   "floor": 29,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 28.34,
+   "ppm_auto": true,
+   "low": 29,
+   "high": 38,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45539946": {
    "team": "SDSU",
    "min": 34,
@@ -241,6 +305,22 @@
    "high": 26,
    "low_auto": true,
    "high_auto": true
+  },
+  "45539950": {
+   "team": "UCLA",
+   "min": 29,
+   "min_blind": 26,
+   "ppm": 0.98,
+   "floor": 20,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 30.38,
+   "ppm_auto": true,
+   "low": 20,
+   "high": 34,
+   "low_auto": false,
+   "high_auto": false
   },
   "45539953": {
    "team": "IL",
@@ -610,6 +690,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45539999": {
+   "team": "UCLA",
+   "min": 23,
+   "min_blind": 20,
+   "ppm": 0.94,
+   "floor": 18,
+   "mark": null,
+   "bump": null,
+   "gj_min": 21,
+   "gj_fp": 19.73,
+   "ppm_auto": true,
+   "low": 18,
+   "high": 25,
+   "low_auto": false,
+   "high_auto": true
+  },
   "45540002": {
    "team": "SEA",
    "min": 18,
@@ -770,6 +866,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45540022": {
+   "team": "UCLA",
+   "min": 22,
+   "min_blind": 16,
+   "ppm": 0.9,
+   "floor": 10,
+   "mark": null,
+   "bump": null,
+   "gj_min": 22,
+   "gj_fp": 19.78,
+   "ppm_auto": true,
+   "low": 10,
+   "high": 29,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45540024": {
    "team": "MIA",
    "min": 20,
@@ -785,6 +897,22 @@
    "high": 22,
    "low_auto": true,
    "high_auto": false
+  },
+  "45540026": {
+   "team": "UCLA",
+   "min": 15,
+   "min_blind": 0,
+   "ppm": 1,
+   "floor": 8,
+   "mark": null,
+   "bump": null,
+   "gj_min": 15,
+   "gj_fp": 15,
+   "ppm_auto": true,
+   "low": 8,
+   "high": 19,
+   "low_auto": true,
+   "high_auto": true
   },
   "45540028": {
    "team": "NCST",
@@ -978,6 +1106,22 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45540052": {
+   "team": "UCLA",
+   "min": 17,
+   "min_blind": 16,
+   "ppm": 0.71,
+   "floor": 9,
+   "mark": null,
+   "bump": null,
+   "gj_min": 15,
+   "gj_fp": 10.6,
+   "ppm_auto": true,
+   "low": 9,
+   "high": 20,
+   "low_auto": true,
+   "high_auto": false
+  },
   "45540055": {
    "team": "SDSU",
    "min": 10,
@@ -1122,6 +1266,22 @@
    "low_auto": true,
    "high_auto": false
   },
+  "45540073": {
+   "team": "UCLA",
+   "min": 11,
+   "min_blind": 0,
+   "ppm": 0.93,
+   "floor": 2,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 11.19,
+   "ppm_auto": true,
+   "low": 2,
+   "high": 18,
+   "low_auto": true,
+   "high_auto": false
+  },
   "45540075": {
    "team": "MIA",
    "min": 4,
@@ -1234,11 +1394,59 @@
    "low_auto": true,
    "high_auto": true
   },
+  "45540091": {
+   "team": "UCLA",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.83,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 2,
+   "gj_fp": 1.66,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
   "45540093": {
    "team": "IL",
    "min": 0,
    "min_blind": 0,
    "ppm": 0.84,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45540095": {
+   "team": "UCLA",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.87,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 3,
+   "gj_fp": 2.6,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45540097": {
+   "team": "UCLA",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
    "floor": 0,
    "mark": null,
    "bump": null,
@@ -1332,6 +1540,22 @@
   },
   "45540136": {
    "team": "MIA",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "floor": 0,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true,
+   "low": 0,
+   "high": 0,
+   "low_auto": true,
+   "high_auto": true
+  },
+  "45540138": {
+   "team": "UCLA",
    "min": 0,
    "min_blind": 0,
    "ppm": null,
@@ -1466,8 +1690,9 @@
   "IL": "2026-12-29T21:30:08.584Z",
   "NCST": "2026-12-29T21:33:20.467Z",
   "MIA": "2026-12-29T21:37:13.379Z",
-  "SDSU": "2026-12-29T21:40:16.521Z"
+  "SDSU": "2026-12-29T21:40:16.521Z",
+  "UCLA": "2026-12-29T21:49:40.927Z"
  },
- "saved_at": "2026-12-29T21:40:16.521Z",
+ "saved_at": "2026-12-29T21:49:40.927Z",
  "gj_scale": 0.9
 }
