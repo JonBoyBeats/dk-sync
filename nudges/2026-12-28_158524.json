@@ -16,6 +16,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 0
+  },
+  "45481524": {
+   "at": "2026-12-29T00:15:03.897Z",
+   "kind": "edit",
+   "player": "Darrion Williams",
+   "dk_id": "45481524",
+   "team": "TTU",
+   "proj_before": 26.13,
+   "proj_after": 26.1,
+   "ours": 23.35,
+   "ours_min": 28.1,
+   "gj": 26.13,
+   "gj_min": 26,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
   }
  },
  "history": [
@@ -34,6 +50,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 0
+  },
+  {
+   "at": "2026-12-29T00:15:03.897Z",
+   "kind": "edit",
+   "player": "Darrion Williams",
+   "dk_id": "45481524",
+   "team": "TTU",
+   "proj_before": 26.13,
+   "proj_after": 26.1,
+   "ours": 23.35,
+   "ours_min": 28.1,
+   "gj": 26.13,
+   "gj_min": 26,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
   }
  ]
 }
