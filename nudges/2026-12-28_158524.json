@@ -1,0 +1,39 @@
+{
+ "slate": "2026-12-28_158524",
+ "latest": {
+  "45481481": {
+   "at": "2026-12-29T00:14:54.561Z",
+   "kind": "edit",
+   "player": "Cruz Davis",
+   "dk_id": "45481481",
+   "team": "TTU",
+   "proj_before": 33.36,
+   "proj_after": 0,
+   "ours": 31.29,
+   "ours_min": 33,
+   "gj": 33.36,
+   "gj_min": 31,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 0
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-29T00:14:54.561Z",
+   "kind": "edit",
+   "player": "Cruz Davis",
+   "dk_id": "45481481",
+   "team": "TTU",
+   "proj_before": 33.36,
+   "proj_after": 0,
+   "ours": 31.29,
+   "ours_min": 33,
+   "gj": 33.36,
+   "gj_min": 31,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 0
+  }
+ ]
+}
