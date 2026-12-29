@@ -80,6 +80,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 28
+  },
+  "45481620": {
+   "at": "2026-12-29T00:15:49.114Z",
+   "kind": "edit",
+   "player": "Josiah Moseley",
+   "dk_id": "45481620",
+   "team": "TTU",
+   "proj_before": 16.43,
+   "proj_after": 16.4,
+   "ours": 9.08,
+   "ours_min": 10.1,
+   "gj": 16.43,
+   "gj_min": 16,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 16
   }
  },
  "history": [
@@ -162,6 +178,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 28
+  },
+  {
+   "at": "2026-12-29T00:15:49.114Z",
+   "kind": "edit",
+   "player": "Josiah Moseley",
+   "dk_id": "45481620",
+   "team": "TTU",
+   "proj_before": 16.43,
+   "proj_after": 16.4,
+   "ours": 9.08,
+   "ours_min": 10.1,
+   "gj": 16.43,
+   "gj_min": 16,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 16
   }
  ]
 }
