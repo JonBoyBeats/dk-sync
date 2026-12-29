@@ -112,6 +112,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 8
+  },
+  "45481654": {
+   "at": "2026-12-29T00:16:04.326Z",
+   "kind": "edit",
+   "player": "Amari Barrett",
+   "dk_id": "45481654",
+   "team": "TTU",
+   "proj_before": 6.3,
+   "proj_after": 12.6,
+   "ours": 0.94,
+   "ours_min": 0.9,
+   "gj": 6.3,
+   "gj_min": 6,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 12
   }
  },
  "history": [
@@ -226,6 +242,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 8
+  },
+  {
+   "at": "2026-12-29T00:16:04.326Z",
+   "kind": "edit",
+   "player": "Amari Barrett",
+   "dk_id": "45481654",
+   "team": "TTU",
+   "proj_before": 6.3,
+   "proj_after": 12.6,
+   "ours": 0.94,
+   "ours_min": 0.9,
+   "gj": 6.3,
+   "gj_min": 6,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 12
   }
  ]
 }
