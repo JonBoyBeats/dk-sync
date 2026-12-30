@@ -249,6 +249,19 @@
    "gj_fp": 22.6,
    "ppm_auto": true
   },
+  "45551846": {
+   "team": "SHU",
+   "min": 30,
+   "min_blind": 28,
+   "ppm": 0.77,
+   "draft": 28,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30,
+   "gj_fp": 23.22,
+   "ppm_auto": true
+  },
   "45551855": {
    "team": "CAL",
    "min": 22,
@@ -353,6 +366,19 @@
    "gj_fp": 21.14,
    "ppm_auto": true
   },
+  "45551896": {
+   "team": "SHU",
+   "min": 28,
+   "min_blind": 26,
+   "ppm": 0.7,
+   "draft": 26,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 19.52,
+   "ppm_auto": true
+  },
   "45551900": {
    "team": "ORE",
    "min": 0,
@@ -364,6 +390,19 @@
    "bump": null,
    "gj_min": 0,
    "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45551910": {
+   "team": "SHU",
+   "min": 24,
+   "min_blind": 22,
+   "ppm": 0.74,
+   "draft": 22,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 17.74,
    "ppm_auto": true
   },
   "45551918": {
@@ -416,6 +455,19 @@
    "bump": null,
    "gj_min": 22,
    "gj_fp": 15.79,
+   "ppm_auto": true
+  },
+  "45551935": {
+   "team": "SHU",
+   "min": 24,
+   "min_blind": 22,
+   "ppm": 0.77,
+   "draft": 22,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 23,
+   "gj_fp": 17.67,
    "ppm_auto": true
   },
   "45551937": {
@@ -496,6 +548,19 @@
    "gj_fp": 14.58,
    "ppm_auto": true
   },
+  "45551953": {
+   "team": "SHU",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.8,
+   "draft": 18,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 15,
+   "gj_fp": 12,
+   "ppm_auto": true
+  },
   "45551955": {
    "team": "OSU",
    "min": 18,
@@ -535,6 +600,19 @@
    "gj_fp": 13.02,
    "ppm_auto": true
   },
+  "45551971": {
+   "team": "SHU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.62,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45551976": {
    "team": "ND",
    "min": 14,
@@ -572,6 +650,45 @@
    "bump": null,
    "gj_min": 17,
    "gj_fp": 14.79,
+   "ppm_auto": true
+  },
+  "45551988": {
+   "team": "SHU",
+   "min": 14,
+   "min_blind": 12,
+   "ppm": 0.71,
+   "draft": 12,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 15,
+   "gj_fp": 10.68,
+   "ppm_auto": true
+  },
+  "45551992": {
+   "team": "SHU",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.73,
+   "draft": 18,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 18,
+   "gj_fp": 13.1,
+   "ppm_auto": true
+  },
+  "45551996": {
+   "team": "SHU",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.82,
+   "draft": 18,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 20,
+   "gj_fp": 16.38,
    "ppm_auto": true
   },
   "45551998": {
@@ -639,6 +756,19 @@
    "gj_fp": 12.55,
    "ppm_auto": true
   },
+  "45552017": {
+   "team": "SHU",
+   "min": 12,
+   "min_blind": 12,
+   "ppm": 0.54,
+   "draft": 12,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 15,
+   "gj_fp": 8.03,
+   "ppm_auto": true
+  },
   "45552027": {
    "team": "STAN",
    "min": 14,
@@ -702,6 +832,19 @@
    "bump": null,
    "gj_min": 8,
    "gj_fp": 4.11,
+   "ppm_auto": true
+  },
+  "45552061": {
+   "team": "SHU",
+   "min": 2,
+   "min_blind": 2,
+   "ppm": 0.99,
+   "draft": 2,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 3,
+   "gj_fp": 2.98,
    "ppm_auto": true
   },
   "45552073": {
@@ -795,6 +938,19 @@
    "gj_fp": 2.82,
    "ppm_auto": true
   },
+  "45552099": {
+   "team": "SHU",
+   "min": 12,
+   "min_blind": 10,
+   "ppm": 0.54,
+   "draft": 10,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 9,
+   "gj_fp": 4.82,
+   "ppm_auto": true
+  },
   "45552101": {
    "team": "OSU",
    "min": 12,
@@ -852,6 +1008,19 @@
    "min": 0,
    "min_blind": 0,
    "ppm": 0.65,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45552152": {
+   "team": "SHU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.55,
    "draft": 0,
    "typed": false,
    "mark": null,
@@ -938,6 +1107,32 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45552230": {
+   "team": "SHU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.75,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45552238": {
+   "team": "SHU",
+   "min": 0,
+   "min_blind": 12,
+   "ppm": null,
+   "draft": 12,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45552254": {
    "team": "CAL",
    "min": 0,
@@ -984,9 +1179,10 @@
   "CAL": "2026-12-30T12:32:00.277Z",
   "UNC": "2026-12-30T12:33:14.446Z",
   "ORE": "2026-12-30T12:45:28.213Z",
-  "OSU": "2026-12-30T12:48:12.611Z"
+  "OSU": "2026-12-30T12:48:12.611Z",
+  "SHU": "2026-12-30T12:50:11.974Z"
  },
- "saved_at": "2026-12-30T12:48:12.611Z",
+ "saved_at": "2026-12-30T12:50:11.974Z",
  "gj_scale": 0.9,
  "work": {
   "STAN": {
@@ -1214,6 +1410,44 @@
      "45552156": 0,
      "45552190": 4,
      "45552250": 0
+    }
+   }
+  },
+  "SHU": {
+   "hid": {
+    "401906760": "in",
+    "401919804": "in",
+    "401920871": 1,
+    "401920887": "in",
+    "401920890": "in",
+    "401921691": 1
+   },
+   "flip": 0,
+   "early": 0,
+   "seen": {
+    "45552238": 1
+   },
+   "ok": {
+    "45552238": 1
+   },
+   "rev": {
+    "at": "2026-12-30T12:49:16.404Z",
+    "jon": {
+     "45551846": 28,
+     "45551896": 26,
+     "45551910": 22,
+     "45551935": 22,
+     "45551953": 18,
+     "45551971": 0,
+     "45551988": 12,
+     "45551992": 18,
+     "45551996": 18,
+     "45552017": 12,
+     "45552061": 2,
+     "45552099": 10,
+     "45552152": 0,
+     "45552230": 0,
+     "45552238": 12
     }
    }
   }
