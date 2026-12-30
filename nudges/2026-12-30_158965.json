@@ -594,14 +594,14 @@
    "jon_min": 18
   },
   "45552073": {
-   "at": "2026-12-30T15:00:05.389Z",
-   "kind": "clear",
+   "at": "2026-12-30T15:11:42.776Z",
+   "kind": "edit",
    "player": "Seven Spurlock",
    "dk_id": "45552073",
    "team": "ORE",
-   "proj_before": 6.1,
-   "proj_after": 8.61,
-   "ours": 5.66,
+   "proj_before": 8.61,
+   "proj_after": 6.1,
+   "ours": 5.79,
    "ours_min": 8.6,
    "gj": 8.61,
    "gj_min": 14,
@@ -2082,6 +2082,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 30
+  },
+  {
+   "at": "2026-12-30T15:11:42.776Z",
+   "kind": "edit",
+   "player": "Seven Spurlock",
+   "dk_id": "45552073",
+   "team": "ORE",
+   "proj_before": 8.61,
+   "proj_after": 6.1,
+   "ours": 5.79,
+   "ours_min": 8.6,
+   "gj": 8.61,
+   "gj_min": 14,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 10
   }
  ]
 }
