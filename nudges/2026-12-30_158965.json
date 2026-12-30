@@ -498,13 +498,13 @@
    "jon_min": 25
   },
   "45551963": {
-   "at": "2026-12-30T20:49:06.217Z",
-   "kind": "edit",
+   "at": "2026-12-30T20:54:44.116Z",
+   "kind": "clear",
    "player": "Josiah Parker",
    "dk_id": "45551963",
    "team": "GU",
-   "proj_before": 24.9,
-   "proj_after": 25.4,
+   "proj_before": 25.4,
+   "proj_after": 24.5,
    "ours": 24.33,
    "ours_min": 24.1,
    "gj": 24.5,
@@ -674,13 +674,13 @@
    "jon_min": 8
   },
   "45552123": {
-   "at": "2026-12-30T20:49:06.217Z",
-   "kind": "edit",
+   "at": "2026-12-30T20:54:46.517Z",
+   "kind": "clear",
    "player": "Gabriel Landeira",
    "dk_id": "45552123",
    "team": "GU",
-   "proj_before": 17.8,
-   "proj_after": 18.4,
+   "proj_before": 18.4,
+   "proj_after": 8.58,
    "ours": 7.18,
    "ours_min": 9,
    "gj": 8.58,
@@ -2818,6 +2818,38 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 22
+  },
+  {
+   "at": "2026-12-30T20:54:44.116Z",
+   "kind": "clear",
+   "player": "Josiah Parker",
+   "dk_id": "45551963",
+   "team": "GU",
+   "proj_before": 25.4,
+   "proj_after": 24.5,
+   "ours": 24.33,
+   "ours_min": 24.1,
+   "gj": 24.5,
+   "gj_min": 26,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 27
+  },
+  {
+   "at": "2026-12-30T20:54:46.517Z",
+   "kind": "clear",
+   "player": "Gabriel Landeira",
+   "dk_id": "45552123",
+   "team": "GU",
+   "proj_before": 18.4,
+   "proj_after": 8.58,
+   "ours": 7.18,
+   "ours_min": 9,
+   "gj": 8.58,
+   "gj_min": 14,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
   }
  ]
 }
