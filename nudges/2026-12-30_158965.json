@@ -145,6 +145,22 @@
    "rw_min": null,
    "jon_min": 36
   },
+  "45551769": {
+   "at": "2026-12-30T22:52:29.787Z",
+   "kind": "edit",
+   "player": "Malik Mack",
+   "dk_id": "45551769",
+   "team": "PROV",
+   "proj_before": 32.67,
+   "proj_after": 30.6,
+   "ours": 24.18,
+   "ours_min": 33.4,
+   "gj": 32.67,
+   "gj_min": 32,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 32
+  },
   "45551773": {
    "at": "2026-12-30T13:40:42.538Z",
    "kind": "edit",
@@ -3586,6 +3602,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 2
+  },
+  {
+   "at": "2026-12-30T22:52:29.787Z",
+   "kind": "edit",
+   "player": "Malik Mack",
+   "dk_id": "45551769",
+   "team": "PROV",
+   "proj_before": 32.67,
+   "proj_after": 30.6,
+   "ours": 24.18,
+   "ours_min": 33.4,
+   "gj": 32.67,
+   "gj_min": 32,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 32
   }
  ]
 }
