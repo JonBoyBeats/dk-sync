@@ -80,6 +80,19 @@
    "gj_fp": 34.65,
    "ppm_auto": true
   },
+  "45551739": {
+   "team": "GU",
+   "min": 38,
+   "min_blind": 38,
+   "ppm": 0.99,
+   "draft": 38,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 38,
+   "gj_fp": 37.66,
+   "ppm_auto": true
+  },
   "45551741": {
    "team": "USC",
    "min": 32,
@@ -197,6 +210,19 @@
    "gj_fp": 31.5,
    "ppm_auto": true
   },
+  "45551759": {
+   "team": "GU",
+   "min": 36,
+   "min_blind": 36,
+   "ppm": 0.83,
+   "draft": 36,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 35,
+   "gj_fp": 28.96,
+   "ppm_auto": true
+  },
   "45551761": {
    "team": "XAV",
    "min": 28,
@@ -221,6 +247,19 @@
    "bump": null,
    "gj_min": 33,
    "gj_fp": 35.29,
+   "ppm_auto": true
+  },
+  "45551765": {
+   "team": "GU",
+   "min": 36,
+   "min_blind": 36,
+   "ppm": 0.86,
+   "draft": 36,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 34,
+   "gj_fp": 29.22,
    "ppm_auto": true
   },
   "45551767": {
@@ -442,6 +481,19 @@
    "bump": null,
    "gj_min": 32,
    "gj_fp": 31.19,
+   "ppm_auto": true
+  },
+  "45551801": {
+   "team": "GU",
+   "min": 26,
+   "min_blind": 26,
+   "ppm": 1.15,
+   "draft": 26,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 26,
+   "gj_fp": 29.87,
    "ppm_auto": true
   },
   "45551803": {
@@ -1341,6 +1393,19 @@
    "gj_fp": 14.85,
    "ppm_auto": true
   },
+  "45551945": {
+   "team": "GU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45551947": {
    "team": "UNC",
    "min": 0,
@@ -1443,6 +1508,19 @@
    "bump": null,
    "gj_min": 19,
    "gj_fp": 13.02,
+   "ppm_auto": true
+  },
+  "45551963": {
+   "team": "GU",
+   "min": 24,
+   "min_blind": 24,
+   "ppm": 0.92,
+   "draft": 24,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 22.11,
    "ppm_auto": true
   },
   "45551965": {
@@ -1952,6 +2030,19 @@
    "gj_fp": 7.64,
    "ppm_auto": true
   },
+  "45552045": {
+   "team": "GU",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.66,
+   "draft": 18,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 10.55,
+   "ppm_auto": true
+  },
   "45552047": {
    "team": "PUR",
    "min": 2,
@@ -2132,6 +2223,19 @@
    "bump": null,
    "gj_min": 14,
    "gj_fp": 8.61,
+   "ppm_auto": true
+  },
+  "45552075": {
+   "team": "GU",
+   "min": 10,
+   "min_blind": 10,
+   "ppm": 1.09,
+   "draft": 10,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 10,
+   "gj_fp": 10.88,
    "ppm_auto": true
   },
   "45552077": {
@@ -2420,6 +2524,19 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45552123": {
+   "team": "GU",
+   "min": 8,
+   "min_blind": 8,
+   "ppm": 0.6,
+   "draft": 8,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 6,
+   "gj_fp": 3.57,
+   "ppm_auto": true
+  },
   "45552125": {
    "team": "UNC",
    "min": 0,
@@ -2537,6 +2654,19 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45552170": {
+   "team": "GU",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.86,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 3,
+   "gj_fp": 2.57,
+   "ppm_auto": true
+  },
   "45552172": {
    "team": "USC",
    "min": 0,
@@ -2561,6 +2691,19 @@
    "bump": null,
    "gj_min": 0,
    "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45552176": {
+   "team": "GU",
+   "min": 2,
+   "min_blind": 2,
+   "ppm": 0.76,
+   "draft": 2,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 5,
+   "gj_fp": 3.82,
    "ppm_auto": true
   },
   "45552178": {
@@ -2600,6 +2743,19 @@
    "bump": null,
    "gj_min": 0,
    "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45552184": {
+   "team": "GU",
+   "min": 2,
+   "min_blind": 2,
+   "ppm": 0.9,
+   "draft": 2,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 3,
+   "gj_fp": 2.71,
    "ppm_auto": true
   },
   "45552186": {
@@ -2880,9 +3036,10 @@
   "GT": "2026-12-30T13:09:38.795Z",
   "UL": "2026-12-30T13:12:47.237Z",
   "VT": "2026-12-30T13:14:17.573Z",
-  "XAV": "2026-12-30T13:16:21.486Z"
+  "XAV": "2026-12-30T13:16:21.486Z",
+  "GU": "2026-12-30T13:16:53.354Z"
  },
- "saved_at": "2026-12-30T13:16:21.486Z",
+ "saved_at": "2026-12-30T13:16:53.354Z",
  "gj_scale": 0.9,
  "work": {
   "STAN": {
@@ -3560,6 +3717,37 @@
      "45552224": 0,
      "45552226": 0,
      "45552262": 0
+    }
+   }
+  },
+  "GU": {
+   "hid": {
+    "401909516": 1,
+    "401909519": 1,
+    "401921264": 1
+   },
+   "flip": 0,
+   "early": 0,
+   "seen": {},
+   "ok": {},
+   "rev": {
+    "at": "2026-12-30T13:16:44.256Z",
+    "jon": {
+     "45551739": 38,
+     "45551759": 36,
+     "45551765": 36,
+     "45551801": 26,
+     "45551945": 0,
+     "45551963": 24,
+     "45552045": 18,
+     "45552075": 10,
+     "45552123": 8,
+     "45552170": 0,
+     "45552176": 2,
+     "45552184": 2,
+     "45552210": 0,
+     "45552252": 0,
+     "45552270": 0
     }
    }
   }
