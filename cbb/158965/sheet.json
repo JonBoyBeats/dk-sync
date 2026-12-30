@@ -54,6 +54,32 @@
    "gj_fp": 34.65,
    "ppm_auto": true
   },
+  "45551741": {
+   "team": "USC",
+   "min": 32,
+   "min_blind": 34,
+   "ppm": 0.86,
+   "draft": 34,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30,
+   "gj_fp": 25.78,
+   "ppm_auto": true
+  },
+  "45551743": {
+   "team": "USC",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 0.9,
+   "draft": 30,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30,
+   "gj_fp": 26.92,
+   "ppm_auto": true
+  },
   "45551745": {
    "team": "OSU",
    "min": 33,
@@ -249,6 +275,19 @@
    "gj_fp": 25.24,
    "ppm_auto": true
   },
+  "45551809": {
+   "team": "USC",
+   "min": 28,
+   "min_blind": 26,
+   "ppm": 0.77,
+   "draft": 26,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30,
+   "gj_fp": 23.17,
+   "ppm_auto": true
+  },
   "45551813": {
    "team": "OSU",
    "min": 30,
@@ -312,6 +351,19 @@
    "bump": null,
    "gj_min": 31,
    "gj_fp": 26.71,
+   "ppm_auto": true
+  },
+  "45551825": {
+   "team": "USC",
+   "min": 26,
+   "min_blind": 24,
+   "ppm": 0.78,
+   "draft": 24,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 21.71,
    "ppm_auto": true
   },
   "45551827": {
@@ -403,6 +455,19 @@
    "bump": null,
    "gj_min": 30,
    "gj_fp": 23.22,
+   "ppm_auto": true
+  },
+  "45551848": {
+   "team": "USC",
+   "min": 20,
+   "min_blind": 22,
+   "ppm": 0.83,
+   "draft": 22,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 20,
+   "gj_fp": 16.68,
    "ppm_auto": true
   },
   "45551855": {
@@ -509,6 +574,32 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45551879": {
+   "team": "USC",
+   "min": 18,
+   "min_blind": 16,
+   "ppm": 1,
+   "draft": 16,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 20,
+   "gj_fp": 20.06,
+   "ppm_auto": true
+  },
+  "45551887": {
+   "team": "USC",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.78,
+   "draft": 18,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 20,
+   "gj_fp": 15.7,
+   "ppm_auto": true
+  },
   "45551889": {
    "team": "STAN",
    "min": 25,
@@ -548,6 +639,19 @@
    "gj_fp": 19.52,
    "ppm_auto": true
   },
+  "45551898": {
+   "team": "USC",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45551900": {
    "team": "ORE",
    "min": 0,
@@ -559,6 +663,19 @@
    "bump": null,
    "gj_min": 0,
    "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45551904": {
+   "team": "USC",
+   "min": 16,
+   "min_blind": 16,
+   "ppm": 0.93,
+   "draft": 16,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 14.81,
    "ppm_auto": true
   },
   "45551910": {
@@ -884,6 +1001,19 @@
    "bump": null,
    "gj_min": 17,
    "gj_fp": 14.79,
+   "ppm_auto": true
+  },
+  "45551984": {
+   "team": "USC",
+   "min": 12,
+   "min_blind": 12,
+   "ppm": 0.57,
+   "draft": 12,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 6,
+   "gj_fp": 3.44,
    "ppm_auto": true
   },
   "45551988": {
@@ -1445,11 +1575,37 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45552121": {
+   "team": "USC",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45552125": {
    "team": "UNC",
    "min": 0,
    "min_blind": 0,
    "ppm": 0.65,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45552132": {
+   "team": "USC",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
    "draft": 0,
    "typed": false,
    "mark": null,
@@ -1502,6 +1658,19 @@
    "min": 0,
    "min_blind": 0,
    "ppm": 0.57,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45552172": {
+   "team": "USC",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.69,
    "draft": 0,
    "typed": false,
    "mark": null,
@@ -1705,6 +1874,19 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45552280": {
+   "team": "USC",
+   "min": 0,
+   "min_blind": 2,
+   "ppm": 0.26,
+   "draft": 2,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45552282": {
    "team": "PROV",
    "min": 2,
@@ -1742,9 +1924,10 @@
   "SHU": "2026-12-30T12:50:11.974Z",
   "DPU": "2026-12-30T12:53:49.718Z",
   "STJN": "2026-12-30T12:55:52.627Z",
-  "PROV": "2026-12-30T12:57:24.376Z"
+  "PROV": "2026-12-30T12:57:24.376Z",
+  "USC": "2026-12-30T13:01:17.709Z"
  },
- "saved_at": "2026-12-30T12:57:24.376Z",
+ "saved_at": "2026-12-30T13:01:17.709Z",
  "gj_scale": 0.9,
  "work": {
   "STAN": {
@@ -2141,6 +2324,50 @@
      "45552166": 0,
      "45552212": 0,
      "45552282": 2
+    }
+   }
+  },
+  "USC": {
+   "hid": {
+    "401918054": "in",
+    "401919029": "in",
+    "401926775": 1
+   },
+   "flip": 0,
+   "early": 0,
+   "seen": {
+    "45551741": 1,
+    "45551809": 1,
+    "45551825": 1,
+    "45551848": 1,
+    "45551879": 1,
+    "45552280": 1
+   },
+   "ok": {
+    "45551741": 1,
+    "45551809": 1,
+    "45551825": 1,
+    "45551848": 1,
+    "45551879": 1,
+    "45552280": 1
+   },
+   "rev": {
+    "at": "2026-12-30T12:59:14.095Z",
+    "jon": {
+     "45551741": 34,
+     "45551743": 30,
+     "45551809": 26,
+     "45551825": 24,
+     "45551848": 22,
+     "45551879": 16,
+     "45551887": 18,
+     "45551898": 0,
+     "45551904": 16,
+     "45551984": 12,
+     "45552121": 0,
+     "45552132": 0,
+     "45552172": 0,
+     "45552280": 2
     }
    }
   }
