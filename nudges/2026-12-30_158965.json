@@ -33,6 +33,22 @@
    "rw_min": null,
    "jon_min": 28
   },
+  "45551765": {
+   "at": "2026-12-30T13:42:16.719Z",
+   "kind": "edit",
+   "player": "Elmarko Jackson",
+   "dk_id": "45551765",
+   "team": "GU",
+   "proj_before": 29.22,
+   "proj_after": 30.9,
+   "ours": 28.23,
+   "ours_min": 37.2,
+   "gj": 29.22,
+   "gj_min": 34,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 36
+  },
   "45551773": {
    "at": "2026-12-30T13:40:42.538Z",
    "kind": "edit",
@@ -914,6 +930,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 25
+  },
+  {
+   "at": "2026-12-30T13:42:16.719Z",
+   "kind": "edit",
+   "player": "Elmarko Jackson",
+   "dk_id": "45551765",
+   "team": "GU",
+   "proj_before": 29.22,
+   "proj_after": 30.9,
+   "ours": 28.23,
+   "ours_min": 37.2,
+   "gj": 29.22,
+   "gj_min": 34,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 36
   }
  ]
 }
