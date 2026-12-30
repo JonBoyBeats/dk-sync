@@ -49,6 +49,22 @@
    "rw_min": null,
    "jon_min": 32
   },
+  "45551743": {
+   "at": "2026-12-30T22:51:02.744Z",
+   "kind": "edit",
+   "player": "Alijah Arenas",
+   "dk_id": "45551743",
+   "team": "USC",
+   "proj_before": 26.88,
+   "proj_after": 26.9,
+   "ours": 22.7,
+   "ours_min": 28.9,
+   "gj": 26.88,
+   "gj_min": 30,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
+  },
   "45551749": {
    "at": "2026-12-30T14:59:37.009Z",
    "kind": "clear",
@@ -3106,6 +3122,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 12
+  },
+  {
+   "at": "2026-12-30T22:51:02.744Z",
+   "kind": "edit",
+   "player": "Alijah Arenas",
+   "dk_id": "45551743",
+   "team": "USC",
+   "proj_before": 26.88,
+   "proj_after": 26.9,
+   "ours": 22.7,
+   "ours_min": 28.9,
+   "gj": 26.88,
+   "gj_min": 30,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
   }
  ]
 }
