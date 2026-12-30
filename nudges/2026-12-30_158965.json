@@ -145,6 +145,22 @@
    "rw_min": null,
    "jon_min": 22
   },
+  "45551819": {
+   "at": "2026-12-30T13:42:57.458Z",
+   "kind": "edit",
+   "player": "Arrinten Page",
+   "dk_id": "45551819",
+   "team": "PROV",
+   "proj_before": 31.22,
+   "proj_after": 28.8,
+   "ours": 21.47,
+   "ours_min": 25.4,
+   "gj": 31.22,
+   "gj_min": 26,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 24
+  },
   "45551823": {
    "at": "2026-12-30T13:41:01.551Z",
    "kind": "edit",
@@ -1042,6 +1058,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 30
+  },
+  {
+   "at": "2026-12-30T13:42:57.458Z",
+   "kind": "edit",
+   "player": "Arrinten Page",
+   "dk_id": "45551819",
+   "team": "PROV",
+   "proj_before": 31.22,
+   "proj_after": 28.8,
+   "ours": 21.47,
+   "ours_min": 25.4,
+   "gj": 31.22,
+   "gj_min": 26,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 24
   }
  ]
 }
