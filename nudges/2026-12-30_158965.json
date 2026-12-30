@@ -113,6 +113,22 @@
    "rw_min": null,
    "jon_min": 18
   },
+  "45551918": {
+   "at": "2026-12-30T13:38:29.066Z",
+   "kind": "edit",
+   "player": "Dwayne Aristode",
+   "dk_id": "45551918",
+   "team": "ORE",
+   "proj_before": 13.46,
+   "proj_after": 17.9,
+   "ours": 16.18,
+   "ours_min": 21,
+   "gj": 13.46,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 24
+  },
   "45551951": {
    "at": "2026-12-30T13:37:44.705Z",
    "kind": "edit",
@@ -450,6 +466,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 20
+  },
+  {
+   "at": "2026-12-30T13:38:29.066Z",
+   "kind": "edit",
+   "player": "Dwayne Aristode",
+   "dk_id": "45551918",
+   "team": "ORE",
+   "proj_before": 13.46,
+   "proj_after": 17.9,
+   "ours": 16.18,
+   "ours_min": 21,
+   "gj": 13.46,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 24
   }
  ]
 }
