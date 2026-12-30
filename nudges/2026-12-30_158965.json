@@ -65,6 +65,22 @@
    "rw_min": null,
    "jon_min": 30
   },
+  "45551795": {
+   "at": "2026-12-30T13:41:49.010Z",
+   "kind": "edit",
+   "player": "Maximo Adams",
+   "dk_id": "45551795",
+   "team": "UNC",
+   "proj_before": 30.5,
+   "proj_after": 27.3,
+   "ours": 21.55,
+   "ours_min": 26.6,
+   "gj": 30.5,
+   "gj_min": 29,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
+  },
   "45551807": {
    "at": "2026-12-30T13:36:38.507Z",
    "kind": "edit",
@@ -240,6 +256,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 24
+  },
+  "45551955": {
+   "at": "2026-12-30T13:41:51.685Z",
+   "kind": "edit",
+   "player": "Anthony Thompson",
+   "dk_id": "45551955",
+   "team": "OSU",
+   "proj_before": 18.69,
+   "proj_after": 16,
+   "ours": 13.12,
+   "ours_min": 17.4,
+   "gj": 18.69,
+   "gj_min": 21,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 18
   },
   "45551967": {
    "at": "2026-12-30T13:36:37.434Z",
@@ -786,6 +818,38 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 35
+  },
+  {
+   "at": "2026-12-30T13:41:49.010Z",
+   "kind": "edit",
+   "player": "Maximo Adams",
+   "dk_id": "45551795",
+   "team": "UNC",
+   "proj_before": 30.5,
+   "proj_after": 27.3,
+   "ours": 21.55,
+   "ours_min": 26.6,
+   "gj": 30.5,
+   "gj_min": 29,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
+  },
+  {
+   "at": "2026-12-30T13:41:51.685Z",
+   "kind": "edit",
+   "player": "Anthony Thompson",
+   "dk_id": "45551955",
+   "team": "OSU",
+   "proj_before": 18.69,
+   "proj_after": 16,
+   "ours": 13.12,
+   "ours_min": 17.4,
+   "gj": 18.69,
+   "gj_min": 21,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 18
   }
  ]
 }
