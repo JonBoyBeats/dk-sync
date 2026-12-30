@@ -65,6 +65,22 @@
    "rw_min": null,
    "jon_min": 26
   },
+  "45551842": {
+   "at": "2026-12-30T13:37:51.691Z",
+   "kind": "edit",
+   "player": "Magoon Gwath",
+   "dk_id": "45551842",
+   "team": "DPU",
+   "proj_before": 24.69,
+   "proj_after": 22.4,
+   "ours": 18.94,
+   "ours_min": 21.4,
+   "gj": 24.69,
+   "gj_min": 22,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 20
+  },
   "45551885": {
    "at": "2026-12-30T13:36:27.278Z",
    "kind": "edit",
@@ -418,6 +434,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 24
+  },
+  {
+   "at": "2026-12-30T13:37:51.691Z",
+   "kind": "edit",
+   "player": "Magoon Gwath",
+   "dk_id": "45551842",
+   "team": "DPU",
+   "proj_before": 24.69,
+   "proj_after": 22.4,
+   "ours": 18.94,
+   "ours_min": 21.4,
+   "gj": 24.69,
+   "gj_min": 22,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 20
   }
  ]
 }
