@@ -18,17 +18,17 @@
    "jon_min": 35
   },
   "45551739": {
-   "at": "2026-12-30T15:09:47.032Z",
-   "kind": "edit",
+   "at": "2026-12-30T20:54:22.782Z",
+   "kind": "clear",
    "player": "Jaland Lowe",
    "dk_id": "45551739",
    "team": "GU",
-   "proj_before": 37.66,
-   "proj_after": 40,
+   "proj_before": 40,
+   "proj_after": 41.26,
    "ours": 34.49,
    "ours_min": 38.5,
-   "gj": 37.66,
-   "gj_min": 38,
+   "gj": 41.26,
+   "gj_min": 40,
    "rw": null,
    "rw_min": null,
    "jon_min": 38
@@ -2754,6 +2754,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 12
+  },
+  {
+   "at": "2026-12-30T20:54:22.782Z",
+   "kind": "clear",
+   "player": "Jaland Lowe",
+   "dk_id": "45551739",
+   "team": "GU",
+   "proj_before": 40,
+   "proj_after": 41.26,
+   "ours": 34.49,
+   "ours_min": 38.5,
+   "gj": 41.26,
+   "gj_min": 40,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 38
   }
  ]
 }
