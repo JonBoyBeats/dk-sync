@@ -482,13 +482,13 @@
    "jon_min": 14
   },
   "45551978": {
-   "at": "2026-12-30T13:45:08.908Z",
-   "kind": "edit",
+   "at": "2026-12-30T14:59:13.626Z",
+   "kind": "clear",
    "player": "Caden Pierce",
    "dk_id": "45551978",
    "team": "PUR",
-   "proj_before": 17.49,
-   "proj_after": 19.1,
+   "proj_before": 19.1,
+   "proj_after": 17.49,
    "ours": 14.72,
    "ours_min": 26,
    "gj": 17.49,
@@ -1586,6 +1586,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 37
+  },
+  {
+   "at": "2026-12-30T14:59:13.626Z",
+   "kind": "clear",
+   "player": "Caden Pierce",
+   "dk_id": "45551978",
+   "team": "PUR",
+   "proj_before": 19.1,
+   "proj_after": 17.49,
+   "ours": 14.72,
+   "ours_min": 26,
+   "gj": 17.49,
+   "gj_min": 22,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 24
   }
  ]
 }
