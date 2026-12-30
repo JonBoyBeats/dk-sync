@@ -561,6 +561,22 @@
    "rw_min": null,
    "jon_min": 24
   },
+  "45551982": {
+   "at": "2026-12-30T15:11:58.412Z",
+   "kind": "edit",
+   "player": "Angelo Brizzi",
+   "dk_id": "45551982",
+   "team": "UNC",
+   "proj_before": 14.79,
+   "proj_after": 12.2,
+   "ours": 9.5,
+   "ours_min": 12.2,
+   "gj": 14.79,
+   "gj_min": 17,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 14
+  },
   "45552045": {
    "at": "2026-12-30T15:09:33.130Z",
    "kind": "edit",
@@ -2130,6 +2146,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 12
+  },
+  {
+   "at": "2026-12-30T15:11:58.412Z",
+   "kind": "edit",
+   "player": "Angelo Brizzi",
+   "dk_id": "45551982",
+   "team": "UNC",
+   "proj_before": 14.79,
+   "proj_after": 12.2,
+   "ours": 9.5,
+   "ours_min": 12.2,
+   "gj": 14.79,
+   "gj_min": 17,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 14
   }
  ]
 }
