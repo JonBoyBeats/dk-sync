@@ -289,6 +289,22 @@
    "rw_min": null,
    "jon_min": 18
   },
+  "45551959": {
+   "at": "2026-12-30T13:42:10.494Z",
+   "kind": "edit",
+   "player": "Jack Benter",
+   "dk_id": "45551959",
+   "team": "PUR",
+   "proj_before": 16.3,
+   "proj_after": 18.5,
+   "ours": 14.7,
+   "ours_min": 26.3,
+   "gj": 16.3,
+   "gj_min": 22,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 25
+  },
   "45551967": {
    "at": "2026-12-30T13:36:37.434Z",
    "kind": "edit",
@@ -882,6 +898,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 35
+  },
+  {
+   "at": "2026-12-30T13:42:10.494Z",
+   "kind": "edit",
+   "player": "Jack Benter",
+   "dk_id": "45551959",
+   "team": "PUR",
+   "proj_before": 16.3,
+   "proj_after": 18.5,
+   "ours": 14.7,
+   "ours_min": 26.3,
+   "gj": 16.3,
+   "gj_min": 22,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 25
   }
  ]
 }
