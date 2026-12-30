@@ -129,6 +129,22 @@
    "rw_min": null,
    "jon_min": 26
   },
+  "45551799": {
+   "at": "2026-12-30T13:43:17.606Z",
+   "kind": "edit",
+   "player": "Karter Knox",
+   "dk_id": "45551799",
+   "team": "UL",
+   "proj_before": 31.19,
+   "proj_after": 29.2,
+   "ours": 24.55,
+   "ours_min": 30.3,
+   "gj": 31.19,
+   "gj_min": 32,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
+  },
   "45551803": {
    "at": "2026-12-30T13:43:09.118Z",
    "kind": "edit",
@@ -1154,6 +1170,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 24
+  },
+  {
+   "at": "2026-12-30T13:43:17.606Z",
+   "kind": "edit",
+   "player": "Karter Knox",
+   "dk_id": "45551799",
+   "team": "UL",
+   "proj_before": 31.19,
+   "proj_after": 29.2,
+   "ours": 24.55,
+   "ours_min": 30.3,
+   "gj": 31.19,
+   "gj_min": 32,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
   }
  ]
 }
