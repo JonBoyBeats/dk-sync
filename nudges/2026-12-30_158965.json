@@ -49,6 +49,22 @@
    "rw_min": null,
    "jon_min": 28
   },
+  "45551759": {
+   "at": "2026-12-30T15:09:34.292Z",
+   "kind": "edit",
+   "player": "Kayvaun Mulready",
+   "dk_id": "45551759",
+   "team": "GU",
+   "proj_before": 28.96,
+   "proj_after": 30.6,
+   "ours": 29.2,
+   "ours_min": 37.4,
+   "gj": 28.96,
+   "gj_min": 35,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 37
+  },
   "45551765": {
    "at": "2026-12-30T14:59:00.792Z",
    "kind": "clear",
@@ -449,6 +465,22 @@
    "rw_min": null,
    "jon_min": 25
   },
+  "45551963": {
+   "at": "2026-12-30T15:09:35.291Z",
+   "kind": "edit",
+   "player": "Josiah Parker",
+   "dk_id": "45551963",
+   "team": "GU",
+   "proj_before": 22.11,
+   "proj_after": 24.9,
+   "ours": 24.33,
+   "ours_min": 24.1,
+   "gj": 22.11,
+   "gj_min": 24,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 27
+  },
   "45551967": {
    "at": "2026-12-30T13:36:37.434Z",
    "kind": "edit",
@@ -496,6 +528,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 24
+  },
+  "45552045": {
+   "at": "2026-12-30T15:09:33.130Z",
+   "kind": "edit",
+   "player": "Caleb Williams",
+   "dk_id": "45552045",
+   "team": "GU",
+   "proj_before": 10.55,
+   "proj_after": 14.5,
+   "ours": 13.16,
+   "ours_min": 16.4,
+   "gj": 10.55,
+   "gj_min": 16,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 22
   },
   "45552063": {
    "at": "2026-12-30T13:43:40.152Z",
@@ -560,6 +608,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 8
+  },
+  "45552123": {
+   "at": "2026-12-30T15:09:31.450Z",
+   "kind": "edit",
+   "player": "Gabriel Landeira",
+   "dk_id": "45552123",
+   "team": "GU",
+   "proj_before": 3.57,
+   "proj_after": 17.8,
+   "ours": 7.18,
+   "ours_min": 9,
+   "gj": 3.57,
+   "gj_min": 6,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
   }
  },
  "history": [
@@ -1794,6 +1858,70 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 10
+  },
+  {
+   "at": "2026-12-30T15:09:31.450Z",
+   "kind": "edit",
+   "player": "Gabriel Landeira",
+   "dk_id": "45552123",
+   "team": "GU",
+   "proj_before": 3.57,
+   "proj_after": 17.8,
+   "ours": 7.18,
+   "ours_min": 9,
+   "gj": 3.57,
+   "gj_min": 6,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
+  },
+  {
+   "at": "2026-12-30T15:09:33.130Z",
+   "kind": "edit",
+   "player": "Caleb Williams",
+   "dk_id": "45552045",
+   "team": "GU",
+   "proj_before": 10.55,
+   "proj_after": 14.5,
+   "ours": 13.16,
+   "ours_min": 16.4,
+   "gj": 10.55,
+   "gj_min": 16,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 22
+  },
+  {
+   "at": "2026-12-30T15:09:34.292Z",
+   "kind": "edit",
+   "player": "Kayvaun Mulready",
+   "dk_id": "45551759",
+   "team": "GU",
+   "proj_before": 28.96,
+   "proj_after": 30.6,
+   "ours": 29.2,
+   "ours_min": 37.4,
+   "gj": 28.96,
+   "gj_min": 35,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 37
+  },
+  {
+   "at": "2026-12-30T15:09:35.291Z",
+   "kind": "edit",
+   "player": "Josiah Parker",
+   "dk_id": "45551963",
+   "team": "GU",
+   "proj_before": 22.11,
+   "proj_after": 24.9,
+   "ours": 24.33,
+   "ours_min": 24.1,
+   "gj": 22.11,
+   "gj_min": 24,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 27
   }
  ]
 }
