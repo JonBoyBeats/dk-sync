@@ -212,11 +212,11 @@
   },
   "45551759": {
    "team": "GU",
-   "min": 36,
+   "min": 37,
    "min_blind": 36,
    "ppm": 0.83,
    "draft": 36,
-   "typed": false,
+   "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 35,
@@ -251,11 +251,11 @@
   },
   "45551765": {
    "team": "GU",
-   "min": 36,
+   "min": 0,
    "min_blind": 36,
    "ppm": 0.86,
    "draft": 36,
-   "typed": false,
+   "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 34,
@@ -1512,11 +1512,11 @@
   },
   "45551963": {
    "team": "GU",
-   "min": 24,
+   "min": 27,
    "min_blind": 24,
    "ppm": 0.92,
    "draft": 24,
-   "typed": false,
+   "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 24,
@@ -2032,11 +2032,11 @@
   },
   "45552045": {
    "team": "GU",
-   "min": 18,
+   "min": 22,
    "min_blind": 18,
    "ppm": 0.66,
    "draft": 18,
-   "typed": false,
+   "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 16,
@@ -2526,11 +2526,11 @@
   },
   "45552123": {
    "team": "GU",
-   "min": 8,
+   "min": 30,
    "min_blind": 8,
    "ppm": 0.6,
    "draft": 8,
-   "typed": false,
+   "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 6,
@@ -2695,11 +2695,11 @@
   },
   "45552176": {
    "team": "GU",
-   "min": 2,
+   "min": 8,
    "min_blind": 2,
    "ppm": 0.76,
    "draft": 2,
-   "typed": false,
+   "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 5,
@@ -3037,9 +3037,9 @@
   "UL": "2026-12-30T13:17:00.774Z",
   "VT": "2026-12-30T13:17:00.774Z",
   "XAV": "2026-12-30T13:17:00.774Z",
-  "GU": "2026-12-30T13:17:00.774Z"
+  "GU": "2026-12-30T15:06:32.814Z"
  },
- "saved_at": "2026-12-30T13:17:00.774Z",
+ "saved_at": "2026-12-30T15:06:32.814Z",
  "gj_scale": 0.9,
  "work": {
   "STAN": {
@@ -3728,8 +3728,24 @@
    },
    "flip": 0,
    "early": 0,
-   "seen": {},
-   "ok": {},
+   "seen": {
+    "45551739": 1,
+    "45551759": 1,
+    "45551765": 1,
+    "45551963": 1,
+    "45552045": 1,
+    "45552123": 1,
+    "45552176": 1
+   },
+   "ok": {
+    "45551739": 1,
+    "45551759": 1,
+    "45551765": 1,
+    "45551963": 1,
+    "45552045": 1,
+    "45552123": 1,
+    "45552176": 1
+   },
    "rev": {
     "at": "2026-12-30T13:16:44.256Z",
     "jon": {
