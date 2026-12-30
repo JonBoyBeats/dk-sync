@@ -15,6 +15,19 @@
    "gj_fp": 40.67,
    "ppm_auto": true
   },
+  "45551733": {
+   "team": "OSU",
+   "min": 35,
+   "min_blind": 34,
+   "ppm": 1.11,
+   "draft": 34,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 37,
+   "gj_fp": 41.16,
+   "ppm_auto": true
+  },
   "45551737": {
    "team": "STAN",
    "min": 34,
@@ -26,6 +39,19 @@
    "bump": null,
    "gj_min": 35,
    "gj_fp": 34.65,
+   "ppm_auto": true
+  },
+  "45551745": {
+   "team": "OSU",
+   "min": 33,
+   "min_blind": 34,
+   "ppm": 0.99,
+   "draft": 34,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 32,
+   "gj_fp": 31.61,
    "ppm_auto": true
   },
   "45551749": {
@@ -143,6 +169,32 @@
    "bump": null,
    "gj_min": 32,
    "gj_fp": 28.76,
+   "ppm_auto": true
+  },
+  "45551813": {
+   "team": "OSU",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 0.98,
+   "draft": 30,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 30.23,
+   "ppm_auto": true
+  },
+  "45551815": {
+   "team": "OSU",
+   "min": 24,
+   "min_blind": 24,
+   "ppm": 1.2,
+   "draft": 24,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 23,
+   "gj_fp": 27.65,
    "ppm_auto": true
   },
   "45551821": {
@@ -431,6 +483,32 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45551949": {
+   "team": "OSU",
+   "min": 16,
+   "min_blind": 18,
+   "ppm": 0.91,
+   "draft": 18,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 14.58,
+   "ppm_auto": true
+  },
+  "45551955": {
+   "team": "OSU",
+   "min": 18,
+   "min_blind": 16,
+   "ppm": 0.89,
+   "draft": 16,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 21,
+   "gj_fp": 18.69,
+   "ppm_auto": true
+  },
   "45551957": {
    "team": "ORE",
    "min": 18,
@@ -548,6 +626,19 @@
    "gj_fp": 14.12,
    "ppm_auto": true
   },
+  "45552009": {
+   "team": "OSU",
+   "min": 14,
+   "min_blind": 14,
+   "ppm": 0.9,
+   "draft": 14,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 14,
+   "gj_fp": 12.55,
+   "ppm_auto": true
+  },
   "45552027": {
    "team": "STAN",
    "min": 14,
@@ -639,6 +730,19 @@
    "gj_fp": 3.49,
    "ppm_auto": true
   },
+  "45552083": {
+   "team": "OSU",
+   "min": 14,
+   "min_blind": 12,
+   "ppm": 0.67,
+   "draft": 12,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 14,
+   "gj_fp": 9.36,
+   "ppm_auto": true
+  },
   "45552089": {
    "team": "UNC",
    "min": 10,
@@ -691,6 +795,19 @@
    "gj_fp": 2.82,
    "ppm_auto": true
   },
+  "45552101": {
+   "team": "OSU",
+   "min": 12,
+   "min_blind": 12,
+   "ppm": 0.64,
+   "draft": 12,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 7.69,
+   "ppm_auto": true
+  },
   "45552103": {
    "team": "CAL",
    "min": 8,
@@ -702,6 +819,19 @@
    "bump": null,
    "gj_min": 9,
    "gj_fp": 4.57,
+   "ppm_auto": true
+  },
+  "45552113": {
+   "team": "OSU",
+   "min": 0,
+   "min_blind": 2,
+   "ppm": 0.75,
+   "draft": 2,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
    "ppm_auto": true
   },
   "45552119": {
@@ -763,6 +893,19 @@
    "ppm": 0.71,
    "draft": 2,
    "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45552190": {
+   "team": "OSU",
+   "min": 4,
+   "min_blind": 4,
+   "ppm": 0.55,
+   "draft": 4,
+   "typed": false,
    "mark": null,
    "bump": null,
    "gj_min": 0,
@@ -840,9 +983,10 @@
   "ND": "2026-12-30T12:31:06.761Z",
   "CAL": "2026-12-30T12:32:00.277Z",
   "UNC": "2026-12-30T12:33:14.446Z",
-  "ORE": "2026-12-30T12:45:28.213Z"
+  "ORE": "2026-12-30T12:45:28.213Z",
+  "OSU": "2026-12-30T12:48:12.611Z"
  },
- "saved_at": "2026-12-30T12:45:28.213Z",
+ "saved_at": "2026-12-30T12:48:12.611Z",
  "gj_scale": 0.9,
  "work": {
   "STAN": {
@@ -1030,6 +1174,46 @@
      "45552039": 2,
      "45552073": 10,
      "45552134": 0
+    }
+   }
+  },
+  "OSU": {
+   "hid": {},
+   "flip": 0,
+   "early": 0,
+   "seen": {
+    "45551733": 1,
+    "45551745": 1,
+    "45551949": 1,
+    "45551955": 1,
+    "45552083": 1,
+    "45552113": 1
+   },
+   "ok": {
+    "45551733": 1,
+    "45551745": 1,
+    "45551949": 1,
+    "45551955": 1,
+    "45552083": 1,
+    "45552113": 1
+   },
+   "rev": {
+    "at": "2026-12-30T12:46:33.554Z",
+    "jon": {
+     "45551733": 34,
+     "45551745": 34,
+     "45551813": 30,
+     "45551815": 24,
+     "45551949": 18,
+     "45551955": 16,
+     "45552009": 14,
+     "45552083": 12,
+     "45552101": 12,
+     "45552113": 2,
+     "45552142": 0,
+     "45552156": 0,
+     "45552190": 4,
+     "45552250": 0
     }
    }
   }
