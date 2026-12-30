@@ -81,6 +81,22 @@
    "rw_min": null,
    "jon_min": 22
   },
+  "45551823": {
+   "at": "2026-12-30T13:41:01.551Z",
+   "kind": "edit",
+   "player": "De'Shayne Montgomery",
+   "dk_id": "45551823",
+   "team": "UL",
+   "proj_before": 21.3,
+   "proj_after": 17.8,
+   "ours": 14.29,
+   "ours_min": 15.8,
+   "gj": 21.3,
+   "gj_min": 24,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 20
+  },
   "45551831": {
    "at": "2026-12-30T13:36:41.519Z",
    "kind": "edit",
@@ -96,6 +112,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 26
+  },
+  "45551838": {
+   "at": "2026-12-30T13:41:02.997Z",
+   "kind": "clear",
+   "player": "Adrian Wooley",
+   "dk_id": "45551838",
+   "team": "UL",
+   "proj_before": 30.4,
+   "proj_after": 28.64,
+   "ours": 24.47,
+   "ours_min": 34.1,
+   "gj": 28.64,
+   "gj_min": 33,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 35
   },
   "45551842": {
    "at": "2026-12-30T13:37:51.691Z",
@@ -128,6 +160,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 22
+  },
+  "45551867": {
+   "at": "2026-12-30T13:41:04.245Z",
+   "kind": "edit",
+   "player": "Jackson Shelstad",
+   "dk_id": "45551867",
+   "team": "UL",
+   "proj_before": 23.77,
+   "proj_after": 25.1,
+   "ours": 19.66,
+   "ours_min": 34.9,
+   "gj": 23.77,
+   "gj_min": 35,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 37
   },
   "45551885": {
    "at": "2026-12-30T13:36:27.278Z",
@@ -626,6 +674,70 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 26
+  },
+  {
+   "at": "2026-12-30T13:41:00.332Z",
+   "kind": "edit",
+   "player": "Adrian Wooley",
+   "dk_id": "45551838",
+   "team": "UL",
+   "proj_before": 28.64,
+   "proj_after": 30.4,
+   "ours": 24.47,
+   "ours_min": 34.1,
+   "gj": 28.64,
+   "gj_min": 33,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 35
+  },
+  {
+   "at": "2026-12-30T13:41:01.551Z",
+   "kind": "edit",
+   "player": "De'Shayne Montgomery",
+   "dk_id": "45551823",
+   "team": "UL",
+   "proj_before": 21.3,
+   "proj_after": 17.8,
+   "ours": 14.29,
+   "ours_min": 15.8,
+   "gj": 21.3,
+   "gj_min": 24,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 20
+  },
+  {
+   "at": "2026-12-30T13:41:02.997Z",
+   "kind": "clear",
+   "player": "Adrian Wooley",
+   "dk_id": "45551838",
+   "team": "UL",
+   "proj_before": 30.4,
+   "proj_after": 28.64,
+   "ours": 24.47,
+   "ours_min": 34.1,
+   "gj": 28.64,
+   "gj_min": 33,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 35
+  },
+  {
+   "at": "2026-12-30T13:41:04.245Z",
+   "kind": "edit",
+   "player": "Jackson Shelstad",
+   "dk_id": "45551867",
+   "team": "UL",
+   "proj_before": 23.77,
+   "proj_after": 25.1,
+   "ours": 19.66,
+   "ours_min": 34.9,
+   "gj": 23.77,
+   "gj_min": 35,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 37
   }
  ]
 }
