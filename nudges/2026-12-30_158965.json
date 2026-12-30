@@ -81,6 +81,22 @@
    "rw_min": null,
    "jon_min": 26
   },
+  "45551775": {
+   "at": "2026-12-30T13:45:44.312Z",
+   "kind": "edit",
+   "player": "Braeden Smith",
+   "dk_id": "45551775",
+   "team": "ND",
+   "proj_before": 30.41,
+   "proj_after": 28.6,
+   "ours": 23.88,
+   "ours_min": 30,
+   "gj": 30.41,
+   "gj_min": 34,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 32
+  },
   "45551777": {
    "at": "2026-12-30T13:42:29.926Z",
    "kind": "edit",
@@ -114,13 +130,13 @@
    "jon_min": 24
   },
   "45551791": {
-   "at": "2026-12-30T13:36:39.577Z",
-   "kind": "edit",
+   "at": "2026-12-30T13:45:46.929Z",
+   "kind": "clear",
    "player": "John Blackwell",
    "dk_id": "45551791",
    "team": "DUKE",
-   "proj_before": 25.88,
-   "proj_after": 24.3,
+   "proj_before": 24.3,
+   "proj_after": 25.88,
    "ours": 24.06,
    "ours_min": 28.9,
    "gj": 25.88,
@@ -1330,6 +1346,38 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 32
+  },
+  {
+   "at": "2026-12-30T13:45:44.312Z",
+   "kind": "edit",
+   "player": "Braeden Smith",
+   "dk_id": "45551775",
+   "team": "ND",
+   "proj_before": 30.41,
+   "proj_after": 28.6,
+   "ours": 23.88,
+   "ours_min": 30,
+   "gj": 30.41,
+   "gj_min": 34,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 32
+  },
+  {
+   "at": "2026-12-30T13:45:46.929Z",
+   "kind": "clear",
+   "player": "John Blackwell",
+   "dk_id": "45551791",
+   "team": "DUKE",
+   "proj_before": 24.3,
+   "proj_after": 25.88,
+   "ours": 24.06,
+   "ours_min": 28.9,
+   "gj": 25.88,
+   "gj_min": 32,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
   }
  ]
 }
