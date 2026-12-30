@@ -41,6 +41,19 @@
    "gj_fp": 41.16,
    "ppm_auto": true
   },
+  "45551735": {
+   "team": "DUKE",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 1.32,
+   "draft": 22,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 31.72,
+   "ppm_auto": true
+  },
   "45551737": {
    "team": "STAN",
    "min": 34,
@@ -145,6 +158,19 @@
    "gj_fp": 35.46,
    "ppm_auto": true
   },
+  "45551757": {
+   "team": "DUKE",
+   "min": 28,
+   "min_blind": 28,
+   "ppm": 1.05,
+   "draft": 26,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30,
+   "gj_fp": 31.5,
+   "ppm_auto": true
+  },
   "45551769": {
    "team": "PROV",
    "min": 32,
@@ -236,6 +262,19 @@
    "gj_fp": 23.61,
    "ppm_auto": true
   },
+  "45551791": {
+   "team": "DUKE",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 0.81,
+   "draft": 28,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 32,
+   "gj_fp": 25.88,
+   "ppm_auto": true
+  },
   "45551793": {
    "team": "CAL",
    "min": 28,
@@ -286,6 +325,19 @@
    "bump": null,
    "gj_min": 30,
    "gj_fp": 25.24,
+   "ppm_auto": true
+  },
+  "45551807": {
+   "team": "DUKE",
+   "min": 22,
+   "min_blind": 24,
+   "ppm": 1.14,
+   "draft": 20,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 27.28,
    "ppm_auto": true
   },
   "45551809": {
@@ -403,6 +455,19 @@
    "bump": null,
    "gj_min": 30,
    "gj_fp": 24.98,
+   "ppm_auto": true
+  },
+  "45551831": {
+   "team": "DUKE",
+   "min": 26,
+   "min_blind": 28,
+   "ppm": 0.89,
+   "draft": 24,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 30,
+   "gj_fp": 26.64,
    "ppm_auto": true
   },
   "45551834": {
@@ -639,6 +704,19 @@
    "gj_fp": 26.4,
    "ppm_auto": true
   },
+  "45551885": {
+   "team": "DUKE",
+   "min": 22,
+   "min_blind": 18,
+   "ppm": 1.1,
+   "draft": 16,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 8,
+   "gj_fp": 8.81,
+   "ppm_auto": true
+  },
   "45551887": {
    "team": "USC",
    "min": 18,
@@ -728,6 +806,19 @@
    "bump": null,
    "gj_min": 16,
    "gj_fp": 14.81,
+   "ppm_auto": true
+  },
+  "45551906": {
+   "team": "DUKE",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.92,
+   "draft": 16,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 14,
+   "gj_fp": 12.82,
    "ppm_auto": true
   },
   "45551910": {
@@ -1016,6 +1107,19 @@
    "gj_fp": 13.02,
    "ppm_auto": true
   },
+  "45551967": {
+   "team": "DUKE",
+   "min": 20,
+   "min_blind": 20,
+   "ppm": 0.88,
+   "draft": 18,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 18,
+   "gj_fp": 15.92,
+   "ppm_auto": true
+  },
   "45551971": {
    "team": "SHU",
    "min": 0,
@@ -1027,6 +1131,19 @@
    "bump": null,
    "gj_min": 0,
    "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45551973": {
+   "team": "DUKE",
+   "min": 14,
+   "min_blind": 14,
+   "ppm": 0.89,
+   "draft": 14,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 10.63,
    "ppm_auto": true
   },
   "45551976": {
@@ -1536,6 +1653,19 @@
    "gj_fp": 3.6,
    "ppm_auto": true
   },
+  "45552081": {
+   "team": "DUKE",
+   "min": 12,
+   "min_blind": 12,
+   "ppm": 0.75,
+   "draft": 10,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 4,
+   "gj_fp": 3,
+   "ppm_auto": true
+  },
   "45552083": {
    "team": "OSU",
    "min": 14,
@@ -1664,6 +1794,19 @@
    "bump": null,
    "gj_min": 9,
    "gj_fp": 4.57,
+   "ppm_auto": true
+  },
+  "45552107": {
+   "team": "DUKE",
+   "min": 8,
+   "min_blind": 8,
+   "ppm": 1.09,
+   "draft": 6,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 4,
+   "gj_fp": 4.37,
    "ppm_auto": true
   },
   "45552109": {
@@ -1939,6 +2082,19 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45552234": {
+   "team": "DUKE",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 1.57,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45552238": {
    "team": "SHU",
    "min": 0,
@@ -2069,9 +2225,10 @@
   "STJN": "2026-12-30T12:55:52.627Z",
   "PROV": "2026-12-30T12:57:24.376Z",
   "USC": "2026-12-30T13:01:17.709Z",
-  "PUR": "2026-12-30T13:03:46.984Z"
+  "PUR": "2026-12-30T13:03:46.984Z",
+  "DUKE": "2026-12-30T13:07:02.691Z"
  },
- "saved_at": "2026-12-30T13:03:46.984Z",
+ "saved_at": "2026-12-30T13:07:02.691Z",
  "gj_scale": 0.9,
  "work": {
   "STAN": {
@@ -2554,6 +2711,43 @@
      "45552188": 2,
      "45552200": 0,
      "45552202": 0
+    }
+   }
+  },
+  "DUKE": {
+   "hid": {},
+   "flip": 0,
+   "early": 0,
+   "seen": {
+    "45551735": 1,
+    "45551757": 1,
+    "45551807": 1,
+    "45551831": 1,
+    "45551885": 1
+   },
+   "ok": {
+    "45551757": 1,
+    "45551807": 1,
+    "45551831": 1,
+    "45551885": 1
+   },
+   "rev": {
+    "at": "2026-12-30T13:04:46.889Z",
+    "jon": {
+     "45551735": 0,
+     "45551757": 28,
+     "45551791": 30,
+     "45551807": 24,
+     "45551831": 28,
+     "45551885": 18,
+     "45551906": 18,
+     "45551967": 20,
+     "45551973": 14,
+     "45552081": 12,
+     "45552107": 8,
+     "45552216": 0,
+     "45552234": 0,
+     "45552258": 0
     }
    }
   }
