@@ -2,6 +2,19 @@
  "kind": "sheet",
  "slate": "2026-12-30_158965",
  "players": {
+  "45551729": {
+   "team": "UNC",
+   "min": 32,
+   "min_blind": 32,
+   "ppm": 1.23,
+   "draft": 32,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 33,
+   "gj_fp": 40.67,
+   "ppm_auto": true
+  },
   "45551737": {
    "team": "STAN",
    "min": 34,
@@ -80,6 +93,19 @@
    "gj_fp": 24.65,
    "ppm_auto": true
   },
+  "45551795": {
+   "team": "UNC",
+   "min": 26,
+   "min_blind": 26,
+   "ppm": 1.05,
+   "draft": 26,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 29,
+   "gj_fp": 30.5,
+   "ppm_auto": true
+  },
   "45551797": {
    "team": "CAL",
    "min": 32,
@@ -93,6 +119,19 @@
    "gj_fp": 28.76,
    "ppm_auto": true
   },
+  "45551821": {
+   "team": "UNC",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 0.86,
+   "draft": 30,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 26.71,
+   "ppm_auto": true
+  },
   "45551836": {
    "team": "ND",
    "min": 34,
@@ -104,6 +143,19 @@
    "bump": null,
    "gj_min": 34,
    "gj_fp": 28.97,
+   "ppm_auto": true
+  },
+  "45551844": {
+   "team": "UNC",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 0.78,
+   "draft": 30,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 29,
+   "gj_fp": 22.6,
    "ppm_auto": true
   },
   "45551855": {
@@ -236,6 +288,45 @@
    "gj_fp": 15.45,
    "ppm_auto": true
   },
+  "45551941": {
+   "team": "UNC",
+   "min": 22,
+   "min_blind": 22,
+   "ppm": 0.88,
+   "draft": 22,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 21.19,
+   "ppm_auto": true
+  },
+  "45551943": {
+   "team": "UNC",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.83,
+   "draft": 18,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 18,
+   "gj_fp": 14.85,
+   "ppm_auto": true
+  },
+  "45551947": {
+   "team": "UNC",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.97,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45551976": {
    "team": "ND",
    "min": 14,
@@ -247,6 +338,19 @@
    "bump": null,
    "gj_min": 14,
    "gj_fp": 11.53,
+   "ppm_auto": true
+  },
+  "45551982": {
+   "team": "UNC",
+   "min": 14,
+   "min_blind": 14,
+   "ppm": 0.87,
+   "draft": 14,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 17,
+   "gj_fp": 14.79,
    "ppm_auto": true
   },
   "45551998": {
@@ -314,6 +418,19 @@
    "gj_fp": 8.95,
    "ppm_auto": true
   },
+  "45552031": {
+   "team": "UNC",
+   "min": 14,
+   "min_blind": 14,
+   "ppm": 0.88,
+   "draft": 14,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 10.55,
+   "ppm_auto": true
+  },
   "45552043": {
    "team": "ND",
    "min": 12,
@@ -353,6 +470,19 @@
    "gj_fp": 3.49,
    "ppm_auto": true
   },
+  "45552089": {
+   "team": "UNC",
+   "min": 10,
+   "min_blind": 10,
+   "ppm": 0.87,
+   "draft": 10,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 4,
+   "gj_fp": 3.46,
+   "ppm_auto": true
+  },
   "45552091": {
    "team": "STAN",
    "min": 14,
@@ -379,6 +509,19 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45552097": {
+   "team": "UNC",
+   "min": 4,
+   "min_blind": 4,
+   "ppm": 0.94,
+   "draft": 4,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 3,
+   "gj_fp": 2.82,
+   "ppm_auto": true
+  },
   "45552103": {
    "team": "CAL",
    "min": 8,
@@ -398,6 +541,19 @@
    "min_blind": 2,
    "ppm": 0.46,
    "draft": 2,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45552125": {
+   "team": "UNC",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.65,
+   "draft": 0,
    "typed": false,
    "mark": null,
    "bump": null,
@@ -513,9 +669,10 @@
  "teams": {
   "STAN": "2026-12-30T12:29:27.007Z",
   "ND": "2026-12-30T12:31:06.761Z",
-  "CAL": "2026-12-30T12:32:00.277Z"
+  "CAL": "2026-12-30T12:32:00.277Z",
+  "UNC": "2026-12-30T12:33:14.446Z"
  },
- "saved_at": "2026-12-30T12:32:00.277Z",
+ "saved_at": "2026-12-30T12:33:14.446Z",
  "gj_scale": 0.9,
  "work": {
   "STAN": {
@@ -640,6 +797,33 @@
      "45552254": 0,
      "45552272": 0,
      "45552288": 0
+    }
+   }
+  },
+  "UNC": {
+   "hid": {},
+   "flip": 0,
+   "early": 0,
+   "seen": {},
+   "ok": {},
+   "rev": {
+    "at": "2026-12-30T12:32:32.429Z",
+    "jon": {
+     "45551729": 32,
+     "45551795": 26,
+     "45551821": 30,
+     "45551844": 30,
+     "45551941": 22,
+     "45551943": 18,
+     "45551947": 0,
+     "45551982": 14,
+     "45552031": 14,
+     "45552089": 10,
+     "45552097": 4,
+     "45552125": 0,
+     "45552138": 0,
+     "45552150": 0,
+     "45552228": 0
     }
    }
   }
