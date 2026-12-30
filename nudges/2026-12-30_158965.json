@@ -17,6 +17,22 @@
    "rw_min": null,
    "jon_min": 28
   },
+  "45551773": {
+   "at": "2026-12-30T13:40:42.538Z",
+   "kind": "edit",
+   "player": "Jackson Fields",
+   "dk_id": "45551773",
+   "team": "GT",
+   "proj_before": 17.51,
+   "proj_after": 20.7,
+   "ours": 18.26,
+   "ours_min": 23.7,
+   "gj": 17.51,
+   "gj_min": 22,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
+  },
   "45551785": {
    "at": "2026-12-30T13:38:58.403Z",
    "kind": "clear",
@@ -594,6 +610,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 22
+  },
+  {
+   "at": "2026-12-30T13:40:42.538Z",
+   "kind": "edit",
+   "player": "Jackson Fields",
+   "dk_id": "45551773",
+   "team": "GT",
+   "proj_before": 17.51,
+   "proj_after": 20.7,
+   "ours": 18.26,
+   "ours_min": 23.7,
+   "gj": 17.51,
+   "gj_min": 22,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
   }
  ]
 }
