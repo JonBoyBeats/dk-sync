@@ -130,7 +130,7 @@
    "jon_min": 32
   },
   "45551777": {
-   "at": "2026-12-30T15:11:03.916Z",
+   "at": "2026-12-30T15:20:08.331Z",
    "kind": "edit",
    "player": "Daniel Jacobsen",
    "dk_id": "45551777",
@@ -2322,6 +2322,38 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 27
+  },
+  {
+   "at": "2026-12-30T15:20:05.553Z",
+   "kind": "clear",
+   "player": "Daniel Jacobsen",
+   "dk_id": "45551777",
+   "team": "PUR",
+   "proj_before": 33.3,
+   "proj_after": 31.18,
+   "ours": 23.51,
+   "ours_min": 30.9,
+   "gj": 31.18,
+   "gj_min": 30,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 32
+  },
+  {
+   "at": "2026-12-30T15:20:08.331Z",
+   "kind": "edit",
+   "player": "Daniel Jacobsen",
+   "dk_id": "45551777",
+   "team": "PUR",
+   "proj_before": 31.18,
+   "proj_after": 33.3,
+   "ours": 23.51,
+   "ours_min": 30.9,
+   "gj": 31.18,
+   "gj_min": 30,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 32
   }
  ]
 }
