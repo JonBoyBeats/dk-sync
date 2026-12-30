@@ -498,7 +498,7 @@
    "jon_min": 25
   },
   "45551963": {
-   "at": "2026-12-30T15:09:35.291Z",
+   "at": "2026-12-30T15:12:58.172Z",
    "kind": "edit",
    "player": "Josiah Parker",
    "dk_id": "45551963",
@@ -2290,6 +2290,38 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 35
+  },
+  {
+   "at": "2026-12-30T15:12:56.062Z",
+   "kind": "clear",
+   "player": "Josiah Parker",
+   "dk_id": "45551963",
+   "team": "GU",
+   "proj_before": 24.9,
+   "proj_after": 22.11,
+   "ours": 24.33,
+   "ours_min": 24.1,
+   "gj": 22.11,
+   "gj_min": 24,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 27
+  },
+  {
+   "at": "2026-12-30T15:12:58.172Z",
+   "kind": "edit",
+   "player": "Josiah Parker",
+   "dk_id": "45551963",
+   "team": "GU",
+   "proj_before": 22.11,
+   "proj_after": 24.9,
+   "ours": 24.33,
+   "ours_min": 24.1,
+   "gj": 22.11,
+   "gj_min": 24,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 27
   }
  ]
 }
