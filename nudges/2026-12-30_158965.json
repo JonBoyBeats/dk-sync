@@ -194,13 +194,13 @@
    "jon_min": 28
   },
   "45551807": {
-   "at": "2026-12-30T13:36:38.507Z",
-   "kind": "edit",
+   "at": "2026-12-30T13:45:57.157Z",
+   "kind": "clear",
    "player": "Joaquim Boumtje Boumtje",
    "dk_id": "45551807",
    "team": "DUKE",
-   "proj_before": 27.28,
-   "proj_after": 25,
+   "proj_before": 25,
+   "proj_after": 27.28,
    "ours": 21.44,
    "ours_min": 20.7,
    "gj": 27.28,
@@ -1394,6 +1394,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 28
+  },
+  {
+   "at": "2026-12-30T13:45:57.157Z",
+   "kind": "clear",
+   "player": "Joaquim Boumtje Boumtje",
+   "dk_id": "45551807",
+   "team": "DUKE",
+   "proj_before": 25,
+   "proj_after": 27.28,
+   "ours": 21.44,
+   "ours_min": 20.7,
+   "gj": 27.28,
+   "gj_min": 24,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 22
   }
  ]
 }
