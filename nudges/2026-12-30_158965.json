@@ -449,6 +449,22 @@
    "rw_min": null,
    "jon_min": 14
   },
+  "45552063": {
+   "at": "2026-12-30T13:43:20.960Z",
+   "kind": "edit",
+   "player": "Joseph Pinion",
+   "dk_id": "45552063",
+   "team": "PROV",
+   "proj_before": 15.01,
+   "proj_after": 13.5,
+   "ours": 8.96,
+   "ours_min": 15,
+   "gj": 15.01,
+   "gj_min": 20,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 18
+  },
   "45552073": {
    "at": "2026-12-30T13:38:43.657Z",
    "kind": "edit",
@@ -1186,6 +1202,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 30
+  },
+  {
+   "at": "2026-12-30T13:43:20.960Z",
+   "kind": "edit",
+   "player": "Joseph Pinion",
+   "dk_id": "45552063",
+   "team": "PROV",
+   "proj_before": 15.01,
+   "proj_after": 13.5,
+   "ours": 8.96,
+   "ours_min": 15,
+   "gj": 15.01,
+   "gj_min": 20,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 18
   }
  ]
 }
