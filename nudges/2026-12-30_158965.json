@@ -97,6 +97,22 @@
    "rw_min": null,
    "jon_min": 18
   },
+  "45551951": {
+   "at": "2026-12-30T13:37:44.705Z",
+   "kind": "edit",
+   "player": "Ade Popoola",
+   "dk_id": "45551951",
+   "team": "DPU",
+   "proj_before": 10.6,
+   "proj_after": 17,
+   "ours": 13.64,
+   "ours_min": 22.3,
+   "gj": 10.6,
+   "gj_min": 15,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 24
+  },
   "45551967": {
    "at": "2026-12-30T13:36:37.434Z",
    "kind": "edit",
@@ -386,6 +402,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 8
+  },
+  {
+   "at": "2026-12-30T13:37:44.705Z",
+   "kind": "edit",
+   "player": "Ade Popoola",
+   "dk_id": "45551951",
+   "team": "DPU",
+   "proj_before": 10.6,
+   "proj_after": 17,
+   "ours": 13.64,
+   "ours_min": 22.3,
+   "gj": 10.6,
+   "gj_min": 15,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 24
   }
  ]
 }
