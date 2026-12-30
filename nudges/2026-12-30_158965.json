@@ -97,6 +97,22 @@
    "rw_min": null,
    "jon_min": 20
   },
+  "45551857": {
+   "at": "2026-12-30T13:39:15.858Z",
+   "kind": "edit",
+   "player": "Tyrone Riley IV",
+   "dk_id": "45551857",
+   "team": "ORE",
+   "proj_before": 18.66,
+   "proj_after": 17.1,
+   "ours": 14.93,
+   "ours_min": 16.3,
+   "gj": 18.66,
+   "gj_min": 24,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 22
+  },
   "45551885": {
    "at": "2026-12-30T13:36:27.278Z",
    "kind": "edit",
@@ -562,6 +578,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 24
+  },
+  {
+   "at": "2026-12-30T13:39:15.858Z",
+   "kind": "edit",
+   "player": "Tyrone Riley IV",
+   "dk_id": "45551857",
+   "team": "ORE",
+   "proj_before": 18.66,
+   "proj_after": 17.1,
+   "ours": 14.93,
+   "ours_min": 16.3,
+   "gj": 18.66,
+   "gj_min": 24,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 22
   }
  ]
 }
