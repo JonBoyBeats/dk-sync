@@ -241,6 +241,22 @@
    "rw_min": null,
    "jon_min": 24
   },
+  "45551789": {
+   "at": "2026-12-30T22:52:36.637Z",
+   "kind": "edit",
+   "player": "Miles Byrd",
+   "dk_id": "45551789",
+   "team": "PROV",
+   "proj_before": 25.06,
+   "proj_after": 23.1,
+   "ours": 17.78,
+   "ours_min": 24.9,
+   "gj": 25.06,
+   "gj_min": 26,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
+  },
   "45551791": {
    "at": "2026-12-30T13:45:46.929Z",
    "kind": "clear",
@@ -898,13 +914,13 @@
    "jon_min": 22
   },
   "45552063": {
-   "at": "2026-12-30T20:49:06.217Z",
+   "at": "2026-12-30T22:52:39.540Z",
    "kind": "edit",
    "player": "Joseph Pinion",
    "dk_id": "45552063",
    "team": "PROV",
-   "proj_before": 13.5,
-   "proj_after": 14.6,
+   "proj_before": 14.6,
+   "proj_after": 15.4,
    "ours": 8.96,
    "ours_min": 15,
    "gj": 16.23,
@@ -3618,6 +3634,38 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 32
+  },
+  {
+   "at": "2026-12-30T22:52:36.637Z",
+   "kind": "edit",
+   "player": "Miles Byrd",
+   "dk_id": "45551789",
+   "team": "PROV",
+   "proj_before": 25.06,
+   "proj_after": 23.1,
+   "ours": 17.78,
+   "ours_min": 24.9,
+   "gj": 25.06,
+   "gj_min": 26,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 26
+  },
+  {
+   "at": "2026-12-30T22:52:39.540Z",
+   "kind": "edit",
+   "player": "Joseph Pinion",
+   "dk_id": "45552063",
+   "team": "PROV",
+   "proj_before": 14.6,
+   "proj_after": 15.4,
+   "ours": 8.96,
+   "ours_min": 15,
+   "gj": 16.23,
+   "gj_min": 20,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 18
   }
  ]
 }
