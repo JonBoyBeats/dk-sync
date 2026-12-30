@@ -354,13 +354,13 @@
    "jon_min": 22
   },
   "45551863": {
-   "at": "2026-12-30T14:59:08.460Z",
-   "kind": "clear",
+   "at": "2026-12-30T15:11:26.095Z",
+   "kind": "edit",
    "player": "Tylis Jordan",
    "dk_id": "45551863",
    "team": "GT",
-   "proj_before": 24.5,
-   "proj_after": 22.83,
+   "proj_before": 22.83,
+   "proj_after": 24.5,
    "ours": 20.15,
    "ours_min": 26.4,
    "gj": 22.83,
@@ -2066,6 +2066,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 24
+  },
+  {
+   "at": "2026-12-30T15:11:26.095Z",
+   "kind": "edit",
+   "player": "Tylis Jordan",
+   "dk_id": "45551863",
+   "team": "GT",
+   "proj_before": 22.83,
+   "proj_after": 24.5,
+   "ours": 20.15,
+   "ours_min": 26.4,
+   "gj": 22.83,
+   "gj_min": 28,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 30
   }
  ]
 }
