@@ -1,0 +1,227 @@
+{
+ "kind": "sheet",
+ "slate": "2026-12-30_158965",
+ "players": {
+  "45551737": {
+   "team": "STAN",
+   "min": 34,
+   "min_blind": 32,
+   "ppm": 0.99,
+   "draft": 32,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 35,
+   "gj_fp": 34.65,
+   "ppm_auto": true
+  },
+  "45551751": {
+   "team": "STAN",
+   "min": 33,
+   "min_blind": 32,
+   "ppm": 0.76,
+   "draft": 32,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 34,
+   "gj_fp": 25.89,
+   "ppm_auto": true
+  },
+  "45551871": {
+   "team": "STAN",
+   "min": 28,
+   "min_blind": 26,
+   "ppm": 0.84,
+   "draft": 26,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 29,
+   "gj_fp": 24.35,
+   "ppm_auto": true
+  },
+  "45551889": {
+   "team": "STAN",
+   "min": 25,
+   "min_blind": 24,
+   "ppm": 0.73,
+   "draft": 24,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 26,
+   "gj_fp": 18.92,
+   "ppm_auto": true
+  },
+  "45551922": {
+   "team": "STAN",
+   "min": 0,
+   "min_blind": 26,
+   "ppm": 0.9,
+   "draft": 26,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45551939": {
+   "team": "STAN",
+   "min": 24,
+   "min_blind": 14,
+   "ppm": 0.77,
+   "draft": 14,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 20,
+   "gj_fp": 15.45,
+   "ppm_auto": true
+  },
+  "45552005": {
+   "team": "STAN",
+   "min": 18,
+   "min_blind": 10,
+   "ppm": 0.78,
+   "draft": 10,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 18,
+   "gj_fp": 14.12,
+   "ppm_auto": true
+  },
+  "45552027": {
+   "team": "STAN",
+   "min": 14,
+   "min_blind": 14,
+   "ppm": 0.64,
+   "draft": 14,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 14,
+   "gj_fp": 8.95,
+   "ppm_auto": true
+  },
+  "45552049": {
+   "team": "STAN",
+   "min": 8,
+   "min_blind": 6,
+   "ppm": 0.51,
+   "draft": 6,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 8,
+   "gj_fp": 4.11,
+   "ppm_auto": true
+  },
+  "45552077": {
+   "team": "STAN",
+   "min": 2,
+   "min_blind": 2,
+   "ppm": 0.87,
+   "draft": 2,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 4,
+   "gj_fp": 3.49,
+   "ppm_auto": true
+  },
+  "45552091": {
+   "team": "STAN",
+   "min": 14,
+   "min_blind": 14,
+   "ppm": 0.66,
+   "draft": 14,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 7.87,
+   "ppm_auto": true
+  },
+  "45552095": {
+   "team": "STAN",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 1.5,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45552278": {
+   "team": "STAN",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.5,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  }
+ },
+ "teams": {
+  "STAN": "2026-12-30T12:29:27.007Z"
+ },
+ "saved_at": "2026-12-30T12:29:27.007Z",
+ "gj_scale": 0.9,
+ "work": {
+  "STAN": {
+   "hid": {},
+   "flip": 0,
+   "early": 0,
+   "seen": {
+    "45551737": 1,
+    "45551751": 1,
+    "45551871": 1,
+    "45551889": 1,
+    "45551922": 1,
+    "45551939": 1,
+    "45552005": 1,
+    "45552049": 1
+   },
+   "ok": {
+    "45551737": 1,
+    "45551751": 1,
+    "45551871": 1,
+    "45551889": 1,
+    "45551922": 1,
+    "45551939": 1,
+    "45552005": 1,
+    "45552049": 1
+   },
+   "rev": {
+    "at": "2026-12-30T12:26:04.258Z",
+    "jon": {
+     "45551737": 32,
+     "45551751": 32,
+     "45551871": 26,
+     "45551889": 24,
+     "45551922": 26,
+     "45551939": 14,
+     "45552005": 10,
+     "45552027": 14,
+     "45552049": 6,
+     "45552077": 2,
+     "45552091": 14,
+     "45552095": 0,
+     "45552154": 0,
+     "45552214": 0,
+     "45552278": 0
+    }
+   }
+  }
+ }
+}
