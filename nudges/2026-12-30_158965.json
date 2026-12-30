@@ -114,7 +114,7 @@
    "jon_min": 26
   },
   "45551838": {
-   "at": "2026-12-30T13:41:02.997Z",
+   "at": "2026-12-30T13:41:09.772Z",
    "kind": "clear",
    "player": "Adrian Wooley",
    "dk_id": "45551838",
@@ -738,6 +738,38 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 37
+  },
+  {
+   "at": "2026-12-30T13:41:08.675Z",
+   "kind": "edit",
+   "player": "Adrian Wooley",
+   "dk_id": "45551838",
+   "team": "UL",
+   "proj_before": 28.64,
+   "proj_after": 30.4,
+   "ours": 24.47,
+   "ours_min": 34.1,
+   "gj": 28.64,
+   "gj_min": 33,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 35
+  },
+  {
+   "at": "2026-12-30T13:41:09.772Z",
+   "kind": "clear",
+   "player": "Adrian Wooley",
+   "dk_id": "45551838",
+   "team": "UL",
+   "proj_before": 30.4,
+   "proj_after": 28.64,
+   "ours": 24.47,
+   "ours_min": 34.1,
+   "gj": 28.64,
+   "gj_min": 33,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 35
   }
  ]
 }
