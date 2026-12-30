@@ -66,13 +66,13 @@
    "jon_min": 28
   },
   "45551759": {
-   "at": "2026-12-30T20:49:06.215Z",
-   "kind": "edit",
+   "at": "2026-12-30T20:54:32.603Z",
+   "kind": "clear",
    "player": "Kayvaun Mulready",
    "dk_id": "45551759",
    "team": "GU",
-   "proj_before": 30.6,
-   "proj_after": 31.5,
+   "proj_before": 31.5,
+   "proj_after": 34.09,
    "ours": 29.2,
    "ours_min": 37.4,
    "gj": 34.09,
@@ -578,13 +578,13 @@
    "jon_min": 14
   },
   "45552045": {
-   "at": "2026-12-30T20:49:06.217Z",
-   "kind": "edit",
+   "at": "2026-12-30T20:54:35.295Z",
+   "kind": "clear",
    "player": "Caleb Williams",
    "dk_id": "45552045",
    "team": "GU",
-   "proj_before": 14.5,
-   "proj_after": 14.9,
+   "proj_before": 14.9,
+   "proj_after": 18.26,
    "ours": 13.16,
    "ours_min": 16.4,
    "gj": 18.26,
@@ -2786,6 +2786,38 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 26
+  },
+  {
+   "at": "2026-12-30T20:54:32.603Z",
+   "kind": "clear",
+   "player": "Kayvaun Mulready",
+   "dk_id": "45551759",
+   "team": "GU",
+   "proj_before": 31.5,
+   "proj_after": 34.09,
+   "ours": 29.2,
+   "ours_min": 37.4,
+   "gj": 34.09,
+   "gj_min": 40,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 37
+  },
+  {
+   "at": "2026-12-30T20:54:35.295Z",
+   "kind": "clear",
+   "player": "Caleb Williams",
+   "dk_id": "45552045",
+   "team": "GU",
+   "proj_before": 14.9,
+   "proj_after": 18.26,
+   "ours": 13.16,
+   "ours_min": 16.4,
+   "gj": 18.26,
+   "gj_min": 27,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 22
   }
  ]
 }
