@@ -178,13 +178,13 @@
    "jon_min": 30
   },
   "45551803": {
-   "at": "2026-12-30T13:43:09.118Z",
-   "kind": "edit",
+   "at": "2026-12-30T13:45:51.252Z",
+   "kind": "clear",
    "player": "Chance Westry",
    "dk_id": "45551803",
    "team": "XAV",
-   "proj_before": 32.14,
-   "proj_after": 30,
+   "proj_before": 30,
+   "proj_after": 32.14,
    "ours": 22.11,
    "ours_min": 24.5,
    "gj": 32.14,
@@ -1378,6 +1378,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 30
+  },
+  {
+   "at": "2026-12-30T13:45:51.252Z",
+   "kind": "clear",
+   "player": "Chance Westry",
+   "dk_id": "45551803",
+   "team": "XAV",
+   "proj_before": 30,
+   "proj_after": 32.14,
+   "ours": 22.11,
+   "ours_min": 24.5,
+   "gj": 32.14,
+   "gj_min": 30,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 28
   }
  ]
 }
