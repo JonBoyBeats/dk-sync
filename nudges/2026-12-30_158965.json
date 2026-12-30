@@ -593,6 +593,22 @@
    "rw_min": null,
    "jon_min": 18
   },
+  "45552067": {
+   "at": "2026-12-30T15:11:46.942Z",
+   "kind": "edit",
+   "player": "Kayden Allen",
+   "dk_id": "45552067",
+   "team": "GT",
+   "proj_before": 12.67,
+   "proj_after": 9.5,
+   "ours": 8.7,
+   "ours_min": 9.4,
+   "gj": 12.67,
+   "gj_min": 16,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 12
+  },
   "45552073": {
    "at": "2026-12-30T15:11:42.776Z",
    "kind": "edit",
@@ -2098,6 +2114,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 10
+  },
+  {
+   "at": "2026-12-30T15:11:46.942Z",
+   "kind": "edit",
+   "player": "Kayden Allen",
+   "dk_id": "45552067",
+   "team": "GT",
+   "proj_before": 12.67,
+   "proj_after": 9.5,
+   "ours": 8.7,
+   "ours_min": 9.4,
+   "gj": 12.67,
+   "gj_min": 16,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 12
   }
  ]
 }
