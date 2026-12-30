@@ -225,15 +225,15 @@
   },
   "45551761": {
    "team": "XAV",
-   "min": 29,
+   "min": 32,
    "min_blind": 28,
-   "ppm": 1.03,
+   "ppm": 1.02,
    "draft": 28,
    "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 30,
-   "gj_fp": 30.9,
+   "gj_fp": 30.66,
    "ppm_auto": true
   },
   "45551763": {
@@ -342,15 +342,15 @@
   },
   "45551779": {
    "team": "XAV",
-   "min": 30,
+   "min": 34,
    "min_blind": 28,
-   "ppm": 0.97,
+   "ppm": 0.96,
    "draft": 28,
    "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 30,
-   "gj_fp": 28.97,
+   "gj_fp": 28.72,
    "ppm_auto": true
   },
   "45551781": {
@@ -498,15 +498,15 @@
   },
   "45551803": {
    "team": "XAV",
-   "min": 29,
+   "min": 32,
    "min_blind": 24,
-   "ppm": 1.07,
+   "ppm": 1.06,
    "draft": 24,
    "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 30,
-   "gj_fp": 32.14,
+   "gj_fp": 31.88,
    "ppm_auto": true
   },
   "45551805": {
@@ -550,15 +550,15 @@
   },
   "45551811": {
    "team": "XAV",
-   "min": 18,
+   "min": 0,
    "min_blind": 20,
-   "ppm": 1.18,
+   "ppm": 1.17,
    "draft": 20,
    "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 18,
-   "gj_fp": 21.16,
+   "gj_fp": 20.97,
    "ppm_auto": true
   },
   "45551813": {
@@ -862,7 +862,7 @@
   },
   "45551861": {
    "team": "XAV",
-   "min": 22,
+   "min": 24,
    "min_blind": 26,
    "ppm": 0.91,
    "draft": 26,
@@ -870,7 +870,7 @@
    "mark": null,
    "bump": null,
    "gj_min": 20,
-   "gj_fp": 18.27,
+   "gj_fp": 18.12,
    "ppm_auto": true
   },
   "45551863": {
@@ -1161,15 +1161,15 @@
   },
   "45551908": {
    "team": "XAV",
-   "min": 16,
+   "min": 0,
    "min_blind": 18,
-   "ppm": 0.99,
+   "ppm": 0.98,
    "draft": 18,
    "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 16,
-   "gj_fp": 15.84,
+   "gj_fp": 15.72,
    "ppm_auto": true
   },
   "45551910": {
@@ -1499,15 +1499,15 @@
   },
   "45551961": {
    "team": "XAV",
-   "min": 20,
+   "min": 22,
    "min_blind": 20,
-   "ppm": 0.69,
+   "ppm": 0.68,
    "draft": 20,
-   "typed": false,
+   "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 19,
-   "gj_fp": 13.02,
+   "gj_fp": 12.9,
    "ppm_auto": true
   },
   "45551963": {
@@ -1655,15 +1655,15 @@
   },
   "45551986": {
    "team": "XAV",
-   "min": 12,
+   "min": 18,
    "min_blind": 12,
-   "ppm": 1.12,
+   "ppm": 1.11,
    "draft": 12,
-   "typed": false,
+   "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 14,
-   "gj_fp": 15.69,
+   "gj_fp": 15.57,
    "ppm_auto": true
   },
   "45551988": {
@@ -1785,15 +1785,15 @@
   },
   "45552007": {
    "team": "XAV",
-   "min": 12,
+   "min": 16,
    "min_blind": 12,
-   "ppm": 0.93,
+   "ppm": 0.92,
    "draft": 12,
-   "typed": false,
+   "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 13,
-   "gj_fp": 12.07,
+   "gj_fp": 11.98,
    "ppm_auto": true
   },
   "45552009": {
@@ -1876,15 +1876,15 @@
   },
   "45552021": {
    "team": "XAV",
-   "min": 12,
+   "min": 20,
    "min_blind": 12,
    "ppm": 0.93,
    "draft": 12,
-   "typed": false,
+   "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 10,
-   "gj_fp": 9.32,
+   "gj_fp": 9.25,
    "ppm_auto": true
   },
   "45552023": {
@@ -2617,11 +2617,11 @@
   },
   "45552164": {
    "team": "XAV",
-   "min": 0,
+   "min": 2,
    "min_blind": 0,
    "ppm": 0.42,
    "draft": 0,
-   "typed": false,
+   "typed": true,
    "mark": null,
    "bump": null,
    "gj_min": 0,
@@ -3036,10 +3036,10 @@
   "GT": "2026-12-30T13:17:00.774Z",
   "UL": "2026-12-30T13:17:00.774Z",
   "VT": "2026-12-30T13:17:00.774Z",
-  "XAV": "2026-12-30T15:08:50.058Z",
+  "XAV": "2026-12-30T22:44:26.709Z",
   "GU": "2026-12-30T15:06:32.814Z"
  },
- "saved_at": "2026-12-30T15:08:50.058Z",
+ "saved_at": "2026-12-30T22:44:26.709Z",
  "gj_scale": 0.9,
  "work": {
   "STAN": {
@@ -3693,7 +3693,12 @@
     "45551803": 1,
     "45551811": 1,
     "45551861": 1,
-    "45551908": 1
+    "45551908": 1,
+    "45551961": 1,
+    "45551986": 1,
+    "45552007": 1,
+    "45552021": 1,
+    "45552164": 1
    },
    "ok": {
     "45551761": 1,
@@ -3701,7 +3706,12 @@
     "45551803": 1,
     "45551811": 1,
     "45551861": 1,
-    "45551908": 1
+    "45551908": 1,
+    "45551961": 1,
+    "45551986": 1,
+    "45552007": 1,
+    "45552021": 1,
+    "45552164": 1
    },
    "rev": {
     "at": "2026-12-30T13:15:30.873Z",
