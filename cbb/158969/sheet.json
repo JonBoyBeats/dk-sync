@@ -1,0 +1,260 @@
+{
+ "kind": "sheet",
+ "slate": "2026-12-31_158969",
+ "players": {
+  "45567209": {
+   "team": "MARQ",
+   "min": 37,
+   "min_blind": 38,
+   "ppm": 0.93,
+   "draft": 38,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 35,
+   "gj_fp": 32.45,
+   "ppm_auto": true
+  },
+  "45567215": {
+   "team": "MARQ",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.89,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45567217": {
+   "team": "MARQ",
+   "min": 29,
+   "min_blind": 30,
+   "ppm": 0.98,
+   "draft": 30,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 27.41,
+   "ppm_auto": true
+  },
+  "45567223": {
+   "team": "MARQ",
+   "min": 35,
+   "min_blind": 36,
+   "ppm": 0.84,
+   "draft": 36,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 34,
+   "gj_fp": 28.42,
+   "ppm_auto": true
+  },
+  "45567225": {
+   "team": "MARQ",
+   "min": 32,
+   "min_blind": 24,
+   "ppm": 0.92,
+   "draft": 24,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 32,
+   "gj_fp": 29.4,
+   "ppm_auto": true
+  },
+  "45567281": {
+   "team": "MARQ",
+   "min": 23,
+   "min_blind": 24,
+   "ppm": 0.77,
+   "draft": 24,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 23,
+   "gj_fp": 17.62,
+   "ppm_auto": true
+  },
+  "45567293": {
+   "team": "MARQ",
+   "min": 12,
+   "min_blind": 14,
+   "ppm": 0.95,
+   "draft": 14,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 11.44,
+   "ppm_auto": true
+  },
+  "45567321": {
+   "team": "MARQ",
+   "min": 16,
+   "min_blind": 16,
+   "ppm": 0.9,
+   "draft": 16,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 14,
+   "gj_fp": 12.57,
+   "ppm_auto": true
+  },
+  "45567325": {
+   "team": "MARQ",
+   "min": 14,
+   "min_blind": 14,
+   "ppm": 0.72,
+   "draft": 14,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 14,
+   "gj_fp": 10.1,
+   "ppm_auto": true
+  },
+  "45567348": {
+   "team": "MARQ",
+   "min": 0,
+   "min_blind": 2,
+   "ppm": 0.9,
+   "draft": 2,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 2,
+   "gj_fp": 1.8,
+   "ppm_auto": true
+  },
+  "45567350": {
+   "team": "MARQ",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.78,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 2,
+   "gj_fp": 1.55,
+   "ppm_auto": true
+  },
+  "45567360": {
+   "team": "MARQ",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45567372": {
+   "team": "MARQ",
+   "min": 2,
+   "min_blind": 2,
+   "ppm": 0.8,
+   "draft": 2,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 4,
+   "gj_fp": 3.2,
+   "ppm_auto": true
+  },
+  "45567374": {
+   "team": "MARQ",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45567388": {
+   "team": "MARQ",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  }
+ },
+ "teams": {
+  "MARQ": "2026-12-31T18:27:00.943Z"
+ },
+ "saved_at": "2026-12-31T18:27:00.943Z",
+ "gj_scale": 0.9,
+ "work": {
+  "MARQ": {
+   "hid": {
+    "401909522": 1,
+    "401909523": 1,
+    "401909527": 1,
+    "401909528": 1,
+    "401909530": 1
+   },
+   "flip": 0,
+   "early": 0,
+   "seen": {
+    "45567209": 1,
+    "45567217": 1,
+    "45567223": 1,
+    "45567225": 1,
+    "45567281": 1,
+    "45567293": 1,
+    "45567325": 1,
+    "45567348": 1
+   },
+   "ok": {
+    "45567209": 1,
+    "45567217": 1,
+    "45567223": 1,
+    "45567225": 1,
+    "45567281": 1,
+    "45567293": 1,
+    "45567325": 1,
+    "45567348": 1
+   },
+   "rev": {
+    "at": "2026-12-31T18:24:58.955Z",
+    "jon": {
+     "45567209": 38,
+     "45567215": 0,
+     "45567217": 30,
+     "45567223": 36,
+     "45567225": 24,
+     "45567281": 24,
+     "45567293": 14,
+     "45567321": 16,
+     "45567325": 14,
+     "45567348": 2,
+     "45567350": 0,
+     "45567360": 0,
+     "45567372": 2,
+     "45567374": 0,
+     "45567388": 0,
+     "45567398": 0
+    }
+   }
+  }
+ }
+}
