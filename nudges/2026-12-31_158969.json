@@ -1,6 +1,22 @@
 {
  "slate": "2026-12-31_158969",
  "latest": {
+  "45567231": {
+   "at": "2026-12-31T20:32:48.624Z",
+   "kind": "edit",
+   "player": "Jayden Ross",
+   "dk_id": "45567231",
+   "team": "UCONN",
+   "proj_before": 23.94,
+   "proj_after": 26.2,
+   "ours": 22.9,
+   "ours_min": 40,
+   "gj": 23.94,
+   "gj_min": 32,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 35
+  },
   "45567259": {
    "at": "2026-12-31T20:32:40.759Z",
    "kind": "edit",
@@ -34,6 +50,22 @@
    "rw": null,
    "rw_min": null,
    "jon_min": 23
+  },
+  {
+   "at": "2026-12-31T20:32:48.624Z",
+   "kind": "edit",
+   "player": "Jayden Ross",
+   "dk_id": "45567231",
+   "team": "UCONN",
+   "proj_before": 23.94,
+   "proj_after": 26.2,
+   "ours": 22.9,
+   "ours_min": 40,
+   "gj": 23.94,
+   "gj_min": 32,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 35
   }
  ]
 }
