@@ -1,0 +1,39 @@
+{
+ "slate": "2026-12-31_158969",
+ "latest": {
+  "45567259": {
+   "at": "2026-12-31T20:32:40.759Z",
+   "kind": "edit",
+   "player": "Drayton Jones",
+   "dk_id": "45567259",
+   "team": "BUTLE",
+   "proj_before": 13.6,
+   "proj_after": 17.4,
+   "ours": 15.04,
+   "ours_min": 25.7,
+   "gj": 13.6,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 23
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-31T20:32:40.759Z",
+   "kind": "edit",
+   "player": "Drayton Jones",
+   "dk_id": "45567259",
+   "team": "BUTLE",
+   "proj_before": 13.6,
+   "proj_after": 17.4,
+   "ours": 15.04,
+   "ours_min": 25.7,
+   "gj": 13.6,
+   "gj_min": 18,
+   "rw": null,
+   "rw_min": null,
+   "jon_min": 23
+  }
+ ]
+}
