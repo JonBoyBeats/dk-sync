@@ -2,6 +2,19 @@
  "kind": "sheet",
  "slate": "2026-12-31_158969",
  "players": {
+  "45567175": {
+   "team": "WICH",
+   "min": 26,
+   "min_blind": 24,
+   "ppm": 1.3,
+   "draft": 24,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 36.36,
+   "ppm_auto": true
+  },
   "45567177": {
    "team": "UCONN",
    "min": 0,
@@ -119,6 +132,19 @@
    "gj_fp": 34.41,
    "ppm_auto": true
   },
+  "45567195": {
+   "team": "WICH",
+   "min": 27,
+   "min_blind": 26,
+   "ppm": 0.86,
+   "draft": 26,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 24.21,
+   "ppm_auto": true
+  },
   "45567197": {
    "team": "BUTLE",
    "min": 32,
@@ -169,6 +195,19 @@
    "bump": null,
    "gj_min": 0,
    "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45567205": {
+   "team": "WICH",
+   "min": 26,
+   "min_blind": 24,
+   "ppm": 0.96,
+   "draft": 24,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 26.94,
    "ppm_auto": true
   },
   "45567207": {
@@ -260,6 +299,19 @@
    "bump": null,
    "gj_min": 33,
    "gj_fp": 24.79,
+   "ppm_auto": true
+  },
+  "45567221": {
+   "team": "WICH",
+   "min": 27,
+   "min_blind": 26,
+   "ppm": 0.78,
+   "draft": 26,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 21.72,
    "ppm_auto": true
   },
   "45567223": {
@@ -431,6 +483,19 @@
    "gj_fp": 12.63,
    "ppm_auto": true
   },
+  "45567249": {
+   "team": "WICH",
+   "min": 26,
+   "min_blind": 26,
+   "ppm": 0.66,
+   "draft": 26,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 26,
+   "gj_fp": 17.13,
+   "ppm_auto": true
+  },
   "45567251": {
    "team": "CHAR",
    "min": 22,
@@ -533,6 +598,19 @@
    "bump": null,
    "gj_min": 31,
    "gj_fp": 21.67,
+   "ppm_auto": true
+  },
+  "45567267": {
+   "team": "WICH",
+   "min": 17,
+   "min_blind": 18,
+   "ppm": 0.78,
+   "draft": 18,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 12.42,
    "ppm_auto": true
   },
   "45567269": {
@@ -639,6 +717,19 @@
    "gj_fp": 18.28,
    "ppm_auto": true
   },
+  "45567285": {
+   "team": "WICH",
+   "min": 12,
+   "min_blind": 14,
+   "ppm": 0.83,
+   "draft": 14,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 10,
+   "gj_fp": 8.32,
+   "ppm_auto": true
+  },
   "45567287": {
    "team": "UNT",
    "min": 26,
@@ -665,6 +756,19 @@
    "gj_fp": 9,
    "ppm_auto": true
   },
+  "45567291": {
+   "team": "WICH",
+   "min": 11,
+   "min_blind": 12,
+   "ppm": 0.88,
+   "draft": 12,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 10,
+   "gj_fp": 8.75,
+   "ppm_auto": true
+  },
   "45567293": {
    "team": "MARQ",
    "min": 12,
@@ -676,6 +780,19 @@
    "bump": null,
    "gj_min": 12,
    "gj_fp": 11.44,
+   "ppm_auto": true
+  },
+  "45567295": {
+   "team": "WICH",
+   "min": 10,
+   "min_blind": 10,
+   "ppm": 0.83,
+   "draft": 10,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 10,
+   "gj_fp": 8.33,
    "ppm_auto": true
   },
   "45567297": {
@@ -780,6 +897,19 @@
    "bump": null,
    "gj_min": 12,
    "gj_fp": 9.1,
+   "ppm_auto": true
+  },
+  "45567313": {
+   "team": "WICH",
+   "min": 13,
+   "min_blind": 14,
+   "ppm": 0.59,
+   "draft": 14,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 7.08,
    "ppm_auto": true
   },
   "45567315": {
@@ -912,6 +1042,19 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45567336": {
+   "team": "WICH",
+   "min": 5,
+   "min_blind": 6,
+   "ppm": 0.78,
+   "draft": 6,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 4,
+   "gj_fp": 3.12,
+   "ppm_auto": true
+  },
   "45567340": {
    "team": "FAU",
    "min": 6,
@@ -1029,6 +1172,19 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45567368": {
+   "team": "WICH",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45567372": {
    "team": "MARQ",
    "min": 2,
@@ -1094,6 +1250,19 @@
    "gj_fp": 1.71,
    "ppm_auto": true
   },
+  "45567386": {
+   "team": "WICH",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45567388": {
    "team": "MARQ",
    "min": 0,
@@ -1107,11 +1276,50 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45567400": {
+   "team": "WICH",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45567402": {
    "team": "CRE",
    "min": 0,
    "min_blind": 0,
    "ppm": -0.17,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45567404": {
+   "team": "WICH",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45567406": {
+   "team": "WICH",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.88,
    "draft": 0,
    "typed": false,
    "mark": null,
@@ -1167,9 +1375,10 @@
   "FAU": "2026-12-31T18:35:28.536Z",
   "UCONN": "2026-12-31T18:37:24.545Z",
   "BUTLE": "2026-12-31T18:39:50.776Z",
-  "UNT": "2026-12-31T18:41:59.522Z"
+  "UNT": "2026-12-31T18:41:59.522Z",
+  "WICH": "2026-12-31T18:42:49.022Z"
  },
- "saved_at": "2026-12-31T18:41:59.522Z",
+ "saved_at": "2026-12-31T18:42:49.022Z",
  "gj_scale": 0.9,
  "work": {
   "MARQ": {
@@ -1495,6 +1704,54 @@
      "45567380": 0,
      "45567412": 0,
      "45567416": 0
+    }
+   }
+  },
+  "WICH": {
+   "hid": {},
+   "flip": 0,
+   "early": 0,
+   "seen": {
+    "45567175": 1,
+    "45567195": 1,
+    "45567205": 1,
+    "45567221": 1,
+    "45567267": 1,
+    "45567285": 1,
+    "45567291": 1,
+    "45567313": 1,
+    "45567336": 1
+   },
+   "ok": {
+    "45567175": 1,
+    "45567195": 1,
+    "45567205": 1,
+    "45567221": 1,
+    "45567267": 1,
+    "45567285": 1,
+    "45567291": 1,
+    "45567313": 1,
+    "45567336": 1
+   },
+   "rev": {
+    "at": "2026-12-31T18:42:19.734Z",
+    "jon": {
+     "45567175": 24,
+     "45567195": 26,
+     "45567205": 24,
+     "45567221": 26,
+     "45567249": 26,
+     "45567267": 18,
+     "45567285": 14,
+     "45567291": 12,
+     "45567295": 10,
+     "45567313": 14,
+     "45567336": 6,
+     "45567368": 0,
+     "45567386": 0,
+     "45567400": 0,
+     "45567404": 0,
+     "45567406": 0
     }
    }
   }
