@@ -2,6 +2,19 @@
  "kind": "sheet",
  "slate": "2026-12-31_158969",
  "players": {
+  "45567181": {
+   "team": "CHAR",
+   "min": 33,
+   "min_blind": 32,
+   "ppm": 1.13,
+   "draft": 32,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 34,
+   "gj_fp": 38.34,
+   "ppm_auto": true
+  },
   "45567185": {
    "team": "CRE",
    "min": 30,
@@ -13,6 +26,19 @@
    "bump": null,
    "gj_min": 32,
    "gj_fp": 37.81,
+   "ppm_auto": true
+  },
+  "45567189": {
+   "team": "CHAR",
+   "min": 23,
+   "min_blind": 22,
+   "ppm": 0.94,
+   "draft": 22,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 23,
+   "gj_fp": 21.67,
    "ppm_auto": true
   },
   "45567199": {
@@ -93,6 +119,19 @@
    "gj_fp": 29.4,
    "ppm_auto": true
   },
+  "45567229": {
+   "team": "CHAR",
+   "min": 23,
+   "min_blind": 22,
+   "ppm": 0.83,
+   "draft": 22,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 23,
+   "gj_fp": 19,
+   "ppm_auto": true
+  },
   "45567235": {
    "team": "CRE",
    "min": 28,
@@ -145,6 +184,45 @@
    "gj_fp": 12.15,
    "ppm_auto": true
   },
+  "45567251": {
+   "team": "CHAR",
+   "min": 22,
+   "min_blind": 20,
+   "ppm": 0.77,
+   "draft": 20,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 18.48,
+   "ppm_auto": true
+  },
+  "45567255": {
+   "team": "CHAR",
+   "min": 22,
+   "min_blind": 22,
+   "ppm": 0.82,
+   "draft": 22,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 22,
+   "gj_fp": 18.01,
+   "ppm_auto": true
+  },
+  "45567269": {
+   "team": "CHAR",
+   "min": 14,
+   "min_blind": 14,
+   "ppm": 0.97,
+   "draft": 14,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 14,
+   "gj_fp": 13.56,
+   "ppm_auto": true
+  },
   "45567271": {
    "team": "CRE",
    "min": 16,
@@ -156,6 +234,19 @@
    "bump": null,
    "gj_min": 16,
    "gj_fp": 15.37,
+   "ppm_auto": true
+  },
+  "45567277": {
+   "team": "CHAR",
+   "min": 20,
+   "min_blind": 20,
+   "ppm": 0.86,
+   "draft": 20,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 18,
+   "gj_fp": 15.42,
    "ppm_auto": true
   },
   "45567281": {
@@ -184,6 +275,19 @@
    "gj_fp": 11.44,
    "ppm_auto": true
   },
+  "45567297": {
+   "team": "CHAR",
+   "min": 19,
+   "min_blind": 18,
+   "ppm": 0.75,
+   "draft": 18,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 20,
+   "gj_fp": 14.97,
+   "ppm_auto": true
+  },
   "45567303": {
    "team": "CRE",
    "min": 18,
@@ -195,6 +299,19 @@
    "bump": null,
    "gj_min": 16,
    "gj_fp": 12.46,
+   "ppm_auto": true
+  },
+  "45567305": {
+   "team": "CHAR",
+   "min": 14,
+   "min_blind": 14,
+   "ppm": 0.72,
+   "draft": 14,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 15,
+   "gj_fp": 10.78,
    "ppm_auto": true
   },
   "45567311": {
@@ -260,6 +377,32 @@
    "bump": null,
    "gj_min": 0,
    "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45567333": {
+   "team": "CHAR",
+   "min": 4,
+   "min_blind": 10,
+   "ppm": 0.87,
+   "draft": 10,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45567346": {
+   "team": "CHAR",
+   "min": 4,
+   "min_blind": 4,
+   "ppm": 0.82,
+   "draft": 4,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 5,
+   "gj_fp": 4.1,
    "ppm_auto": true
   },
   "45567348": {
@@ -340,6 +483,19 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45567382": {
+   "team": "CHAR",
+   "min": 2,
+   "min_blind": 2,
+   "ppm": 0.86,
+   "draft": 2,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 2,
+   "gj_fp": 1.71,
+   "ppm_auto": true
+  },
   "45567388": {
    "team": "MARQ",
    "min": 0,
@@ -365,13 +521,27 @@
    "gj_min": 0,
    "gj_fp": 0,
    "ppm_auto": true
+  },
+  "45567408": {
+   "team": "CHAR",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0.36,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
   }
  },
  "teams": {
   "MARQ": "2026-12-31T18:27:00.943Z",
-  "CRE": "2026-12-31T18:31:44.186Z"
+  "CRE": "2026-12-31T18:31:44.186Z",
+  "CHAR": "2026-12-31T18:33:32.839Z"
  },
- "saved_at": "2026-12-31T18:31:44.186Z",
+ "saved_at": "2026-12-31T18:33:32.839Z",
  "gj_scale": 0.9,
  "work": {
   "MARQ": {
@@ -479,6 +649,46 @@
      "45567376": 0,
      "45567394": 0,
      "45567402": 0
+    }
+   }
+  },
+  "CHAR": {
+   "hid": {},
+   "flip": 0,
+   "early": 0,
+   "seen": {
+    "45567181": 1,
+    "45567189": 1,
+    "45567229": 1,
+    "45567251": 1,
+    "45567297": 1,
+    "45567333": 1
+   },
+   "ok": {
+    "45567181": 1,
+    "45567189": 1,
+    "45567229": 1,
+    "45567251": 1,
+    "45567297": 1,
+    "45567333": 1
+   },
+   "rev": {
+    "at": "2026-12-31T18:32:08.001Z",
+    "jon": {
+     "45567181": 32,
+     "45567189": 22,
+     "45567229": 22,
+     "45567251": 20,
+     "45567255": 22,
+     "45567269": 14,
+     "45567277": 20,
+     "45567297": 18,
+     "45567305": 14,
+     "45567333": 10,
+     "45567338": 0,
+     "45567346": 4,
+     "45567382": 2,
+     "45567408": 0
     }
    }
   }
