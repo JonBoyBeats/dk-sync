@@ -80,6 +80,19 @@
    "gj_fp": 21.67,
    "ppm_auto": true
   },
+  "45567191": {
+   "team": "BUTLE",
+   "min": 35,
+   "min_blind": 35,
+   "ppm": 0.92,
+   "draft": 34,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 37,
+   "gj_fp": 34.07,
+   "ppm_auto": true
+  },
   "45567193": {
    "team": "FAU",
    "min": 35,
@@ -91,6 +104,19 @@
    "bump": null,
    "gj_min": 37,
    "gj_fp": 34.41,
+   "ppm_auto": true
+  },
+  "45567197": {
+   "team": "BUTLE",
+   "min": 32,
+   "min_blind": 32,
+   "ppm": 0.89,
+   "draft": 30,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 31,
+   "gj_fp": 27.46,
    "ppm_auto": true
   },
   "45567199": {
@@ -156,6 +182,19 @@
    "bump": null,
    "gj_min": 35,
    "gj_fp": 32.45,
+   "ppm_auto": true
+  },
+  "45567211": {
+   "team": "BUTLE",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 0.88,
+   "draft": 30,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 32,
+   "gj_fp": 28,
    "ppm_auto": true
   },
   "45567213": {
@@ -236,6 +275,19 @@
    "gj_fp": 29.4,
    "ppm_auto": true
   },
+  "45567227": {
+   "team": "BUTLE",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45567229": {
    "team": "CHAR",
    "min": 23,
@@ -260,6 +312,19 @@
    "bump": null,
    "gj_min": 32,
    "gj_fp": 23.94,
+   "ppm_auto": true
+  },
+  "45567233": {
+   "team": "BUTLE",
+   "min": 19,
+   "min_blind": 16,
+   "ppm": 0.87,
+   "draft": 16,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 21,
+   "gj_fp": 18.21,
    "ppm_auto": true
   },
   "45567235": {
@@ -379,6 +444,19 @@
    "gj_fp": 18.01,
    "ppm_auto": true
   },
+  "45567259": {
+   "team": "BUTLE",
+   "min": 23,
+   "min_blind": 26,
+   "ppm": 0.76,
+   "draft": 26,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 18,
+   "gj_fp": 13.6,
+   "ppm_auto": true
+  },
   "45567265": {
    "team": "UCONN",
    "min": 30,
@@ -418,6 +496,19 @@
    "gj_fp": 15.37,
    "ppm_auto": true
   },
+  "45567273": {
+   "team": "BUTLE",
+   "min": 25,
+   "min_blind": 25,
+   "ppm": 0.61,
+   "draft": 26,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 14.57,
+   "ppm_auto": true
+  },
   "45567275": {
    "team": "FAU",
    "min": 8,
@@ -442,6 +533,19 @@
    "bump": null,
    "gj_min": 18,
    "gj_fp": 15.42,
+   "ppm_auto": true
+  },
+  "45567279": {
+   "team": "BUTLE",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.73,
+   "draft": 18,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 17,
+   "gj_fp": 12.47,
    "ppm_auto": true
   },
   "45567281": {
@@ -520,6 +624,19 @@
    "bump": null,
    "gj_min": 15,
    "gj_fp": 10.78,
+   "ppm_auto": true
+  },
+  "45567307": {
+   "team": "BUTLE",
+   "min": 12,
+   "min_blind": 10,
+   "ppm": 0.57,
+   "draft": 10,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 9.09,
    "ppm_auto": true
   },
   "45567309": {
@@ -624,6 +741,19 @@
    "bump": null,
    "gj_min": 14,
    "gj_fp": 10.1,
+   "ppm_auto": true
+  },
+  "45567327": {
+   "team": "BUTLE",
+   "min": 6,
+   "min_blind": 8,
+   "ppm": 0.81,
+   "draft": 10,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 4,
+   "gj_fp": 3.22,
    "ppm_auto": true
   },
   "45567329": {
@@ -743,6 +873,32 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45567362": {
+   "team": "BUTLE",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
+  "45567364": {
+   "team": "BUTLE",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": null,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45567372": {
    "team": "MARQ",
    "min": 2,
@@ -840,9 +996,10 @@
   "CRE": "2026-12-31T18:31:44.186Z",
   "CHAR": "2026-12-31T18:33:32.839Z",
   "FAU": "2026-12-31T18:35:28.536Z",
-  "UCONN": "2026-12-31T18:37:24.545Z"
+  "UCONN": "2026-12-31T18:37:24.545Z",
+  "BUTLE": "2026-12-31T18:39:50.776Z"
  },
- "saved_at": "2026-12-31T18:37:24.545Z",
+ "saved_at": "2026-12-31T18:39:50.776Z",
  "gj_scale": 0.9,
  "work": {
   "MARQ": {
@@ -1078,6 +1235,52 @@
      "45567370": 0,
      "45567378": 0,
      "45567410": 0
+    }
+   }
+  },
+  "BUTLE": {
+   "hid": {
+    "401902275": 1,
+    "401902276": 1,
+    "401902279": 1,
+    "401902282": 1,
+    "401902285": 1
+   },
+   "flip": 0,
+   "early": 0,
+   "seen": {
+    "45567191": 1,
+    "45567197": 1,
+    "45567233": 1,
+    "45567259": 1,
+    "45567273": 1,
+    "45567307": 1,
+    "45567327": 1
+   },
+   "ok": {
+    "45567233": 1,
+    "45567259": 1,
+    "45567307": 1,
+    "45567327": 1
+   },
+   "rev": {
+    "at": "2026-12-31T18:39:03.761Z",
+    "jon": {
+     "45567191": 35,
+     "45567197": 32,
+     "45567211": 30,
+     "45567227": 0,
+     "45567233": 16,
+     "45567259": 26,
+     "45567273": 25,
+     "45567279": 18,
+     "45567307": 10,
+     "45567327": 8,
+     "45567352": 0,
+     "45567362": 0,
+     "45567364": 0,
+     "45567366": 0,
+     "45567390": 0
     }
    }
   }
