@@ -2,6 +2,32 @@
  "kind": "sheet",
  "slate": "2026-12-31_158969",
  "players": {
+  "45567185": {
+   "team": "CRE",
+   "min": 30,
+   "min_blind": 30,
+   "ppm": 1.18,
+   "draft": 30,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 32,
+   "gj_fp": 37.81,
+   "ppm_auto": true
+  },
+  "45567199": {
+   "team": "CRE",
+   "min": 36,
+   "min_blind": 36,
+   "ppm": 0.84,
+   "draft": 36,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 36,
+   "gj_fp": 30.18,
+   "ppm_auto": true
+  },
   "45567209": {
    "team": "MARQ",
    "min": 37,
@@ -67,6 +93,71 @@
    "gj_fp": 29.4,
    "ppm_auto": true
   },
+  "45567235": {
+   "team": "CRE",
+   "min": 28,
+   "min_blind": 28,
+   "ppm": 0.83,
+   "draft": 28,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 28,
+   "gj_fp": 23.26,
+   "ppm_auto": true
+  },
+  "45567239": {
+   "team": "CRE",
+   "min": 26,
+   "min_blind": 24,
+   "ppm": 0.78,
+   "draft": 24,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 24,
+   "gj_fp": 18.6,
+   "ppm_auto": true
+  },
+  "45567241": {
+   "team": "CRE",
+   "min": 14,
+   "min_blind": 16,
+   "ppm": 0.97,
+   "draft": 16,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 15.55,
+   "ppm_auto": true
+  },
+  "45567245": {
+   "team": "CRE",
+   "min": 18,
+   "min_blind": 26,
+   "ppm": 0.71,
+   "draft": 26,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 17,
+   "gj_fp": 12.15,
+   "ppm_auto": true
+  },
+  "45567271": {
+   "team": "CRE",
+   "min": 16,
+   "min_blind": 0,
+   "ppm": 0.96,
+   "draft": 0,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 15.37,
+   "ppm_auto": true
+  },
   "45567281": {
    "team": "MARQ",
    "min": 23,
@@ -93,6 +184,45 @@
    "gj_fp": 11.44,
    "ppm_auto": true
   },
+  "45567303": {
+   "team": "CRE",
+   "min": 18,
+   "min_blind": 18,
+   "ppm": 0.78,
+   "draft": 18,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 16,
+   "gj_fp": 12.46,
+   "ppm_auto": true
+  },
+  "45567311": {
+   "team": "CRE",
+   "min": 10,
+   "min_blind": 14,
+   "ppm": 0.76,
+   "draft": 14,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 12,
+   "gj_fp": 9.1,
+   "ppm_auto": true
+  },
+  "45567315": {
+   "team": "CRE",
+   "min": 0,
+   "min_blind": 4,
+   "ppm": 0.82,
+   "draft": 4,
+   "typed": true,
+   "mark": null,
+   "bump": null,
+   "gj_min": 3,
+   "gj_fp": 2.47,
+   "ppm_auto": true
+  },
   "45567321": {
    "team": "MARQ",
    "min": 16,
@@ -117,6 +247,19 @@
    "bump": null,
    "gj_min": 14,
    "gj_fp": 10.1,
+   "ppm_auto": true
+  },
+  "45567329": {
+   "team": "CRE",
+   "min": 4,
+   "min_blind": 4,
+   "ppm": 1.02,
+   "draft": 4,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
    "ppm_auto": true
   },
   "45567348": {
@@ -184,6 +327,19 @@
    "gj_fp": 0,
    "ppm_auto": true
   },
+  "45567376": {
+   "team": "CRE",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": 0,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
+  },
   "45567388": {
    "team": "MARQ",
    "min": 0,
@@ -196,12 +352,26 @@
    "gj_min": 0,
    "gj_fp": 0,
    "ppm_auto": true
+  },
+  "45567402": {
+   "team": "CRE",
+   "min": 0,
+   "min_blind": 0,
+   "ppm": -0.17,
+   "draft": 0,
+   "typed": false,
+   "mark": null,
+   "bump": null,
+   "gj_min": 0,
+   "gj_fp": 0,
+   "ppm_auto": true
   }
  },
  "teams": {
-  "MARQ": "2026-12-31T18:27:00.943Z"
+  "MARQ": "2026-12-31T18:27:00.943Z",
+  "CRE": "2026-12-31T18:31:44.186Z"
  },
- "saved_at": "2026-12-31T18:27:00.943Z",
+ "saved_at": "2026-12-31T18:31:44.186Z",
  "gj_scale": 0.9,
  "work": {
   "MARQ": {
@@ -253,6 +423,62 @@
      "45567374": 0,
      "45567388": 0,
      "45567398": 0
+    }
+   }
+  },
+  "CRE": {
+   "hid": {
+    "401909492": "in",
+    "401909493": "in",
+    "401909497": "in",
+    "401909498": "in",
+    "401909499": 1,
+    "401920536": 1,
+    "401920538": "in",
+    "401920544": 1
+   },
+   "flip": 0,
+   "early": 0,
+   "seen": {
+    "45567235": 1,
+    "45567239": 1,
+    "45567241": 1,
+    "45567245": 1,
+    "45567271": 1,
+    "45567303": 1,
+    "45567311": 1,
+    "45567315": 1,
+    "45567329": 1
+   },
+   "ok": {
+    "45567235": 1,
+    "45567239": 1,
+    "45567241": 1,
+    "45567245": 1,
+    "45567271": 1,
+    "45567303": 1,
+    "45567311": 1,
+    "45567315": 1,
+    "45567329": 1
+   },
+   "rev": {
+    "at": "2026-12-31T18:27:46.790Z",
+    "jon": {
+     "45567185": 30,
+     "45567199": 36,
+     "45567235": 28,
+     "45567239": 24,
+     "45567241": 16,
+     "45567245": 26,
+     "45567271": 0,
+     "45567303": 18,
+     "45567311": 14,
+     "45567315": 4,
+     "45567329": 4,
+     "45567358": 0,
+     "45567376": 0,
+     "45567394": 0,
+     "45567402": 0
     }
    }
   }
